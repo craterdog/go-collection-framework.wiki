@@ -3,7 +3,7 @@
 ### Overview
 A catalog is a collection of key-value pairs called _attributes_ that preserves
 the order of the attributes as they are added and manipulated. Catalogs can be
-sorted by key using an item ranking function that is passed into the sort
+sorted by key using a value ranking function that is passed into the sort
 request.
 
 ![UML Diagram](docs/images/Catalogs.jpg)

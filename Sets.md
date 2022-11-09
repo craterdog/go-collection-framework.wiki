@@ -1,9 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A set is a collection that automatically orders its items using an ordering
+A set is a collection that automatically orders its values using an ordering
 function that is passed in when it is created. Sets don't allow duplicate
-items.
+values.
 
 ![UML Diagram](docs/images/Sets.jpg)
 

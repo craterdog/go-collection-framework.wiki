@@ -1,8 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A list is a collection that preserves the order of the items as they are added
-and manipulated. Lists can be sorted using an item ranking function that is
+A list is a collection that preserves the order of the values as they are added
+and manipulated. Lists can be sorted using a value ranking function that is
 passed into the sort request.
 
 ![UML Diagram](docs/images/Lists.jpg)

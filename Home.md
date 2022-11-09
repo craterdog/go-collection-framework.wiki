@@ -1,14 +1,14 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-Higher level programming tasks often involve _sequences_ of items. This
+Higher level programming tasks often involve _sequences_ of values. This
 framework provides a simple set of Go based collection types that can be used to
 address these needs. The collection types are more intuitive and easy to use
 than the low level native Go array, slice and map types.
 
 ![Sequential](docs/images/Sequential.jpg)
 
-Each collection type allows the [traversal](Iterators) of the items maintained
+Each collection type allows the [traversal](Iterators) of the values maintained
 by the collection as well as the generation (and parsing) of a canonical
 formatted string for each collection type that is very useful for debugging.
 
@@ -29,8 +29,8 @@ approach to indices very intuitive and easy to use.
 The various interfaces for the collection types provided by this framework
 support both _positive_ and _negative_ indices. And since they are ordinal based
 indices, the positive and negative indices are symmetrical. You can use an index
-of 1 to access the _first_ item in a sequence and -1 to access the _last_ item.
-The items can also be accessed sequentially using an [Iterator](Iterators).
+of 1 to access the _first_ value in a sequence and -1 to access the _last_ value.
+The values can also be accessed sequentially using an [Iterator](Iterators).
 
 ### Choosing a Collection Type
 In general, for most higher level programming tasks, the

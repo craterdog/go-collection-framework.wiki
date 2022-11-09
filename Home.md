@@ -3,14 +3,13 @@
 ### Overview
 Higher level programming tasks often involve _sequences_ of values. This
 framework provides a simple set of Go based collection types that can be used to
-address these needs. The collection types are more intuitive and easy to use
+address these needs. The collection types are more intuitive and easier to use
 than the low level native Go array, slice and map types.
 
 ![Sequential](docs/images/Sequential.jpg)
 
 Each collection type allows the [traversal](Iterators) of the values maintained
-by the collection as well as the generation (and parsing) of a canonical
-formatted string for each collection type that is very useful for debugging.
+by the collection.
 
 ### Ordinal Based Indices
 One could argue that **_cardinal_** (quantitative: 0, 1, 2, etc.) based indices
@@ -21,7 +20,7 @@ more sense to use **_ordinal_** (position: "first", "second", etc.) based
 indices and reserved the value 0 for an invalid index instead of -1. Alas, that
 is all "water under the bridge" as they say...
 
-Regardless of where you stand in this debate, we think you will find our
+Regardless of where you stand on this debate, we think you will find our
 approach to indices very intuitive and easy to use.
 
 ![Indices](docs/images/Indices.jpg)
@@ -33,10 +32,10 @@ of 1 to access the _first_ value in a sequence and -1 to access the _last_ value
 The values can also be accessed sequentially using an [Iterator](Iterators).
 
 ### Choosing a Collection Type
-In general, for most higher level programming tasks, the
-collections in this framework should be used instead of the native Go
-arrays/slices and maps. The following flowchart helps you determine which
-collection type will best suit your needs.
+In general, for most higher level programming tasks, the collections in this
+framework should be used instead of the native Go arrays/slices and maps. The
+following flowchart helps you determine which collection type will best suit
+your needs.
 
 ![Flow Chart](docs/images/FlowChart.jpg)
 

@@ -1,4 +1,4 @@
-[Overview](Home)
+ * [Overview](Home)
  * [Catalogs](Catalogs)
  * [Lists](Lists)
  * [Queues](Queues)

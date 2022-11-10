@@ -4,7 +4,8 @@
 Higher level programming tasks often involve _sequences_ of values. This
 framework provides a simple set of Go based collection types that can be used to
 address these needs. The collection types are more intuitive and easier to use
-than the low level native Go array, slice and map types.
+than the low level native Go array, slice and map types. They also generate a
+canonical formatted string when printed or logged making debugging easier.
 
 ![Sequential](docs/images/Sequential.jpg)
 

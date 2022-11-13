@@ -19,21 +19,32 @@ import (
 )
 
 func main() {
-	var m = col.Map([string]int{
+	// Create a new wrapped map.
+	var m = col.Map[string, int](map[string]int{
 		"foo": 1,
 		"bar": 2,
-		"baz": 3,
 	})
 	fmt.Println("The map is", m)
 
+	// Add a new association.
+	m.SetValue("baz", 3)
+	fmt.Println("The map is now", m)
+
+	// Retrieve a couple values.
 	var one = m.GetValue("foo")
 	fmt.Println("The foo value is", one)
 	var three = m.GetValue("baz")
 	fmt.Println("The baz value is", three)
 
-	list.SetValue("bar", 42)
-	var answer = list.GetValue("bar")
+	// Change the value of one of the associations.
+	m.SetValue("bar", 42)
+	var answer = m.GetValue("bar")
 	fmt.Println("The bar value is now", answer)
+	fmt.Println("The map is now", m)
+
+	// Remove one of the associations.
+	m.RemoveValue("baz")
+	fmt.Println("The map is now", m)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/Id7_9VrOGxi)
+[Try it out in the Go Playground...](https://go.dev/play/p/PhHmmsqEb4T)

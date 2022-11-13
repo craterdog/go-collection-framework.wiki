@@ -3,7 +3,7 @@
 ### Overview
 A set is a collection that automatically orders its values using an ordering
 function that is passed in when it is created. Sets don't allow duplicate
-values.
+values and they support common logical operations.
 
 ![UML Diagram](docs/images/Sets.jpg)
 
@@ -20,19 +20,27 @@ import (
 )
 
 func main() {
-	var colors = []string{"red", "orange", "yellow", "green", "blue", "violet"}
-	fmt.Printf("The values to be added to the set are in rainbow order: %v\n", colors)
-	set := col.SetFromArray[string](colors)
-	var values = set.AsArray()
-	fmt.Printf("The values in the set have been sorted: %v\n", values)
+	// Create two sets with overlapping values.
+	var set1 = col.SetFromArray[string]([]string{"alpha", "beta", "gamma"})
+	fmt.Println("The first set is", set1)
+	var set2 = col.SetFromArray[string]([]string{"beta", "gamma", "delta"})
+	fmt.Println("The second set is", set2)
 
-	set.AddValue("green")
-	values = set.AsArray()
-	fmt.Printf("Adding the same value in again does not change anything: %v\n", values)
+	// Find the logical union of the two sets.
+	fmt.Println("The union of the two sets is", col.Or(set1, set2))
 
-	set.RemoveAll()
-	var isEmpty = set.IsEmpty()
-	fmt.Printf("The set is now empty: %v\n", isEmpty)
+	// Find the logical difference between the two sets.
+	fmt.Println("The first set minus the second set is", col.Sans(set1, set2))
+
+	// Find the logical intersection of the two sets.
+	fmt.Println("The intersection of the two sets is", col.And(set1, set2))
+
+	// Find the logical exclusion of the two sets.
+	fmt.Println("The exclusion of the two sets is", col.Xor(set1, set2))
+
+	// Add an existing value to a set.
+	set1.AddValue("beta")
+	fmt.Println("Adding an existing value to a set does not change it", set1)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/W0AQ6DZT0Vu)
+[Try it out in the Go Playground...](https://go.dev/play/p/F_WLIfYsu8S)

@@ -20,23 +20,31 @@ import (
 )
 
 func main() {
+	// Create a new empty stack.
 	var stack = col.Stack[string]()
+	fmt.Println("The empty stack", stack)
+
+	// Add some values to it.
 	stack.AddValue("foo")
+	fmt.Println("The stack with one value on it", stack)
 	stack.AddValue("bar")
+	fmt.Println("The stack with two values on it", stack)
 	stack.AddValue("baz")
-	fmt.Printf("The initial stack: %v\n", stack.AsArray())
+	fmt.Println("The stack with three values on it", stack)
 
+	// Remove the top value from the stack.
 	var top = stack.RemoveTop()
-	fmt.Printf("The top value was removed: %v\n", top)
+	fmt.Printf("The top value was", top)
+	fmt.Println("The stack with only two values on it", stack)
 
-	fmt.Printf("The new stack: %v\n", stack.AsArray())
-
+	// Peek at the top value on the stack.
 	top = stack.GetTop()
-	fmt.Printf("The new top value: %v\n", top)
+	fmt.Println("The current top value is", top)
 
+	// Remove all values from the stack.
 	stack.RemoveAll()
 	var isEmpty = stack.IsEmpty()
-	fmt.Printf("The stack is now empty: %v\n", isEmpty)
+	fmt.Println("The stack is now empty?", isEmpty)
 }
 ```
 [Try it out in the Go Playground...](https://go.dev/play/p/U3G_LHX_QQg)

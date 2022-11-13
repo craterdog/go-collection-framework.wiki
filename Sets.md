@@ -1,9 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A set is a collection that automatically orders its values using an ordering
-function that is passed in when it is created. Sets don't allow duplicate
-values and they support common logical operations.
+A set is a collection that automatically orders its values using the native
+ordering function or a custom ordering function that is specified in the
+constructor. Sets don't allow duplicate values and they support the common
+logical operations.
 
 ![UML Diagram](docs/images/Sets.jpg)
 
@@ -22,25 +23,25 @@ import (
 func main() {
 	// Create two sets with overlapping values.
 	var set1 = col.SetFromArray[string]([]string{"alpha", "beta", "gamma"})
-	fmt.Println("The first set is", set1)
+	fmt.Println("The first set is:", set1)
 	var set2 = col.SetFromArray[string]([]string{"beta", "gamma", "delta"})
-	fmt.Println("The second set is", set2)
+	fmt.Println("The second set is:", set2)
 
 	// Find the logical union of the two sets.
-	fmt.Println("The union of the two sets is", col.Or(set1, set2))
+	fmt.Println("The union of the two sets is:", col.Or(set1, set2))
 
 	// Find the logical difference between the two sets.
-	fmt.Println("The first set minus the second set is", col.Sans(set1, set2))
+	fmt.Println("The first set minus the second set is:", col.Sans(set1, set2))
 
 	// Find the logical intersection of the two sets.
-	fmt.Println("The intersection of the two sets is", col.And(set1, set2))
+	fmt.Println("The intersection of the two sets is:", col.And(set1, set2))
 
 	// Find the logical exclusion of the two sets.
-	fmt.Println("The exclusion of the two sets is", col.Xor(set1, set2))
+	fmt.Println("The exclusion of the two sets is:", col.Xor(set1, set2))
 
 	// Add an existing value to a set.
 	set1.AddValue("beta")
-	fmt.Println("Adding an existing value to a set does not change it", set1)
+	fmt.Println("Adding an existing value to a set does not change it:", set1)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/F_WLIfYsu8S)
+[Try it out in the Go Playground...](https://go.dev/play/p/6aS2unCISL5)

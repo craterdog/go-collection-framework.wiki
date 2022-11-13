@@ -21,27 +21,27 @@ import (
 func main() {
 	// Create a new wrapped array.
 	var array = col.Array[string]([]string{"foo", "bar", "baz"})
-	fmt.Println("The array is", array)
+	fmt.Println("The array is:", array)
 
 	// Verify that the array contains "bar".
 	fmt.Println("The array contains bar?", array.ContainsValue("bar"))
 
 	// Retrieve the first value in the array.
 	var first = array.GetValue(1)
-	fmt.Println("The first value is", first)
+	fmt.Println("The first value is:", first)
 
 	// Retrieve the last value in the array using negative indexing.
 	var last = array.GetValue(-1)
-	fmt.Println("The last value is", last)
+	fmt.Println("The last value is:", last)
 
 	// Set the second value in the array to a new value.
 	array.SetValue(2, "fuz")
 	var second = array.GetValue(2)
-	fmt.Println("The second value is now", second)
-	fmt.Println("The updated array is", array)
+	fmt.Println("The second value is now:", second)
+	fmt.Println("The updated array is:", array)
 
 	// Verify that the array no longer contains "bar".
 	fmt.Println("The array contains bar?", array.ContainsValue("bar"))
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/Ho5TkcLDTOP)
+[Try it out in the Go Playground...](https://go.dev/play/p/WIpe9wNW29W)

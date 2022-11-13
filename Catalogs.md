@@ -1,10 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A catalog is a collection of key-value pairs called _attributes_ that preserves
-the order of the attributes as they are added and manipulated. Catalogs can be
-sorted by key using a value ranking function that is passed into the sort
-request.
+A catalog is a collection of key-value pairs called _associations_ that
+preserves the order of the associations as they are added and manipulated.
+Catalogs can be sorted by key using either the default (natural) ranking
+function or a custom ranking function that is passed into the sort request.
 
 ![UML Diagram](docs/images/Catalogs.jpg)
 
@@ -21,43 +21,44 @@ import (
 )
 
 func main() {
-	var catalog = col.Catalog[string, int]()
-	catalog.SetValue("answer", 42)
-	catalog.SetValue("prime", 17)
-	catalog.SetValue("one", 1)
+	// Wrap a native map with the initial associations.
+	var m = col.Map[string, int](map[string]int{
+		"foo": 1,
+		"bar": 2,
+		"baz": 3,
+	})
+	fmt.Println("The initial map:", m)
 
-	var answer = catalog.GetValue("answer")
-	fmt.Println("The answer to the ultimate question is", answer)
+	// Create a new catalog using the map to initialize it.
+	var catalog = col.CatalogFromSequence[string, int](m)
+	fmt.Println("The initialized catalog:", catalog)
 
-	var keys = catalog.GetKeys().AsArray()
-	fmt.Println("The unsorted keys are", keys)
+	// Add a new association to the catalog.
+	catalog.SetValue("fuz", 4)
+	fmt.Println("The updated catalog:", catalog)
 
-	catalog.SortAssociations()
-	keys = catalog.GetKeys().AsArray()
-	fmt.Println("The sorted keys are", keys)
+	// Sort the associations in the catalog by key.
+	catalog.SortValues()
+	fmt.Println("The sorted catalog:", catalog)
 
-	catalog.ReverseAssociations()
-	fmt.Println("The reversed associations are:")
-	var iterator = col.Iterator[col.AssociationLike[string, int]](catalog)
-	for iterator.HasNext() {
-		var association = iterator.GetNext()
-		var key = association.GetKey()
-		var value = association.GetValue()
-		fmt.Printf("    key: %v, and value: %v\n", key, value)
-	}
+	// List the keys for the catalog.
+	var keys = catalog.GetKeys()
+	fmt.Println("The keys for the catalog:", keys)
 
-	fmt.Println("\nRemoving one value...")
-	catalog.RemoveValue("one")
-	var size = catalog.GetSize()
-	fmt.Println("The new size of the catalog is", size)
+	catalog.ReverseValues()
+	fmt.Println("The reveresed catalog:", catalog)
 
-	catalog.SetValue("prime", 5)
-	var prime = catalog.GetValue("prime")
-	fmt.Println("The new prime number is", prime)
+	// Retrieve a value from the catalog.
+	var value = catalog.GetValue("bar")
+	fmt.Println("The value for the \"bar\" key is", value)
 
-	catalog.RemoveAll()
-	var isEmpty = catalog.IsEmpty()
-	fmt.Println("The catalog is now empty:", isEmpty)
+	// Remove a value from the catalog.
+	value = catalog.RemoveValue("foo")
+	fmt.Println("The updated catalog:", catalog)
+
+	// Change an existing value in the catalog.
+	catalog.SetValue("baz", 5)
+	fmt.Println("The updated catalog:", catalog)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/LBLrOSr5RJO)
+[Try it out in the Go Playground...](https://go.dev/play/p/6_xsQnYZzWH)

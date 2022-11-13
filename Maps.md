@@ -24,27 +24,27 @@ func main() {
 		"foo": 1,
 		"bar": 2,
 	})
-	fmt.Println("The map is", m)
+	fmt.Println("The map is:", m)
 
 	// Add a new association.
 	m.SetValue("baz", 3)
-	fmt.Println("The map is now", m)
+	fmt.Println("The map is now:", m)
 
 	// Retrieve a couple values.
 	var one = m.GetValue("foo")
-	fmt.Println("The foo value is", one)
+	fmt.Println("The \"foo\" value is:", one)
 	var three = m.GetValue("baz")
-	fmt.Println("The baz value is", three)
+	fmt.Println("The \"baz\" value is:", three)
 
 	// Change the value of one of the associations.
 	m.SetValue("bar", 42)
 	var answer = m.GetValue("bar")
-	fmt.Println("The bar value is now", answer)
-	fmt.Println("The map is now", m)
+	fmt.Println("The \"bar\" value is now:", answer)
+	fmt.Println("The map is now:", m)
 
 	// Remove one of the associations.
 	m.RemoveValue("baz")
-	fmt.Println("The map is now", m)
+	fmt.Println("The map is now:", m)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/PhHmmsqEb4T)
+[Try it out in the Go Playground...](https://go.dev/play/p/ruCMU8-vsF0)

@@ -2,8 +2,9 @@
 
 ### Overview
 A list is a collection that preserves the order of the values as they are added
-and manipulated. Lists can be sorted using a value ranking function that is
-passed into the sort request.
+and manipulated. Lists can be sorted by value using either the default (natural)
+ranking function or a custom ranking function that is passed into the sort
+request.
 
 ![UML Diagram](docs/images/Lists.jpg)
 
@@ -20,35 +21,38 @@ import (
 )
 
 func main() {
-	var list = col.List[int]()
-	list.AddValue(1)
-	list.AddValue(3)
-	list.AddValue(5)
+	// Create a new list using an array to initialize it.
+	var list = col.ListFromArray([]string{"bar", "foo", "bax"})
+	fmt.Println("The initialized list:", list)
 
-	var values = list.AsArray()
-	fmt.Println("The values in the list are", values)
+	// Add some more values to the list.
+	list.AddValue("fuz")
+	list.AddValue("box")
+	fmt.Println("The augmented list:", list)
 
-	list.SetValue(2, 17)
-	var second = list.GetValue(2)
-	fmt.Println("The second value in the list is now", second)
+	// Change a value in the list.
+	list.SetValue(2, "foz")
+	fmt.Println("The updated list:", list)
 
-	list.InsertValue(0, 23)
+	// Insert a new value at the beginning of the list (slot 0).
+	list.InsertValue(0, "bax")
+	fmt.Println("The updated list:", list)
+
+	// Sort the values in the list.
 	list.SortValues()
-	values = list.AsArray()
-	fmt.Println("The sorted values in the list are", values)
+	fmt.Println("The sorted list:", list)
 
+	// Randomly shuffle the values in the list.
 	list.ShuffleValues()
-	values = list.AsArray()
-	fmt.Println("The shuffled values in the list are", values)
+	fmt.Println("The shuffled list:", list)
 
-	fmt.Println("\nRemoving one value...")
-	list.RemoveValue(2)
-	var size = list.GetSize()
-	fmt.Println("The new size of the list is", size)
+	// Remove a value from the list.
+	list.RemoveValue(4)
+	fmt.Println("The shortened list:", list)
 
+	// Remove all values from the list.
 	list.RemoveAll()
-	var isEmpty = list.IsEmpty()
-	fmt.Println("The list is now empty:", isEmpty)
+	fmt.Println("The empty list:", list)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/Id7_9VrOGxi)
+[Try it out in the Go Playground...](https://go.dev/play/p/14QNmufiLf9)

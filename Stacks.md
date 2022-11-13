@@ -1,8 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A stack is a collection that provides _last-in-first-out_ symantics. They are
-often used during recursive processing and therefore allow a maximum capacity
+A stack is a collection that provides _last-in-first-out_ (LIFO) symantics. They
+are often used during recursive processing and therefore allow a maximum capacity
 to be set.
 
 ![UML Diagram](docs/images/Stacks.jpg)
@@ -22,24 +22,24 @@ import (
 func main() {
 	// Create a new empty stack.
 	var stack = col.Stack[string]()
-	fmt.Println("The empty stack", stack)
+	fmt.Println("The empty stack:", stack)
 
 	// Add some values to it.
 	stack.AddValue("foo")
-	fmt.Println("The stack with one value on it", stack)
+	fmt.Println("The stack with one value on it:", stack)
 	stack.AddValue("bar")
-	fmt.Println("The stack with two values on it", stack)
+	fmt.Println("The stack with two values on it:", stack)
 	stack.AddValue("baz")
-	fmt.Println("The stack with three values on it", stack)
+	fmt.Println("The stack with three values on it:", stack)
 
 	// Remove the top value from the stack.
 	var top = stack.RemoveTop()
-	fmt.Printf("The top value was", top)
-	fmt.Println("The stack with only two values on it", stack)
+	fmt.Println("The top value was:", top)
+	fmt.Println("The stack with only two values on it:", stack)
 
 	// Peek at the top value on the stack.
 	top = stack.GetTop()
-	fmt.Println("The current top value is", top)
+	fmt.Println("The current top value is:", top)
 
 	// Remove all values from the stack.
 	stack.RemoveAll()
@@ -47,4 +47,4 @@ func main() {
 	fmt.Println("The stack is now empty?", isEmpty)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/U3G_LHX_QQg)
+[Try it out in the Go Playground...](https://go.dev/play/p/0O1Y45wO7kN)

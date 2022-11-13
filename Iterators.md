@@ -34,25 +34,29 @@ import (
 )
 
 func main() {
-	list := col.ListFromArray[string]([]string{"foo", "bar", "baz"})
-	iterator := col.Iterator[string](list)
+	// Create a list and iterator for it.
+	var list = col.ListFromArray[string]([]string{"foo", "bar", "baz"})
+	var iterator = col.Iterator[string](list)
 
-	fmt.Printf("The list values in order:\n")
+	// Iterate over the values in order.
+	fmt.Println("The list values in order:")
 	for iterator.HasNext() {
-		value := iterator.GetNext()
-		fmt.Printf("\tvalue: %v\n", value)
+		var value = iterator.GetNext()
+		fmt.Println("\tvalue:", value)
 	}
 
+	// Go to a specific value in the list.
 	iterator.ToSlot(2)
-	value := iterator.GetPrevious()
-	fmt.Printf("The second value is: %v\n", value)
+	var value = iterator.GetPrevious()
+	fmt.Println("The second value in the list is:", value)
 
-	fmt.Printf("The list values in reverse order:\n")
+	// Iterate over the values in reverse order.
+	fmt.Println("The list values in reverse order:")
 	iterator.ToEnd()
 	for iterator.HasPrevious() {
-		value := iterator.GetPrevious()
-		fmt.Printf("\tvalue: %v\n", value)
+		var value = iterator.GetPrevious()
+		fmt.Println("\tvalue:", value)
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/wZfbkY9iJt4)
+[Try it out in the Go Playground...](https://go.dev/play/p/rPTMz6KmSo9)

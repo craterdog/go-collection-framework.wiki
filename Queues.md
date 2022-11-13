@@ -1,9 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A queue is a collection that provides _first-in-first-out_ symantics. Queues are
-often used for communication between different processes and therefore enforce
-synchronized access.
+A queue is a collection that provides _first-in-first-out_ (FIFO) symantics.
+Queues are often used for communication between different processes and
+therefore enforce synchronized access.
 
 ![UML Diagram](docs/images/Queues.jpg)
 
@@ -27,28 +27,36 @@ func main() {
 
 	// Create a new queue with a specific capacity.
 	var queue = col.QueueWithCapacity[int](12)
+	fmt.Println("The empty queue:", queue)
 
-	// Add values to the queue in bulk.
+	// Add some values to the queue.
 	for i := 1; i < 10; i++ {
 		queue.AddValue(i)
-		fmt.Printf("Added value %v\n", i)
+		fmt.Println("Added value:", i)
 	}
+	fmt.Println("The partially filled queue:", queue)
 
 	// Remove values from the queue in the background.
 	wg.Add(1)
 	go func() {
 		defer wg.Done()
-		for i := 1; i < 101; i++ {
-			var value, _ = queue.RemoveHead()
-			fmt.Printf("Removed value %v\n", value)
+		var value int
+		var ok = true
+		for i := 1; ok; i++ {
+			value, ok = queue.RemoveHead()
+			if ok {
+				fmt.Println("Removed value:", value)
+			}
 		}
+		fmt.Println("The closed queue:", queue)
 	}()
 
-	// Add more values to the queue.
-	for i := 10; i < 101; i++ {
+	// Add some more values to the queue.
+	for i := 10; i < 31; i++ {
 		queue.AddValue(i)
-		fmt.Printf("Added value %v\n", i)
+		fmt.Println("Added value:", i)
 	}
+	queue.CloseQueue()
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/Y5fDao5ONH1)
+[Try it out in the Go Playground...](https://go.dev/play/p/45GFyukaE_m)

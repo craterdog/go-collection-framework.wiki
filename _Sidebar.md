@@ -1,6 +1,8 @@
 * [Overview](Home)
+* [Arrays](Arrays)
 * [Lists](Lists)
 * [Sets](Sets)
+* [Maps](Maps)
 * [Catalogs](Catalogs)
 * [Stacks](Stacks)
 * [Queues](Queues)

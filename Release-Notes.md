@@ -1,3 +1,20 @@
 <img src="https://craterdog.com/images/CraterDog.png" width="50%">
 
-### TBD
+### Summary
+This page lists all supported releases of the _Go Collection Framework_ project.
+The version numbers have the usual meaning in the industry:
+ * v1.x.x - represents a _major_ release with changes to interfaces that are not
+ necessarily backward compatible with previous releases.
+ * v1.2.x - represents a _minor_ release with new features and bug fixes that
+ should in general be backward compatible with previous releases.
+ * v1.2.3 - represents an _emergency bug fix_ that could not wait for the next
+ minor release.
+
+In general, only the last two major releases and the last three minor releases 
+for each supported major release will be supported. To submit a bug or
+enhancement request for a supported release click
+[here](https://github.com/craterdog/go-collection-framework/issues).
+
+### Release v1.7.0 (November 14, 2022)
+ * This is the first supported release of this project.
+

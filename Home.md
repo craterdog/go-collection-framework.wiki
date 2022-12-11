@@ -9,7 +9,7 @@ does add the relevent collection interfaces to the native Go types making them
 easier to use as well. The framework also generate a canonically formatted
 string for each type of collection making logging and debugging easier.
 
-![Sequential](docs/images/Sequential.jpg)
+![Sequential](./docs/images/Sequential.jpg)
 
 Each collection type allows the [traversal](Iterators) of the values maintained
 by the collection.
@@ -26,7 +26,7 @@ is all "water under the bridge" as they say...
 Regardless of where you stand on this debate, we think you will find our
 approach to indices very intuitive and easy to use.
 
-![Indices](docs/images/Indices.jpg)
+![Indices](./docs/images/Indices.jpg)
 
 The various interfaces for the collection types provided by this framework
 support both _positive_ and _negative_ indices. And since they are ordinal based
@@ -40,7 +40,7 @@ framework should be used instead of the native Go arrays/slices and maps. The
 following flowchart helps you determine which collection type will best suit
 your needs.
 
-![Flow Chart](docs/images/FlowChart.jpg)
+![Flow Chart](./docs/images/FlowChart.jpg)
 
 To view the details of a particular collection type, click on links listed in
 the side bar in the upper right corner [↗️](Home) of this page.

@@ -4,7 +4,7 @@
 An array is a type that adds the relevant collection interfaces to the native
 Go array type.
 
-![UML Diagram](docs/images/Arrays.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Arrays.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

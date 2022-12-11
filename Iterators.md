@@ -7,19 +7,19 @@ each slot the iterator has access to the _previous_ value and _next_ value in th
 sequence (assuming they exist). The slot at the start of the collection has no
 previous value, and the slot at the end of the collection has no next value.
 
-![Iterator](docs/images/Iterator.jpg)
+![Iterator](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Iterator.jpg)
 
 Each slot can be assigned a numeric label that specifies the number of values
 that appear in the sequence prior to that particular slot. The label for the
 slot before the first value in the sequence is always 0. The label after the last
 value in the sequence is assigned the number of values in the sequence.
 
-![Empty](docs/images/Empty.jpg)
+![Empty](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Empty.jpg)
 
 For an empty sequence, both the starting and ending slots are assigned a label
 of 0 since _neither_ slot has any values appearing before it in the sequence.
 
-![UML Diagram](docs/images/Iterators.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Iterators.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

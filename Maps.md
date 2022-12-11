@@ -4,7 +4,7 @@
 An map is a type that adds the relevant collection interfaces to the native
 Go map type.
 
-![UML Diagram](docs/images/Maps.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Maps.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

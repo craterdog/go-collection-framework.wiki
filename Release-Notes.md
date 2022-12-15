@@ -15,6 +15,10 @@ for each supported major release will be supported. To submit a bug or
 enhancement request for a supported release click
 [here](https://github.com/craterdog/go-collection-framework/issues).
 
+### Release v1.8.0 (December 15, 2022)
+ * Added a `CatalogFromArray(array)` constructor to be consistent with the other collection types.
+ * Added unit test cases for all (testable) `panic` statements in this package.
+
 ### Release v1.7.0 (November 14, 2022)
  * This is the first supported release of this project.
 

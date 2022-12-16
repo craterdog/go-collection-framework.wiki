@@ -60,7 +60,7 @@ something more like this:
 // ASSOCIATION INTERFACE
 
 // This interface defines the methods supported by all association-like types.
-// An association associates a key with an setable value.
+// An association associates a key with a setable value.
 type AssociationLike[K Key, V Value] interface {
 	GetKey() K
 	GetValue() V

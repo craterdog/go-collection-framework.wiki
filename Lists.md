@@ -17,7 +17,7 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework"
+	col "github.com/craterdog/go-collection-framework/v2"
 )
 
 func main() {
@@ -55,4 +55,4 @@ func main() {
 	fmt.Println("The empty list:", list)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/14QNmufiLf9)
+[Try it out in the Go Playground...](https://go.dev/play/p/K2WfXbVg28M)

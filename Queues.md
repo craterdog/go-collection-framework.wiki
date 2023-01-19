@@ -17,7 +17,7 @@ package main
 import (
 	fmt "fmt"
 	syn "sync"
-	col "github.com/craterdog/go-collection-framework"
+	col "github.com/craterdog/go-collection-framework/v2"
 )
 
 func main() {
@@ -59,4 +59,4 @@ func main() {
 	queue.CloseQueue()
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/45GFyukaE_m)
+[Try it out in the Go Playground...](https://go.dev/play/p/pqk8lE3Zq9j)

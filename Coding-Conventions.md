@@ -23,7 +23,7 @@ package elements
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework"
+	col "github.com/craterdog/go-collection-framework/v2"
 	mat "math"
 	cmp "math/cmplx"
 	str "strings"

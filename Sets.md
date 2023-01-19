@@ -17,7 +17,7 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework"
+	col "github.com/craterdog/go-collection-framework/v2"
 )
 
 func main() {
@@ -44,4 +44,4 @@ func main() {
 	fmt.Println("Adding an existing value to a set does not change it:", set1)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/6aS2unCISL5)
+[Try it out in the Go Playground...](https://go.dev/play/p/SqEBpOFyhl7)

@@ -15,7 +15,7 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework"
+	col "github.com/craterdog/go-collection-framework/v2"
 )
 
 func main() {
@@ -47,4 +47,4 @@ func main() {
 	fmt.Println("The map is now:", m)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/ruCMU8-vsF0)
+[Try it out in the Go Playground...](https://go.dev/play/p/_CZBDqwk2dJ)

@@ -15,16 +15,13 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework"
+	col "github.com/craterdog/go-collection-framework/v2"
 )
 
 func main() {
 	// Create a new wrapped array.
 	var array = col.Array[string]([]string{"foo", "bar", "baz"})
 	fmt.Println("The array is:", array)
-
-	// Verify that the array contains "bar".
-	fmt.Println("The array contains bar?", array.ContainsValue("bar"))
 
 	// Retrieve the first value in the array.
 	var first = array.GetValue(1)
@@ -39,9 +36,6 @@ func main() {
 	var second = array.GetValue(2)
 	fmt.Println("The second value is now:", second)
 	fmt.Println("The updated array is:", array)
-
-	// Verify that the array no longer contains "bar".
-	fmt.Println("The array contains bar?", array.ContainsValue("bar"))
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/WIpe9wNW29W)
+[Try it out in the Go Playground...](https://go.dev/play/p/XDliHo0BZ7h)

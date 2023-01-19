@@ -17,7 +17,7 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework"
+	col "github.com/craterdog/go-collection-framework/v2"
 )
 
 func main() {
@@ -61,4 +61,4 @@ func main() {
 	fmt.Println("The updated catalog:", catalog)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/6_xsQnYZzWH)
+[Try it out in the Go Playground...](https://go.dev/play/p/bM4O5P86aXo)

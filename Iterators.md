@@ -30,7 +30,7 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework"
+	col "github.com/craterdog/go-collection-framework/v2"
 )
 
 func main() {
@@ -59,4 +59,4 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/rPTMz6KmSo9)
+[Try it out in the Go Playground...](https://go.dev/play/p/i7elNfv3Hyd)

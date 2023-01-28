@@ -425,3 +425,11 @@ interfaces. A good rule–of–thumb for writing maintainable code is:
 The Go language helps enforce this rule by not allowing **circular** dependencies
 between packages.
 
+#### Abstract Types
+A fun fact about the Go language is that inspite of the fact that Go has the
+concept of an interface, under–the–covers Go really deals with formal sets of
+method signatures. If two interfaces define the same set of method signatures
+they are perceived as the same interface _even if the **symantics** behind each
+interface are completely different_. It's true! Check it out in the Go Playground
+[here](https://go.dev/play/p/b7dyBZAG887).
+

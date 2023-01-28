@@ -116,7 +116,7 @@ structure.  This can be done by making both the structure type and its
 attributes private (both lowercase) and its methods public (Uppercase). To
 this—now private structure type—we add one or more public (Uppercase)
 constructor functions that each create an instance of the private structure but
-return it via an **abstract type**.
+return it via an [abstract type](#Abstract-Types).
 
 An abstract type is an interface that combines a set of other interfaces.
 Since an abstract type is an interface we give it a name that is an adjective
@@ -133,7 +133,7 @@ concrete type that implements the `ListLike[V]` abstract type:
 // collections.
 type ListLike[V Value] interface {
 	Sequential[V]
-	Indexed[V]
+	Accessible[V]
 	...
 }
 
@@ -171,7 +171,7 @@ func (v *list[V]) AsArray() []V {
 	return result
 }
 
-// INDEXED INTERFACE
+// ACCESSIBLE INTERFACE
 ...
 
 ```
@@ -432,4 +432,72 @@ method signatures. If two interfaces define the same set of method signatures
 they are perceived as the same interface _even if the **symantics** behind each
 interface are completely different_. It's true! Check it out in the Go Playground
 [here](https://go.dev/play/p/b7dyBZAG887).
+
+This is why Go does not provide any explicit way to tell the compiler that a
+concrete type implements specific interfaces. So the compiler won't tell you
+if you forgot a method from one of the interfaces (or more likely, notice when
+a new method signature has been added to an interface).
+
+Fortunately, there is a nice way to structure your interfaces such that the
+compiler **will** notice when a method is missing from a concrete type. As
+stated in the [encapsulated types](#Encapsulated-Types) section, The constructor
+for a concrete type should return an abstract type rather than a pointer to the
+concrete structure.
+
+The abstract type consolidates all of the interfaces that must be supported by
+concrete examples of that type. For example, a concrete `List` type must support
+all of the interfaces defined in the abstract `ListLike` type. Here are some
+good examples of the abstract types associated with specific collections:
+
+```go
+// This interface consolidates all the interfaces supported by catalog-like
+// collections.
+type CatalogLike[K Key, V Value] interface {
+	Sequential[Binding[K, V]]
+	Associative[K, V]
+	Sortable[Binding[K, V]]
+}
+
+// This interface consolidates all the interfaces supported by list-like
+// collections.
+type ListLike[V Value] interface {
+	Sequential[V]
+	Accessible[V]
+	Updatable[V]
+	Searchable[V]
+	Malleable[V]
+	Sortable[V]
+}
+
+// This interface consolidates all of the interfaces supported by queue-like
+// collections.
+type QueueLike[V Value] interface {
+	Sequential[V]
+	FIFO[V]
+}
+
+// This interface consolidates all the interfaces supported by set-like
+// collections.
+type SetLike[V Value] interface {
+	Sequential[V]
+	Accessible[V]
+	Searchable[V]
+	Flexible[V]
+}
+
+// This interface consolidates all the interfaces supported by stack-like
+// collections.
+type StackLike[V Value] interface {
+	Sequential[V]
+	LIFO[V]
+}
+```
+
+Remember, each abstract type is a set of **interfaces**—not a set of methods.
+Since the abstract type defines **all** the methods that must be supported by
+a concrete type that implements it, the compiler will generate an error when
+the constructor for the concrete type tries to return an incomplete abstract
+type. A pretty useful technique! To see the complete set of abstract interfaces
+and abstract types from the above example click
+[here](https://github.com/craterdog/go-collection-framework/blob/main/v2/abstractions.go).
 

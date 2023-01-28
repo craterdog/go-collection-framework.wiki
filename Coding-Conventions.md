@@ -79,8 +79,6 @@ type Binding[K Key, V Value] interface {
 // pair. This type is parameterized as follows:
 //   - K is any type of key.
 //   - V is any type of value.
-//
-// This structure is used by the catalog type to maintain its associations.
 type Association[K Key, V Value] struct {
 	key   K
 	value V
@@ -115,10 +113,18 @@ To eliminate the concrete dependencies associated with
 [constrained types](#Constrained-Types) we can fully encapsulate a type.
 A type that fully encapsulates information should not expose the concrete
 structure type.  This can be done by making both the structure type and its
-attributes private (both lowercase) and its methods public (Uppercase), and
-then adding one or more public constructor functions that each create an
-instance of the private structure type but return it **via an interface**.
-For example:
+attributes private (both lowercase) and its methods public (Uppercase). To
+this now private structure type we add one or more public (Uppercase)
+constructor functions that each create an instance of the private structure type
+but return it via an **abstract type**.
+
+An abstract type is an interface that combines a set of other interfaces.
+Since an abstract type is an interface we give it a name that is an adjective
+describing the set of interfaces defined by this type. For example, the set of
+interfaces implemented by all lists is called `ListLike[V]`.
+
+It is easier to understand this concept by looking at a simplified example of a
+concrete type that implements the `ListLike[V]` abstract type:
 
 ```go
 // LIST-LIKE INTERFACE
@@ -171,10 +177,10 @@ func (v *list[V]) AsArray() []V {
 ```
 
 Notice that everything in the implementation references interfaces rather than
-specific types. That means that the only place where a specific type must be
-referenced is when creating a new instance of that type. This approach makes it
-easy to swap in a new implementation of an abstract type without changing the
-interfaces or any code dependent on those interfaces.
+specific concrete types. This means that the only place where a specific type
+must be referenced is when creating a new instance of that concrete type. This
+approach makes it easy to swap in a new implementation of an abstract type
+without changing the interfaces or any code dependent on those interfaces.
 
 For coding conventions associated with interfaces see [Interfaces](#Interfaces).
 

@@ -15,6 +15,22 @@ for each supported major release will be supported. To submit a bug or
 enhancement request for a supported release click
 [here](https://github.com/craterdog/go-collection-framework/issues).
 
+### Release v2.0.1 (January 16, 2023)
+ * Implemented enhancement request #20:
+ [Remove Searchable interface support for Array type and decouple List type from Array type.](https://github.com/craterdog/go-collection-framework/issues/20)
+ * Implemented enhancement request #22:
+ [Remove AddAssociation() and AddAssociations() methods from the Associative[K, V] interface.](https://github.com/craterdog/go-collection-framework/issues/22)
+ * Implemented enhancement request #24:
+ [Remove the AddValues() methods from the LIFO and FIFO interfaces.](https://github.com/craterdog/go-collection-framework/issues/24)
+ * Fixed bug #26:
+ [v1 and v2: The collator isn't checking for nil values for interfaces, pointers, maps, arrays and slices.](https://github.com/craterdog/go-collection-framework/issues/26)
+
+### Release v1.10.1 (January 16, 2023)
+ * Implemented enhancement request #15:
+ [Add support for Go struct types in the collator functions.](https://github.com/craterdog/go-collection-framework/issues/15)
+ * Fixed bug #26:
+ [v1 and v2: The collator isn't checking for nil values for interfaces, pointers, maps, arrays and slices.](https://github.com/craterdog/go-collection-framework/issues/26)
+
 ### Release v1.9.1 (January 14, 2023)
  * Deprecated the `Indexed.GoIndex()` method since it is a lower level method.
  * Fixed issue #10: [The collator does not handle tilda types correctly.](https://github.com/craterdog/go-collection-framework/issues/10)

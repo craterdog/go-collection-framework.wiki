@@ -41,7 +41,7 @@ Since all types should represent well defined "things" they are named using
 noun phrases.
 
 #### Structured Types
-A type that contains only _read-writeable_ attributes is structural in nature
+A type that contains only _read–writeable_ attributes is structural in nature
 and should be made public (Capitalized) and should not define any methods. Its
 sole purpose is to represent the structure and give full access to its
 attributes. An example of a structural type is the following:
@@ -54,7 +54,7 @@ type Association[K any, V any] struct {
 ```
 
 Note that an encapsulated type may be chosen over a pure structured type even if
-read-update access to all attributes is allowed. This leads us to constrained
+read–update access to all attributes is allowed. This leads us to constrained
 types.
 
 #### Constrained Types
@@ -101,7 +101,7 @@ func (v *Association[K, V]) SetValue(value V) {
 ```
 
 To summarize, a `Binding[K, V]` (adjective) `Association[K, V]` (noun) binds a
-read-only `key` of type `K` with a setable `value` of type `V`. Since the
+read–only `key` of type `K` with a setable `value` of type `V`. Since the
 attributes are private (lowercase) and stored in a public type `Association`
 (Uppercase) the attributes are only accessible via the methods defined in the
 `Binding[K, V]` interface. The only problem with constrained types is that the
@@ -187,7 +187,7 @@ For coding conventions associated with interfaces see [Interfaces](#Interfaces).
 #### Extended Primitive Types
 The Go native types (`int`, `string`, `[]byte`, etc.) can be extended to
 support methods while preserving their native type compatibility with the
-built-in operations for the Go language. Again it is important to isolate the
+built–in operations for the Go language. Again it is important to isolate the
 implementation of the methods from the code that depends on the extended type.
 This can be done in a similar manner to constrained types as follows:
 
@@ -252,11 +252,8 @@ type RankingFunction func(first any, second any) int
 ### Methods
 Since methods act on instances of types they are named using _verb_ phrases.
 This naming convention differs slightly from the recommended
-[conventions](https://go.dev/doc/effective_go#Getters) concerning "getters".
-We think that clarity and consistency are more important than brevity. There
-is also an added benefit to this convention when writing universal comparison
-functions using reflection. Types with the same getter methods can be used to
-compare two instances of an [encapsulated type](#Encapsulated-Types).
+[conventions](https://go.dev/doc/effective_go#Getters) but we think that
+clarity and consistency are more important than brevity.
 
 To make it easier to spot the target variable in a method implementation we use
 the single character variable name "v" for the target "value" of every method.
@@ -276,13 +273,12 @@ variable name.
 #### Transformer Methods
 A method that transforms the state of an object into a different type of object
 is a transformer method. This type of method is most common when transforming a
-custom type into a Go primitive type (`int`, `string`, `[]byte`, etc.). The
+custom type into a Go primitive type (`int`, `string`, `[]byte`, etc.). The name
 of the method begins with "As" followed by the target type. For example:
  * `AsInteger() int`
  * `AsReal() float64`
- * `AsImaginary() float64`
  * `AsString() string`
- * `AsArray() []T`
+ * `AsArray() []V`
 
 #### Getter Methods
 A method that returns the value of one of the attributes (or characteristics) of
@@ -293,33 +289,45 @@ is reserved for types and variables. Therefore we prefix getter methods with
 "Get" followed by the attribute name. For example:
  * `GetSize() int`
  * `GetPath() string`
- * `GetIndex(value T) int`
- * `GetValues(first, last int) []T`
+ * `GetIndex(value V) int`
+ * `GetValues(first, last int) []V`
+
+There is also an added benefit to this convention when writing universal
+comparison functions using reflection. Types with the same getter methods can be
+used to compare two instances of an [encapsulated type](#Encapsulated-Types).
 
 #### Setter Methods
 A method that sets the value of one of the attributes of a structured type is a
-setter method. Consistent with the getter methods each setter method is prefixed
-with "Set" followed by the attribute name. For example:
+setter method. Setter methods allow the specified value to be validated prior to
+setting the associated attribute. Consistent with the getter methods each setter
+method is prefixed with "Set" followed by the attribute name. For example:
  * `SetPath(path string)`
- * `SetPassphrase(passphrase []rune)`
- * `SetValues(first, last int, values []T)`
+ * `SetPassphrase(oldPhrase, newPhrase []rune)`
+ * `SetValues(first, last int, values []V)`
 
 Note that just because a type has a getter method for an attribute doesn't mean
 that it necessarily should have a setter method for the same attribute. Some
-attributes are designed to be read-only.
+attributes are designed to be **read–only**. A much less common scenario is for
+an attribute to be **update–only**. In this case, there is only a setter and no
+getter for the attribute. This would be the case in the second example method
+above that updates the value of a passphrase without allowing the value to be
+retrieved.
 
 #### Question Methods
 A method that determines whether or not something is true is a question method.
-A question method generally (though not always) begins with a _to be verb_ (i.e.
+A question method generally (though not always) begins with a "to be" verb (i.e.
 "Is", "Am", "Are", "Was", "Were", "Been", "Being") followed by the condition
-that is being checked. Often question methods are used as the pseudo-getter
+that is being checked. Often question methods are used as the pseudo–getter
 method for a boolean attribute.  Here are some examples of question methods:
 
- * `IsActive() bool`
  * `IsEmpty() bool`
+ * `AreReady(orderIds []string) bool`
+ * `WasCancelled(process int) bool`
+ * `BeingProcessed(task Executable) bool`
  * `HasFailed() bool`
- * `WasCancelled() bool`
  * `MatchesText(text string) bool`
+
+The last two examples use non–to–be verbs.
 
 #### Action Methods
 All other methods should perform some _action_ on the target value. If it is
@@ -328,10 +336,10 @@ should be implemented as a library function rather than a method. All action
 methods should be named with a verb phrase denoting the action being performed.
 Here are some examples of action methods:
 
- * `AddValue(value T)`
+ * `AddValue(value V)`
  * `ShuffleValues()`
- * `RemoveTop() T`
- * `EmitToken(token int)`
+ * `RemoveTop() V`
+ * `EmitToken(token *Token)`
 
 ### Interfaces
 Since an interface describes only one aspect of a type or function library we

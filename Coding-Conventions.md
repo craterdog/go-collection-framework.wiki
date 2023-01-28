@@ -442,7 +442,7 @@ concept of an interface, under–the–covers Go really deals with formal sets o
 method signatures. If two interfaces define the same set of method signatures
 they are perceived as the same interface _even if the **symantics** behind each
 interface are completely different_. It's true! Check it out in the Go Playground
-[here](https://go.dev/play/p/b7dyBZAG887).
+[here](https://go.dev/play/p/9n_tAr2nY0i).
 
 This is why Go does not provide any explicit way to tell the compiler that a
 concrete type implements specific interfaces. So the compiler won't tell you

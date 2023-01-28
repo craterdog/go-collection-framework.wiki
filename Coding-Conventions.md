@@ -338,6 +338,8 @@ end of a method name within the interface. In general (not always) an interface
 with a single method doesn't make much sense. Some of the Go packages contain
 interfaces that are named using _noun_ phrases. But since an interface generally
 describes only one aspect of a type an adjective phrase is more appropriate.
+This is a departure from the recommended Go
+[interface naming conventions](https://go.dev/doc/effective_go#interfaces).
 
 In general the methods associated with a type, and the library functions
 associated with a library, can be grouped according to their cohesiveness. A
@@ -347,21 +349,35 @@ well designed interface conveys that cohesiveness quickly and concisely.
 One important goal of a type interface is to isolate the code that uses the type
 from the implementation details of the type. This allows the developers of the
 type to change its implementation without breaking the dependent code. With that
-in mind, a good interface should not depend on anything but native Go types and
-other interfaces. It is also fine for an interface to depend on a structured
+in mind, _a good interface should not depend on anything but native Go types and
+other interfaces_. It is also fine for an interface to depend on a structured
 type or a function type since neither type has a hidden implementation.
 
-Here are a few examples of simple type interfaces:
+Here are a couple examples of simple type interfaces:
 
 ```go
+// This interface defines the methods supported by all angular types.
+type Angular interface {
+	AsDegrees() float64
+	AsRadians() float64
+}
+
 // This interface defines the methods supported by all complex types.
 type Complex interface {
 	GetReal() float64
 	GetImaginary() float64
 	GetMagnitude() float64
-	GetPhase() float64
+	GetPhase() Angular
 }
+```
 
+Notice how the `Complex.GetPhase()` method returns a value of type `Angular`
+which is also an interface.
+
+Interfaces may be more complex as long as the set of methods they define is a
+cohesive set of methods. The following example interfaces demonstrate this:
+
+```
 // This interface defines the methods supported by all temporal elements.
 type Temporal interface {
 	// Return the entire time in specific units.
@@ -388,8 +404,6 @@ type Temporal interface {
 // This interface defines the methods supported by all associative collections
 // whose values consist of key-value pair associations.
 type Associative[K any, V any] interface {
-	AddAssociation(association AssociationLike[K, V])
-	AddAssociations(associations []AssociationLike[K, V])
 	GetKeys() []K
 	GetValue(key K) V
 	GetValues(keys []K) []V
@@ -402,3 +416,12 @@ type Associative[K any, V any] interface {
 	ReverseAssociations()
 }
 ```
+
+Again, each interface only depends on either Go native types or other
+interfaces. A good rule–of–thumb for writing maintainable code is:
+
+> Concrete types depend on abstract types, not the other way around.
+
+The Go language helps enforce this rule by not allowing **circular** dependencies
+between packages.
+

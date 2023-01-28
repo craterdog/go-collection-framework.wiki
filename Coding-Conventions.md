@@ -192,58 +192,38 @@ implementation of the methods from the code that depends on the extended type.
 This can be done in a similar manner to constrained types as follows:
 
 ```go
-// ARRAY IMPLEMENTATION
+import (
+	mat "math"
+)
 
-// This type defines the structure and methods associated with a native array of
-// values. Each value is associated with an implicit positive integer index. The
-// array uses ORDINAL based indexing rather than ZERO based indexing (see the
-// description of what this means in the Sequential interface definition).
-// This type is parameterized as follows:
-//   - V is any type of value.
-type Array[V Value] []V
+// ANGLE IMPLEMENTATION
 
-// STRINGER INTERFACE
+type Angle float64
 
-// This method implements the Go Stringer interface using the canonical
-// formatter.
-func (v Array[V]) String() string {
-	return FormatValue(v)
+// This method returns the normalized value of this angle.
+func (v Angle) GetNormalized() float64 {
+	var normalized float64 = float64(v)
+	var twoPi = 2.0 * mat.Pi
+	if normalized < -twoPi || normalized >= twoPi {
+		// Normalize the angle to the range [-2π..2π).
+		normalized = mat.Remainder(normalized, twoPi)
+	}
+	if normalized < 0.0 {
+		// Normalize the angle to the range [0..2π).
+		normalized = normalized + twoPi
+	}
+	return normalized
 }
-
-// SEQUENTIAL INTERFACE
-
-// This method determines whether or not this array is empty.
-func (v Array[V]) IsEmpty() bool {
-	return len(v) == 0
-}
-
-// This method returns the number of values contained in this array.
-func (v Array[V]) GetSize() int {
-	return len(v)
-}
-
-// This method returns all the values in this array. The values retrieved are in
-// the same order as they are in the array.
-func (v Array[V]) AsArray() []V {
-	var length = len(v)
-	var result = make([]V, length)
-	copy(result, v)
-	return result
-}
-
-// INDEXED INTERFACE
-...
-
 ```
 
 Notice that there are no constructors with this approach. The extended type must
-remain public (Uppercase) so that the standard Go operator continue to work with
+remain public (Uppercase) so that the standard Go operators continue to work with
 instances of the extended type. This also means that there is no way to constrain
 the values of the extended type since they are created using casting:
 
 ```
-var array = Array[int]([]int{1, 2, 3})
-var size = array.GetSize()
+var angle = Angle(8.0)
+var normalized = angle.GetNormalized()
 ```
 
 #### Function Types

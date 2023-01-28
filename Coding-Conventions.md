@@ -1,23 +1,24 @@
 <img src="https://craterdog.com/images/CraterDog.png" width="50%">
 
-### Naming Conventions
-This short document contains the coding conventions and idioms used in this Go
-module. Since clarity is very important, each major Go concept is named using a
-different part of speech:
- * [Type](#Types) names are always _noun_ phrases.
- * [Method](#Methods) names are always _verb_ phrases.
- * [Interface](#Interfaces) names are always _adjective_ phrases.
+### Overview
+This short document contains the coding conventions and idioms used in all
+_Crater Dog Technologies™_ (aka "craterdog") Go modules. Since clarity is very
+important, each major Go concept is named using a different part of speech:
+ * [Type](#Types) names are always **noun** phrases.
+ * [Method](#Methods) names are always **verb** phrases.
+ * [Interface](#Interfaces) names are always **adjective** phrases.
 
-This simple guide provides immediate context to any piece of code in this
-repository.
+This simple guide provides some context to any piece of Go code found in a
+craterdog repository.
 
 ### Packages
-The Go best practices suggest that we keep package names short so that they are
-easy to use in our code. The problem is that the import section can be rather
-cryptic. Instead, we use longer descriptive package names and assign each to a
-short three character variable. This makes package references in the code terse
-(and recognizable) while making the import section informative. Here is an
-example:
+The [Go best practices](https://go.dev/doc/effective_go#package-names) suggest
+that we keep package names short so that they are easy to use in our code. The
+problem is that the import section can be rather cryptic. Instead, we use longer
+descriptive package names and assign each to a short **three** character
+variable (usually the first three letters of the package name excluding any
+version suffix).  This makes package references in the code terse (but still
+recognizable) while making the import section informative. Here is an example:
 ```go
 package elements
 
@@ -30,9 +31,14 @@ import (
 )
 ```
 
+Notice that for consistency, we even use this convention for package names that
+are only three characters long like "fmt". This convention allows that actual
+package that is imported to be changed (as when new versions of the package are
+are released) over time without having to update the code referencing it.
+
 ### Types
 Since all types should represent well defined "things" they are named using
-_noun_ phrases.
+noun phrases.
 
 #### Structured Types
 A type that contains only _read-writeable_ attributes is structural in nature
@@ -53,15 +59,15 @@ types.
 
 #### Constrained Types
 The constrained type approach allows constraints to be enforced on specific
-attributes. For example, the actual implementation of the `Association` type is
-something more like this:
+attributes. For example, the actual implementation of the `Association` type
+could be more like this:
 
 ```go
-// ASSOCIATION INTERFACE
+// BINDING INTERFACE
 
-// This interface defines the methods supported by all association-like types.
-// An association associates a key with a setable value.
-type AssociationLike[K Key, V Value] interface {
+// This interface defines the methods supported by all binding types.
+// A binding type associates a read-only key with a setable value.
+type Binding[K Key, V Value] interface {
 	GetKey() K
 	GetValue() V
 	SetValue(value V)
@@ -69,53 +75,53 @@ type AssociationLike[K Key, V Value] interface {
 
 // ASSOCIATION IMPLEMENTATION
 
-// This constructor creates a new association with the specified key and value.
-func Association[K Key, V Value](key K, value V) AssociationLike[K, V] {
-	return &association[K, V]{key, value}
-}
-
 // This type defines the structure and methods associated with a key-value
 // pair. This type is parameterized as follows:
 //   - K is any type of key.
 //   - V is any type of value.
 //
 // This structure is used by the catalog type to maintain its associations.
-type association[K Key, V Value] struct {
+type Association[K Key, V Value] struct {
 	key   K
 	value V
 }
 
 // This method returns the key for this association.
-func (v *association[K, V]) GetKey() K {
+func (v *Association[K, V]) GetKey() K {
 	return v.key
 }
 
 // This method returns the value for this association.
-func (v *association[K, V]) GetValue() V {
+func (v *Association[K, V]) GetValue() V {
 	return v.value
 }
 
 // This method sets the value of this association to a new value.
-func (v *association[K, V]) SetValue(value V) {
+func (v *Association[K, V]) SetValue(value V) {
 	v.value = value
 }
 ```
 
-Notice that the interface defining the Association type has a "Like" suffix on
-it turning a noun phrase into an adjective phrase. This approach is used for all
-types that implement one or more interfaces.
+To summarize, a `Binding[K, V]` (adjective) `Association[K, V]` (noun) binds a
+read-only `key` of type `K` with a setable `value` of type `V`. Since the
+attributes are private (lowercase) and stored in a public type `Association`
+(Uppercase) the attributes are only accessible via the methods defined in the
+`Binding[K, V]` interface. The only problem with constrained types is that the
+code that depends on a constrained type is dependent on that concrete type
+instead of an abstract interface.
 
 #### Encapsulated Types
-A type that fully encapsulates information should restrict all access to the
-information via its methods. Since encapsulated types have methods, it is
-important to isolate the implementation of the type from other code that
-depends on its interface. This can be done by making the type and its attributes
-private (lowercase) and its methods public (Capitalized), and then adding one or
-more public constructor functions that create an instance of the private type
-and return it **via an interface**. For example:
+To eliminate the concrete dependencies associated with
+[constrained types](#Constrained-Types) we can fully encapsulate a type.
+A type that fully encapsulates information should not expose the concrete
+structure type.  This can be done by making both the structure type and its
+attributes private (both lowercase) and its methods public (Uppercase), and
+then adding one or more public constructor functions that each create an
+instance of the private structure type but return it **via an interface**.
+For example:
 
 ```go
-// LIST INTERFACE
+// LIST-LIKE INTERFACE
 
 // This interface consolidates all the interfaces supported by list-like
 // collections.
@@ -125,13 +131,14 @@ type ListLike[V Value] interface {
 	...
 }
 
-// This constructor creates a new empty list and returns it via an interface.
+// LIST IMPLEMENTATION
+
+// This constructor creates a new empty list and returns it via its abstract
+// interface.
 func List[V Value]() ListLike[V] {
 	values := make([]V, 0, 4)
 	return &list[V]{values}
 }
-
-// LIST IMPLEMENTATION
 
 // This type defines the structure and methods associated with a list of values.
 type list[V Value] struct {
@@ -166,8 +173,8 @@ func (v *list[V]) AsArray() []V {
 Notice that everything in the implementation references interfaces rather than
 specific types. That means that the only place where a specific type must be
 referenced is when creating a new instance of that type. This approach makes it
-easy to swap in new implementations without changing the interfaces or
-implementation code.
+easy to swap in a new implementation of an abstract type without changing the
+interfaces or any code dependent on those interfaces.
 
 For coding conventions associated with interfaces see [Interfaces](#Interfaces).
 

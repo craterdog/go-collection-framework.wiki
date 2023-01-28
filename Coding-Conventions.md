@@ -111,12 +111,12 @@ instead of an abstract interface.
 #### Encapsulated Types
 To eliminate the concrete dependencies associated with
 [constrained types](#Constrained-Types) we can fully encapsulate a type.
-A type that fully encapsulates information should not expose the concrete
-structure type.  This can be done by making both the structure type and its
+A type that fully encapsulates information should not expose its concrete
+structure.  This can be done by making both the structure type and its
 attributes private (both lowercase) and its methods public (Uppercase). To
-this now private structure type we add one or more public (Uppercase)
-constructor functions that each create an instance of the private structure type
-but return it via an **abstract type**.
+this—now private structure type—we add one or more public (Uppercase)
+constructor functions that each create an instance of the private structure but
+return it via an **abstract type**.
 
 An abstract type is an interface that combines a set of other interfaces.
 Since an abstract type is an interface we give it a name that is an adjective
@@ -185,11 +185,11 @@ without changing the interfaces or any code dependent on those interfaces.
 For coding conventions associated with interfaces see [Interfaces](#Interfaces).
 
 #### Extended Primitive Types
-The Go primitive types (`int`, `string`, `[]byte`, etc.) can be extended to
-support methods while preserving their primitive type compatibility with the
+The Go native types (`int`, `string`, `[]byte`, etc.) can be extended to
+support methods while preserving their native type compatibility with the
 built-in operations for the Go language. Again it is important to isolate the
 implementation of the methods from the code that depends on the extended type.
-This can be done in a similar manner to encapsulated types as follows:
+This can be done in a similar manner to constrained types as follows:
 
 ```go
 // ARRAY IMPLEMENTATION
@@ -236,7 +236,15 @@ func (v Array[V]) AsArray() []V {
 
 ```
 
-Again, for coding conventions associated with interfaces see [Interfaces](#Interfaces).
+Notice that there are no constructors with this approach. The extended type must
+remain public (Uppercase) so that the standard Go operator continue to work with
+instances of the extended type. This also means that there is no way to constrain
+the values of the extended type since they are created using casting:
+
+```
+var array = Array[int]([]int{1, 2, 3})
+var size = array.GetSize()
+```
 
 #### Function Types
 The signature of a function can be used as a type. This makes it easy to pass

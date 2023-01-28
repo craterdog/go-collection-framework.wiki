@@ -260,7 +260,7 @@ the single character variable name "v" for the target "value" of every method.
 Therefore the declaration of each method has the same form:
 
 ```go
-func (v *TargetType) MethodName(...) ... {
+func (v *targetType) MethodName(...) ... {
 	...
 }
 ```

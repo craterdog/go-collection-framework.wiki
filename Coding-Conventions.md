@@ -251,17 +251,15 @@ type RankingFunction func(first any, second any) int
 
 ### Methods
 Since methods act on instances of types they are named using _verb_ phrases.
-This naming convention differs slightly from the convention recommended by the
-Gopher community concerning "getters". We think that clarity and consistency are
-more important than brevity.
+This naming convention differs slightly from the recommended
+[conventions](https://go.dev/doc/effective_go#Getters) concerning "getters".
+We think that clarity and consistency are more important than brevity. There
+is also an added benefit to this convention when writing universal comparison
+functions using reflection. Types with the same getter methods can be used to
+compare two instances of an [encapsulated type](#Encapsulated-Types).
 
 To make it easier to spot the target variable in a method implementation we use
 the single character variable name "v" for the target "value" of every method.
-This also makes it easier to use a method from one type as a template when
-creating a similar method for a different type. When copying or moving
-statements from one method to another there is no need to change the target
-variable name.
-
 Therefore the declaration of each method has the same form:
 
 ```go
@@ -269,6 +267,11 @@ func (v *TargetType) MethodName(...) ... {
 	...
 }
 ```
+
+This also makes it easier to use a method from one type as a template when
+creating a similar method for a different type. When copying or moving
+statements from one method to another there is no need to change the target
+variable name.
 
 #### Transformer Methods
 A method that transforms the state of an object into a different type of object

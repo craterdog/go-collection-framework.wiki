@@ -201,7 +201,7 @@ import (
 type Angle float64
 
 // This method returns the normalized value of this angle.
-func (v Angle) GetNormalized() float64 {
+func (v Angle) AsNormalized() float64 {
 	var normalized float64 = float64(v)
 	var twoPi = 2.0 * mat.Pi
 	if normalized < -twoPi || normalized >= twoPi {

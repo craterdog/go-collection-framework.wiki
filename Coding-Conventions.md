@@ -437,28 +437,30 @@ The Go language helps enforce this rule by not allowing **circular** dependencie
 between packages.
 
 #### Abstract Types
-A fun fact about the Go language is that inspite of the fact that Go has the
-concept of an interface, under–the–covers Go really deals with formal sets of
-method signatures. If two interfaces define the same set of method signatures
-they are perceived as the same interface _even if the **symantics** behind each
-interface are completely different_. It's true! Check it out in the Go Playground
-[here](https://go.dev/play/p/9n_tAr2nY0i).
+A fun fact about the Go language is that in spite of the fact that Go has the
+concept of an interface, under–the–covers Go really deals with formal—as in
+mathematical—sets of method signatures. If two interfaces define the same set of
+method signatures they are perceived as the same interface _even if the
+**symantics** behind each interface are completely different_. It's true! Check
+it out in the Go Playground [here](https://go.dev/play/p/9n_tAr2nY0i).
 
-This is why Go does not provide any explicit way to tell the compiler that a
-concrete type implements specific interfaces. So the compiler won't tell you
-if you forgot a method from one of the interfaces (or more likely, notice when
-a new method signature has been added to an interface).
+This is why Go does not provide an explicit way to tell the compiler that a
+concrete type implements specific interfaces. The compiler won't tell you if you
+forgot a method from one of the interfaces—or more likely, notice when a new
+method signature has been added to an interface.
 
 Fortunately, there is a nice way to structure your interfaces such that the
 compiler **will** notice when a method is missing from a concrete type. As
-stated in the [encapsulated types](#Encapsulated-Types) section, The constructor
-for a concrete type should return an abstract type rather than a pointer to the
-concrete structure.
+stated in the [encapsulated types](#Encapsulated-Types) section, the constructor
+for a concrete type should return an abstract type interface rather than a
+pointer to the concrete structure type.
 
 The abstract type consolidates all of the interfaces that must be supported by
 concrete examples of that type. For example, a concrete `List` type must support
 all of the interfaces defined in the abstract `ListLike` type. Here are some
-good examples of the abstract types associated with specific collections:
+good examples of the abstract types associated with specific collections found
+in the
+[https://github.com/craterdog/go-collection-framework](https://github.com/craterdog/go-collection-framework/wiki):
 
 ```go
 // This interface consolidates all the interfaces supported by catalog-like
@@ -506,7 +508,7 @@ type StackLike[V Value] interface {
 
 Remember, each abstract type is a set of **interfaces**—not a set of methods.
 Since the abstract type defines **all** the methods that must be supported by
-a concrete type that implements it, the compiler will generate an error when
+a concrete type that implements it, the compiler **will** generate an error when
 the constructor for the concrete type tries to return an incomplete abstract
 type. A pretty useful technique! To see the complete set of abstract interfaces
 and abstract types from the above example click

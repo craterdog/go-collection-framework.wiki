@@ -221,7 +221,7 @@ remain public (Uppercase) so that the standard Go operators continue to work wit
 instances of the extended type. This also means that there is no way to constrain
 the values of the extended type since they are created using casting:
 
-```
+```go
 var angle = Angle(8.0)
 var normalized = angle.GetNormalized()
 ```
@@ -388,7 +388,7 @@ which is also an interface.
 Interfaces may be more complex as long as the set of methods they define is a
 cohesive set of methods. The following example interfaces demonstrate this:
 
-```
+```go
 // This interface defines the methods supported by all temporal elements.
 type Temporal interface {
 	// Return the entire time in specific units.

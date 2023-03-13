@@ -9,7 +9,7 @@ does add the relevent collection interfaces to the native Go types making them
 easier to use as well. The framework also generate a canonically formatted
 string for each type of collection making logging and debugging easier.
 
-![Sequential](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Sequential.jpg)
+![Sequence](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Sequence.jpg)
 
 Each collection type allows the [traversal](Iterators) of the values maintained
 by the collection.

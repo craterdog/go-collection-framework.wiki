@@ -36,6 +36,26 @@ are only three characters long like "fmt". This convention allows that actual
 package that is imported to be changed (as when new versions of the package are
 are released) over time without having to update the code referencing it.
 
+### Modules
+The versioning of modules written with the Go language is somewhat confusing.
+The files for the "first" version of a module must be in the module's root
+directory. Those files will either be considered version "v0" or "v1" depending
+on whether or not the release is stable.
+
+Module versions "v2" and greater require their own corresponding subdirectories
+under the module's root directory.  The result is that one ends up with obsolete
+files in the root directory with the latest versions in there own directories.
+Someone looking at the files for the first time will see the obsolete ones first
+which make no sense. 
+
+This clutter is unacceptable, the folks at Google™ really should be embarrassed
+by this design.  It would have made more sense if "v1" could have its own
+subdirectory and the "v0" files removed after "v1" was released but alas...
+
+Nevertheless we must work around this problem so we have chosen to start each
+module at version "v2" thus providing consistency across versions and
+eliminating the clutter.
+
 ### Types
 Since all types should represent well defined "things" they are named using
 noun phrases.

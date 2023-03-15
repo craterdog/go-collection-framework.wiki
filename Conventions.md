@@ -20,11 +20,11 @@ the release is stable.
 
 Module versions "v2" and greater require their own corresponding subdirectories
 under the module's root directory.  The result is that one ends up with obsolete
-files in the root directory with the latest versions in there own subdirectories.
-Someone looking at the project for the first time will see the obsolete ones
+files in the root directory with the latest versions in their own subdirectories.
+Someone looking at the project for the first time will see the obsolete files
 first which make no sense at all. 
 
-This type of clutter is unacceptable. The folks at Google™ should be very
+This type of clutter is unacceptable. The folks at Google™ must be very
 embarrassed by this design.  It would have made some sense if "v1" could have
 its own subdirectory and the "v0" files removed after "v1" was released but
 alas...

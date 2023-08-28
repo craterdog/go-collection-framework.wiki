@@ -15,6 +15,15 @@ for each supported major release will be supported. To submit a bug or
 enhancement request for a supported release click
 [here](https://github.com/craterdog/go-collection-framework/issues).
 
+### Release v2.2.0 (August 28, 2023)
+ * Changed tabs to 4 spaces in all output for consistency.
+ * Added a utility that can read in the formatted output for a collection to
+ assist with loading and storing configurations.
+
+### Release v2.1.0 (March 14, 2023)
+ * The v1 code has been removed and will no longer be supported. This version of
+ the v2 code is the latest and will be used as the starting point going forward.
+
 ### Release v2.0.1 (January 16, 2023)
  * Implemented enhancement request #20:
  [Remove Searchable interface support for Array type and decouple List type from Array type.](https://github.com/craterdog/go-collection-framework/issues/20)

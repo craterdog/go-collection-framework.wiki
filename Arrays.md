@@ -15,7 +15,7 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v2"
+	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {

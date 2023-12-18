@@ -1,7 +1,7 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A stack is a collection that provides _last-in-first-out_ (LIFO) symantics. They
+A stack is a collection that provides _last-in-first-out_ (LIFO) semantics. They
 are often used during recursive processing and therefore allow a maximum capacity
 to be set.
 
@@ -16,7 +16,7 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v2"
+	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {

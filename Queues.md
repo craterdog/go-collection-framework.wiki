@@ -1,7 +1,7 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A queue is a collection that provides _first-in-first-out_ (FIFO) symantics.
+A queue is a collection that provides _first-in-first-out_ (FIFO) semantics.
 Queues are often used for communication between different processes and
 therefore enforce synchronized access.
 
@@ -17,7 +17,7 @@ package main
 import (
 	fmt "fmt"
 	syn "sync"
-	col "github.com/craterdog/go-collection-framework/v2"
+	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {

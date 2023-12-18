@@ -23,14 +23,14 @@ of 0 since _neither_ slot has any values appearing before it in the sequence.
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
-use of iterators.
+use of iterator agents.
 
 ```go
 package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v2"
+	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {

@@ -15,6 +15,11 @@ for each supported major release will be supported. To submit a bug or
 enhancement request for a supported release click
 [here](https://github.com/craterdog/go-collection-framework/issues).
 
+### Release v3.0.0 (December 17, 2023)
+ * This is a new major version release that addresses some of the weaknesses
+   of `v2`.  For the full list of changes included in this release click
+   [here](https://github.com/craterdog/go-collection-framework/blob/main/v3/CHANGES.md).
+
 ### Release v2.2.0 (August 28, 2023)
  * Changed tabs to 4 spaces in all output for consistency.
  * Added a utility that can read in the formatted output for a collection to

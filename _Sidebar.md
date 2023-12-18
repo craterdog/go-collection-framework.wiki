@@ -1,9 +1,14 @@
 * [Overview](Home)
-* [Arrays](Arrays)
-* [Lists](Lists)
-* [Sets](Sets)
-* [Maps](Maps)
-* [Catalogs](Catalogs)
-* [Stacks](Stacks)
-* [Queues](Queues)
-* [Iterators](Iterators)
+* Primitive Collections
+   * [Arrays](Arrays)
+   * [Maps](Maps)
+* Canonical Collections
+   * [Lists](Lists)
+   * [Sets](Sets)
+   * [Stacks](Stacks)
+   * [Queues](Queues)
+   * [Catalogs](Catalogs)
+* Collection Agents
+   * [Iterators](Iterators)
+   * [Parsers](Parsers)
+   * [Formatters](Formatters)

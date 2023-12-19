@@ -19,7 +19,8 @@ A `Formatter` can be instantiated with a specified maximum depth and then used
 multiple times to format different values.
 ```go
 	var formatter = col.Formatter().WithSpecificDepth(4)
-	var source = formatter.FormatCollection(collection)
+	var valueSource = formatter.FormatValue(value)
+	var collectionSource = formatter.FormatCollection(collection)
 ```
 
 Or, class functions can be called directly on the `Formatter` class namespace
@@ -29,7 +30,7 @@ which create and use a default `Formatter` instance for each call.
 ```
 
 In either case, a call to retrieve the `Formatter()` class namespace must be
-made.
+created first.
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

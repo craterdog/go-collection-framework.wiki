@@ -1,7 +1,7 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A parser is an agent that processes an array of bytes representing the string
+A `Parser` is an agent that processes an array of bytes representing the string
 version of a Go collection and returns the corresponding collection.  The byte
 array must contain a string formatted using Crater Dog Collection Notation™
 (CDCN) defined
@@ -9,9 +9,27 @@ array must contain a string formatted using Crater Dog Collection Notation™
 
 ![Parsers](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Parsers.jpg)
 
+There are two ways to use a `Parser`:
+
+A `Parser` can be instantiated with a specified source byte array.
+```go
+	var parser = col.Parser().FromSource(source)
+	var collection = parser.ParseCollection()
+```
+
+Or, a class function can be called directly on the `Parser` class namespace
+which automatically creates and uses a `Parser` instance.
+```go
+	var collection = col.Parser().ParseCollection(source)
+```
+
+In either case, an instance of the `Parser()` class namespace must be created
+first, and the instance of the `Parser` itself can only be used to parse a
+single source byte array.
+
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
-use of parser agents.
+use of `Parser` agents.
 
 ```go
 package main
@@ -78,8 +96,8 @@ Here is the output from running this example:
 The output string does in fact _nearly_ match the inputted source string.  The
 only difference is in the ordering of the associations in the map.  The Go
 primitive `map` datatype randomizes the order of its associations.  The
-collection framework Catalog class does not have this problem.  Its associations
-are maintained in the order that they were added to the Catalog and can be
-sorted using any sorting function as well.
+collection framework `Catalog[Key, Value]` class does not have this problem.
+Its associations are maintained in the order that they were added to the
+`Catalog[Key, Value]` and can be sorted using any sorting function as well.
 
 [Try it out in the Go Playground...](https://go.dev/play/p/mIZHhypWLEl)

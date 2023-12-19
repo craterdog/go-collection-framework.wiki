@@ -1,16 +1,39 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-A formatter is an agent that operates on one or more values.  It produces that
-canonical string form for the value as defined in the Crater Dog Syntax Notation™
-(CDSN) file located
+A `Formatter` is an agent that operates on a single value, or a sequence of
+values.  It produces that canonical string form for the value as defined in the
+Crater Dog Syntax Notation™ (CDSN) file located
 [here](https://github.com/craterdog/go-collection-framework/blob/main/v3/cdcn.cdsn).
 
 ![Formatters](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Formatters.jpg)
 
+An optional maximum depth can be specified that limits the number of levels of a
+hierarchical structure that will be formatted.  When the number of levels exceeds
+the maximum depth the rest of the levels are replaced with "...".  The default
+maximum depth is 8 levels.
+
+There are two ways to use a `Formatter`:
+
+A `Formatter` can be instantiated with a specified maximum depth and then used
+multiple times to format different values.
+```go
+	var formatter = col.Formatter().WithSpecificDepth(4)
+	var source = formatter.FormatCollection(collection)
+```
+
+Or, class functions can be called directly on the `Formatter` class namespace
+which create and use a default `Formatter` instance for each call.
+```go
+	var source = col.Formatter().FormatCollection(collection)
+```
+
+In either case, a call to retrieve the `Formatter()` class namespace must be
+made.
+
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
-use of formatter agents.
+use of `Formatter` agents.
 
 ```go
 package main

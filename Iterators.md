@@ -1,11 +1,12 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Overview
-An iterator is an agent that operates on a sequence of values. It has a ratchet
-based system that locks into the slots between the values in the sequence. At
-each slot the iterator has access to the _previous_ value and _next_ value in the
-sequence (assuming they exist). The slot at the start of the collection has no
-previous value, and the slot at the end of the collection has no next value.
+An `Iterator[Value]` is an agent that operates on a sequence of values. It has a
+ratchet based system that locks into the slots between the values in the
+sequence. At each slot the `Iterator[Value]` has access to the _previous_ value
+and _next_ value in the sequence (assuming they exist). The slot at the start of
+the collection has no previous value, and the slot at the end of the collection
+has no next value.
 
 ![Slots](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Slots.jpg)
 
@@ -23,20 +24,22 @@ of 0 since _neither_ slot has any values appearing before it in the sequence.
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
-use of iterator agents.
+use of `Iterator[Value]` agents.
 
 ```go
 package main
 
 import (
 	fmt "fmt"
+
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
-	// Create a list and iterator for it.
-	var list = col.ListFromArray[string]([]string{"foo", "bar", "baz"})
-	var iterator = col.Iterator[string](list)
+	// Create a List and an Iterator for it.
+	var array = col.Array[string]().FromArray([]string{"foo", "bar", "baz"})
+	var list = col.List[string]().FromSequence(array)
+	var iterator = list.GetIterator()
 
 	// Iterate over the values in order.
 	fmt.Println("The list values in order:")
@@ -45,13 +48,13 @@ func main() {
 		fmt.Println("\tvalue:", value)
 	}
 
-	// Go to a specific value in the list.
+	// Go to a specific value in the List.
 	iterator.ToSlot(2)
 	var value = iterator.GetPrevious()
-	fmt.Println("The second value in the list is:", value)
+	fmt.Println("The second value in the List is:", value)
 
 	// Iterate over the values in reverse order.
-	fmt.Println("The list values in reverse order:")
+	fmt.Println("The List values in reverse order:")
 	iterator.ToEnd()
 	for iterator.HasPrevious() {
 		var value = iterator.GetPrevious()
@@ -59,4 +62,4 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/i7elNfv3Hyd)
+[Try it out in the Go Playground...](https://go.dev/play/p/3w3HQHoSgoG)

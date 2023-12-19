@@ -37,9 +37,9 @@ var source = []byte(`[
         3
     ](array)
     "map": [
+        "alpha": 1
         "beta": 2
         "gamma": 3
-        "alpha": 1
     ](map)
 ](Catalog)
 `)
@@ -69,12 +69,17 @@ Here is the output from running this example:
         3
     ](array)
     "map": [
-        "beta": 2
         "gamma": 3
         "alpha": 1
+        "beta": 2
     ](map)
 ](Catalog)
 ```
-The output string does in fact match the inputted source string.
+The output string does in fact _nearly_ match the inputted source string.  The
+only difference is in the ordering of the associations in the map.  The Go
+primitive `map` datatype randomizes the order of its associations.  The
+collection framework Catalog class does not have this problem.  Its associations
+are maintained in the order that they were added to the Catalog and can be
+sorted using any sorting function as well.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/viS7DWQ9lXx)
+[Try it out in the Go Playground...](https://go.dev/play/p/mIZHhypWLEl)

@@ -15,6 +15,19 @@ for each supported major release will be supported. To submit a bug or
 enhancement request for a supported release click
 [here](https://github.com/craterdog/go-collection-framework/issues).
 
+### Release v3.0.1 (December 18, 2023)
+ * Fixed spelling error in the regular expression for matching collection
+   contexts in the scanner.go file.
+ * Changed parser.go file to return native Go arrays and maps for collections
+   marked with contexts of "array" or "map" (lowercase rather than uppercase).
+ * Added tests to the test directory that make sure the round trip parsing and
+   formatting of native Go arrays and maps works correctly.
+ * Reordered the methods in the Ratcheted interface to be in alphabetical order.
+ * Changed the "array" argument to "values" in the `SortingFunction` and
+   `Systematic` interface.
+ * Changed the "sequence" argument to either "values" or "associations" as
+   appropriate in the `FromSequence` constructors.
+
 ### Release v3.0.0 (December 17, 2023)
  * This is a new major version release that addresses some of the weaknesses
    of `v2`.  For the full list of changes included in this release click

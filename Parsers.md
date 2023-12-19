@@ -17,11 +17,34 @@ package main
 
 import (
 	fmt "fmt"
+
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
+var source = []byte(`[
+    "boolean": true
+    "unsigned": 0xa
+    "integer": 42
+    "float": 0.125
+    "complex": (3.0-4.0i)
+    "rune": '☺'
+    "string": "Hello World!"
+    "array": [
+        1
+        2
+        3
+    ](array)
+    "map": [
+        "beta": 2
+        "gamma": 3
+        "alpha": 1
+    ](map)
+](Catalog)
+`)
+
 func main() {
-	// TBD...
+	var collection = col.Parser().ParseCollection(source)
+	fmt.Println(collection)
 }
 ```
-[Try it out in the Go Playground...](https://...)
+[Try it out in the Go Playground...](https://go.dev/play/p/Dbug6FTfJT_o)

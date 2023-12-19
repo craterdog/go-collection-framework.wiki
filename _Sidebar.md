@@ -2,7 +2,7 @@
 * Primitive Collections
    * [Arrays](Arrays)
    * [Maps](Maps)
-* Canonical Collections
+* Standard Collections
    * [Lists](Lists)
    * [Sets](Sets)
    * [Stacks](Stacks)

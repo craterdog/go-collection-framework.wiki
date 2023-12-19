@@ -21,28 +21,21 @@ import (
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
-var v1 bool = true
-var v2 uint = 0xa
-var v3 int = 42
-var v4 float64 = 0.125
-var v5 complex128 = 3 - 4i
-var v6 rune = '☺'
-var v7 string = "Hello World!"
-var v8 = []int{1, 2, 3}
-var v9 = map[string]int{"alpha": 1, "beta": 2, "gamma": 3}
+// Define "zero" values for each primitive Go type.
+var v1 bool
+var v2 uint
+var v3 int
+var v4 float64
+var v5 complex128
+var v6 rune
+var v7 string
+var v8 []string
+var v9 map[string]int
 
 func main() {
-	var catalog = col.Catalog[string, any]().Empty()
-	catalog.SetValue("boolean", v1)
-	catalog.SetValue("unsigned", v2)
-	catalog.SetValue("integer", v3)
-	catalog.SetValue("float", v4)
-	catalog.SetValue("complex", v5)
-	catalog.SetValue("rune", v6)
-	catalog.SetValue("string", v7)
-	catalog.SetValue("array", v8)
-	catalog.SetValue("map", v9)
-	fmt.Println(catalog)
+	var collection = col.Array[any]().FromArray([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
+	var source = col.Formatter().FormatCollection(collection)
+	fmt.Println(source)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/yYSlVUUojNL)
+[Try it out in the Go Playground...](https://go.dev/play/p/o9F39oCZYa4)

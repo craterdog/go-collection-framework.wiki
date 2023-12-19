@@ -61,4 +61,18 @@ func main() {
 	fmt.Println(source)
 }
 ```
+The resulting output is in Crater Dog Collection Notation™:
+```
+[
+    false
+    0x0
+    0
+    0.0
+    (0.0+0.0i)
+    '\x00'
+    ""
+    [ ](array)
+    [:](map)
+](Array)
+```
 [Try it out in the Go Playground...](https://go.dev/play/p/o9F39oCZYa4)

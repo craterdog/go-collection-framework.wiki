@@ -17,17 +17,18 @@ package main
 
 import (
 	fmt "fmt"
+
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
 	// Create a new list using an array to initialize it.
-	var list = col.ListFromArray([]string{"bar", "foo", "bax"})
+	var list = col.List[string]().FromArray([]string{"bar", "foo", "bax"})
 	fmt.Println("The initialized list:", list)
 
 	// Add some more values to the list.
-	list.AddValue("fuz")
-	list.AddValue("box")
+	list.AppendValue("fuz")
+	list.AppendValue("box")
 	fmt.Println("The augmented list:", list)
 
 	// Change a value in the list.
@@ -55,4 +56,4 @@ func main() {
 	fmt.Println("The empty list:", list)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/K2WfXbVg28M)
+[Try it out in the Go Playground...](https://go.dev/play/p/h5o5qebuxZM)

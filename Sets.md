@@ -17,31 +17,40 @@ package main
 
 import (
 	fmt "fmt"
+
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
+	// Retrieve the namespace for the Set class.
+	var Set = col.Set[string]()
+
 	// Create two sets with overlapping values.
-	var set1 = col.SetFromArray[string]([]string{"alpha", "beta", "gamma"})
+	var set1 = Set.FromArray([]string{"alpha", "beta", "gamma"})
 	fmt.Println("The first set is:", set1)
-	var set2 = col.SetFromArray[string]([]string{"beta", "gamma", "delta"})
+	var set2 = Set.FromString(`[
+    "beta"
+    "gamma"
+    "delta"
+](Set)
+`)
 	fmt.Println("The second set is:", set2)
 
 	// Find the logical union of the two sets.
-	fmt.Println("The union of the two sets is:", col.Or(set1, set2))
+	fmt.Println("The union of the two sets is:", Set.Or(set1, set2))
 
 	// Find the logical difference between the two sets.
-	fmt.Println("The first set minus the second set is:", col.Sans(set1, set2))
+	fmt.Println("The first set minus the second set is:", Set.Sans(set1, set2))
 
 	// Find the logical intersection of the two sets.
-	fmt.Println("The intersection of the two sets is:", col.And(set1, set2))
+	fmt.Println("The intersection of the two sets is:", Set.And(set1, set2))
 
 	// Find the logical exclusion of the two sets.
-	fmt.Println("The exclusion of the two sets is:", col.Xor(set1, set2))
+	fmt.Println("The exclusion of the two sets is:", Set.Xor(set1, set2))
 
 	// Add an existing value to a set.
 	set1.AddValue("beta")
 	fmt.Println("Adding an existing value to a set does not change it:", set1)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/SqEBpOFyhl7)
+[Try it out in the Go Playground...](https://go.dev/play/p/U8prHFv1Kdv)

@@ -17,20 +17,21 @@ package main
 
 import (
 	fmt "fmt"
+
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
-	// Wrap a native map with the initial associations.
-	var m = col.Map[string, int](map[string]int{
-		"foo": 1,
-		"bar": 2,
-		"baz": 3,
-	})
-	fmt.Println("The initial map:", m)
+	// Retrieve the namespace for the Catalog class.
+	var Catalog = col.Catalog[string, int64]()
 
-	// Create a new catalog using the map to initialize it.
-	var catalog = col.CatalogFromSequence[string, int](m)
+	// Create a new catalog using a CDCN formatted string to initialize it.
+	var catalog = Catalog.FromString(`[
+    "foo": 1
+    "bar": 2
+    "baz": 3
+](Catalog)
+`)
 	fmt.Println("The initialized catalog:", catalog)
 
 	// Add a new association to the catalog.
@@ -54,11 +55,11 @@ func main() {
 
 	// Remove a value from the catalog.
 	value = catalog.RemoveValue("foo")
-	fmt.Println("The updated catalog:", catalog)
+	fmt.Println("The smaller catalog:", catalog)
 
 	// Change an existing value in the catalog.
 	catalog.SetValue("baz", 5)
 	fmt.Println("The updated catalog:", catalog)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/bM4O5P86aXo)
+[Try it out in the Go Playground...](https://go.dev/play/p/8OvY15koQ4n)

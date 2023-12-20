@@ -15,12 +15,13 @@ package main
 
 import (
 	fmt "fmt"
+
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
 	// Create a new wrapped map.
-	var m = col.Map[string, int](map[string]int{
+	var m = col.Map[string, int]().FromMap(map[string]int{
 		"foo": 1,
 		"bar": 2,
 	})
@@ -47,4 +48,4 @@ func main() {
 	fmt.Println("The map is now:", m)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/_CZBDqwk2dJ)
+[Try it out in the Go Playground...](https://go.dev/play/p/JRh4ugrjGyJ)

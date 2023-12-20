@@ -15,12 +15,13 @@ package main
 
 import (
 	fmt "fmt"
+
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
 	// Create a new wrapped array.
-	var array = col.Array[string]([]string{"foo", "bar", "baz"})
+	var array = col.Array[string]().FromArray([]string{"foo", "bar", "baz"})
 	fmt.Println("The array is:", array)
 
 	// Retrieve the first value in the array.
@@ -38,4 +39,4 @@ func main() {
 	fmt.Println("The updated array is:", array)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/XDliHo0BZ7h)
+[Try it out in the Go Playground...](https://go.dev/play/p/TZF0a5xlWAh)

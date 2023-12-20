@@ -16,12 +16,13 @@ package main
 
 import (
 	fmt "fmt"
+
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
 	// Create a new empty stack.
-	var stack = col.Stack[string]()
+	var stack = col.Stack[string]().Empty()
 	fmt.Println("The empty stack:", stack)
 
 	// Add some values to it.
@@ -43,8 +44,9 @@ func main() {
 
 	// Remove all values from the stack.
 	stack.RemoveAll()
+	fmt.Println("The stack with no more values on it:", stack)
 	var isEmpty = stack.IsEmpty()
 	fmt.Println("The stack is now empty?", isEmpty)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/nNm_8veXRHe)
+[Try it out in the Go Playground...](https://go.dev/play/p/IgR9pbh8RTP)

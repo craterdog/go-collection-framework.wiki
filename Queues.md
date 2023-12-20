@@ -17,16 +17,20 @@ package main
 import (
 	fmt "fmt"
 	syn "sync"
+
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
+	// Retrieve the namespace for the Queue class.
+	var Queue = col.Queue[int]()
+
 	// Create a wait group for synchronization.
 	var wg = new(syn.WaitGroup)
 	defer wg.Wait()
 
 	// Create a new queue with a specific capacity.
-	var queue = col.QueueWithCapacity[int](12)
+	var queue = Queue.WithCapacity(12)
 	fmt.Println("The empty queue:", queue)
 
 	// Add some values to the queue.
@@ -59,4 +63,4 @@ func main() {
 	queue.CloseQueue()
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/pqk8lE3Zq9j)
+[Try it out in the Go Playground...](https://go.dev/play/p/lnTFWDhrOb0)

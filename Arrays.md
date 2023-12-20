@@ -20,23 +20,53 @@ import (
 )
 
 func main() {
-	// Create a new wrapped array.
-	var array = col.Array[string]().FromArray([]string{"foo", "bar", "baz"})
-	fmt.Println("The array is:", array)
+	// Retrieve the namespace for the Array class.
+	var Array = col.Array[string]()
 
-	// Retrieve the first value in the array.
+	// Create a new wrapped Array.
+	var array = Array.FromArray([]string{"foo", "bar", "baz"})
+	fmt.Println("The Array is:", array)
+
+	// Retrieve the first value in the Array.
 	var first = array.GetValue(1)
 	fmt.Println("The first value is:", first)
 
-	// Retrieve the last value in the array using negative indexing.
+	// Retrieve the last value in the Array using negative indexing.
 	var last = array.GetValue(-1)
 	fmt.Println("The last value is:", last)
 
-	// Set the second value in the array to a new value.
+	// Set the second value in the Array to a new value.
 	array.SetValue(2, "fuz")
 	var second = array.GetValue(2)
 	fmt.Println("The second value is now:", second)
-	fmt.Println("The updated array is:", array)
+	fmt.Println("The updated Array is:", array)
+
+	// Sort the values in the Array.
+	array.SortValues()
+	fmt.Println("The sorted Array is:", array)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/TZF0a5xlWAh)
+The resulting output is:
+```
+The Array is: [
+    "foo"
+    "bar"
+    "baz"
+](Array)
+
+The first value is: foo
+The last value is: baz
+The second value is now: fuz
+The updated Array is: [
+    "foo"
+    "fuz"
+    "baz"
+](Array)
+
+The sorted Array is: [
+    "baz"
+    "foo"
+    "fuz"
+](Array)
+```
+[Try it out in the Go Playground...](https://go.dev/play/p/nXA8P_6ftvv)

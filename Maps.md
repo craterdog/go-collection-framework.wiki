@@ -20,32 +20,68 @@ import (
 )
 
 func main() {
-	// Create a new wrapped map.
-	var m = col.Map[string, int]().FromMap(map[string]int{
+	// Retrieve the namespace for the Map class.
+	var Map = col.Map[string, int]()
+
+	// Create a new wrapped Map.
+	var map_ = Map.FromMap(map[string]int{
 		"foo": 1,
 		"bar": 2,
 	})
-	fmt.Println("The map is:", m)
+	fmt.Println("The initial Map is:", map_)
 
-	// Add a new association.
-	m.SetValue("baz", 3)
-	fmt.Println("The map is now:", m)
+	// Add a new Association.
+	map_.SetValue("baz", 3)
+	fmt.Println("The augmented Map is now:", map_)
 
 	// Retrieve a couple values.
-	var one = m.GetValue("foo")
+	var one = map_.GetValue("foo")
 	fmt.Println("The \"foo\" value is:", one)
-	var three = m.GetValue("baz")
+	var three = map_.GetValue("baz")
 	fmt.Println("The \"baz\" value is:", three)
 
-	// Change the value of one of the associations.
-	m.SetValue("bar", 42)
-	var answer = m.GetValue("bar")
+	// Change the value of an Association.
+	map_.SetValue("bar", 42)
+	var answer = map_.GetValue("bar")
 	fmt.Println("The \"bar\" value is now:", answer)
-	fmt.Println("The map is now:", m)
+	fmt.Println("The updated Map is:", map_)
 
-	// Remove one of the associations.
-	m.RemoveValue("baz")
-	fmt.Println("The map is now:", m)
+	// Remove an Association.
+	map_.RemoveValue("baz")
+	fmt.Println("The smaller Map is:", map_)
+
+	// Empty the Map.
+	map_.RemoveAll()
+	fmt.Println("The empty Map is:", map_)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/JRh4ugrjGyJ)
+The resulting output is:
+```
+The initial Map is: [
+    "foo": 1
+    "bar": 2
+](Map)
+
+The augmented Map is now: [
+    "bar": 2
+    "foo": 1
+    "baz": 3
+](Map)
+
+The "foo" value is: 1
+The "baz" value is: 3
+The "bar" value is now: 42
+The updated Map is: [
+    "bar": 42
+    "foo": 1
+    "baz": 3
+](Map)
+
+The smaller Map is: [
+    "bar": 42
+    "foo": 1
+](Map)
+
+The empty Map is: [:](Map)
+```
+[Try it out in the Go Playground...](https://go.dev/play/p/HFWjkAMoVcc)

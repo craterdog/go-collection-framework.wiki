@@ -21,32 +21,63 @@ import (
 )
 
 func main() {
-	// Create a new empty stack.
-	var stack = col.Stack[string]().Empty()
-	fmt.Println("The empty stack:", stack)
+	// Retrieve the namespace for the Stack class.
+	var Stack = col.Stack[string]()
+
+	// Create a new empty Stack.
+	var stack = Stack.Empty()
+	fmt.Println("The empty Stack:", stack)
 
 	// Add some values to it.
 	stack.AddValue("foo")
-	fmt.Println("The stack with one value on it:", stack)
+	fmt.Println("The Stack with one value on it:", stack)
 	stack.AddValue("bar")
-	fmt.Println("The stack with two values on it:", stack)
+	fmt.Println("The Stack with two values on it:", stack)
 	stack.AddValue("baz")
-	fmt.Println("The stack with three values on it:", stack)
+	fmt.Println("The Stack with three values on it:", stack)
 
-	// Remove the top value from the stack.
+	// Remove the top value from the Stack.
 	var top = stack.RemoveTop()
 	fmt.Println("The top value was:", top)
-	fmt.Println("The stack with only two values on it:", stack)
+	fmt.Println("The Stack with only two values on it:", stack)
 
-	// Peek at the top value on the stack.
+	// Peek at the top value on the Stack.
 	top = stack.GetTop()
 	fmt.Println("The current top value is:", top)
 
-	// Remove all values from the stack.
+	// Remove all values from the Stack.
 	stack.RemoveAll()
-	fmt.Println("The stack with no more values on it:", stack)
+	fmt.Println("The Stack with no more values on it:", stack)
 	var isEmpty = stack.IsEmpty()
-	fmt.Println("The stack is now empty?", isEmpty)
+	fmt.Println("The Stack is now empty?", isEmpty)
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/IgR9pbh8RTP)
+The resulting output is:
+```
+The empty Stack: [ ](Stack)
+
+The Stack with one value on it: ["foo"](Stack)
+
+The Stack with two values on it: [
+    "bar"
+    "foo"
+](Stack)
+
+The Stack with three values on it: [
+    "baz"
+    "bar"
+    "foo"
+](Stack)
+
+The top value was: baz
+The Stack with only two values on it: [
+    "bar"
+    "foo"
+](Stack)
+
+The current top value is: bar
+The Stack with no more values on it: [ ](Stack)
+
+The Stack is now empty? true
+```
+[Try it out in the Go Playground...](https://go.dev/play/p/PJTzlvckQV6)

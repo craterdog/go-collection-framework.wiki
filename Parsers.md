@@ -70,8 +70,7 @@ func main() {
 	fmt.Println(collection)
 }
 ```
-
-Here is the output from running this example:
+The resulting output is:
 ```
 [
     "boolean": true

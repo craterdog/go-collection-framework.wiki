@@ -57,15 +57,18 @@ var v8 []string
 var v9 map[string]int
 
 func main() {
+	// Retrieve the namespace for the Array class.
+	var Array = col.Array[any]()
+
 	// Create an Array of the "zero" values.
-	var collection = col.Array[any]().FromArray([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
+	var collection = Array.FromArray([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
 
 	// Print the Array using the canonical CDCN format.
 	var source = col.Formatter().FormatCollection(collection)
 	fmt.Println(source)
 }
 ```
-The resulting output is in Crater Dog Collection Notation™:
+The resulting output in Crater Dog Collection Notation™ (CDCN) is:
 ```
 [
     false
@@ -79,4 +82,4 @@ The resulting output is in Crater Dog Collection Notation™:
     [:](map)
 ](Array)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/zuy84_N-Uzc)
+[Try it out in the Go Playground...](https://go.dev/play/p/G0ntIuUcr5o)

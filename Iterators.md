@@ -36,9 +36,11 @@ import (
 )
 
 func main() {
+	// Retrieve the namespace for the List class.
+	var List = col.List[string]()
+
 	// Create a List and an Iterator for it.
-	var array = col.Array[string]().FromArray([]string{"foo", "bar", "baz"})
-	var list = col.List[string]().FromSequence(array)
+	var list = List.FromArray([]string{"foo", "bar", "baz"})
 	var iterator = list.GetIterator()
 
 	// Iterate over the values in order.
@@ -47,6 +49,7 @@ func main() {
 		var value = iterator.GetNext()
 		fmt.Println("\tvalue:", value)
 	}
+	fmt.Println()
 
 	// Go to a specific value in the List.
 	iterator.ToSlot(2)
@@ -62,4 +65,17 @@ func main() {
 	}
 }
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/3w3HQHoSgoG)
+The resulting output is:
+```
+The list values in order:
+	value: foo
+	value: bar
+	value: baz
+
+The second value in the List is: bar
+The List values in reverse order:
+	value: baz
+	value: bar
+	value: foo
+```
+[Try it out in the Go Playground...](https://go.dev/play/p/RCkfP3Z4ftS)

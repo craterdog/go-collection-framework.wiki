@@ -1697,9 +1697,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 339.07080078125,
+											"left": 341.87646484375,
 											"top": 37,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -1707,9 +1707,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 334.07080078125,
+									"left": 336.87646484375,
 									"top": 32,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -1944,9 +1944,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 373.6328125,
+											"left": 376.4384765625,
 											"top": 357,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -1954,9 +1954,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 368.6328125,
+									"left": 371.4384765625,
 									"top": 352,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -2191,9 +2191,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 725.525390625,
+											"left": 728.3310546875,
 											"top": 357,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -2201,9 +2201,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 720.525390625,
+									"left": 723.3310546875,
 									"top": 352,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -2474,9 +2474,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 699.083984375,
+											"left": 701.8896484375,
 											"top": 37,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -2484,9 +2484,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 694.083984375,
+									"left": 696.8896484375,
 									"top": 32,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -2760,9 +2760,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 587.59423828125,
+											"left": 590.39990234375,
 											"top": 205,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -2770,9 +2770,9 @@
 									],
 									"fillColor": "#ffeaad",
 									"font": "Arial;13;0",
-									"left": 582.59423828125,
+									"left": 585.39990234375,
 									"top": 200,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -18155,7 +18155,7 @@
 											"width": 255.43603515625,
 											"height": 13,
 											"underline": true,
-											"text": "+WithDefaultDepth(): NotationLike",
+											"text": "+WithDefaultDepth(): CDCNLike",
 											"horizontalAlignment": 0
 										},
 										{
@@ -18174,7 +18174,7 @@
 											"width": 255.43603515625,
 											"height": 13,
 											"underline": true,
-											"text": "+WithSpecificDepth(depth: int): NotationLike",
+											"text": "+WithSpecificDepth(depth: int): CDCNLike",
 											"horizontalAlignment": 0
 										}
 									],
@@ -18643,7 +18643,7 @@
 											"width": 253.96337890625,
 											"height": 13,
 											"underline": true,
-											"text": "+WithSchema(schema: string): NotationLike",
+											"text": "+WithSchema(schema: string): XMLLike",
 											"horizontalAlignment": 0
 										}
 									],
@@ -18863,7 +18863,7 @@
 											"width": 246.0224609375,
 											"height": 13,
 											"underline": true,
-											"text": "+WithVersion(version: string): NotationLike",
+											"text": "+WithVersion(version: string): JSONLike",
 											"horizontalAlignment": 0
 										}
 									],
@@ -19858,7 +19858,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGMjRfydPIoaM0="
 									},
-									"type": "NotationLike",
+									"type": "CDCNLike",
 									"direction": "return"
 								}
 							]
@@ -19878,7 +19878,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGMjRiLDPI0sQE="
 									},
-									"type": "NotationLike",
+									"type": "CDCNLike",
 									"direction": "return"
 								},
 								{
@@ -20000,7 +20000,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGMjR6f/vJWQkw="
 									},
-									"type": "NotationLike",
+									"type": "XMLLike",
 									"direction": "return"
 								},
 								{
@@ -20054,7 +20054,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGMjSWkgvKzGc0="
 									},
-									"type": "NotationLike",
+									"type": "JSONLike",
 									"direction": "return"
 								},
 								{

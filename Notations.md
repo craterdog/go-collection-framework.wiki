@@ -46,7 +46,7 @@ func main() {
 	var List = col.List[any]()
 
 	// Create an List of the "zero" values.
-	var collection = List.FromList([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
+	var collection = List.FromArray([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
 
 	// Print the List using the canonical CDCN format.
 	var agent = col.CDCN().WithDefaultDepth()
@@ -68,7 +68,7 @@ The resulting output in Crater Dog Collection Notation™ (CDCN) is:
     [:](map)
 ](List)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/G0ntIuUcr5o)
+[Try it out in the Go Playground...](https://go.dev/play/p/mNy_WOuOOy6)
 
 Here is another short example that demonstrates importing the state of a
 collection using a `CDCN` agent.
@@ -102,7 +102,7 @@ var source = `[
         "gamma": 3
     ](map)
 ](Catalog)
-`)
+`
 
 func main() {
 	// Parse the source string containing the CDCN for the Catalog.
@@ -142,4 +142,4 @@ collection framework `Catalog[Key, Value]` class does not have this problem.
 Its Associations are maintained in the order that they were added to the
 `Catalog[Key, Value]` and can be sorted using any sorting function as well.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/mIZHhypWLEl)
+[Try it out in the Go Playground...](https://go.dev/play/p/gy63gWo-iVj)

@@ -22,74 +22,67 @@ import (
 )
 
 func main() {
-	// Retrieve the namespace for the Set class.
-	var Set = col.Set[string]()
+	// Retrieve the namespace for the set class.
+	var Set = col.SetClass[string]()
 
-	// Create two Sets with overlapping values.
+	// Create two sets with overlapping values.
 	var set1 = Set.FromArray([]string{"alpha", "beta", "gamma"})
-	fmt.Println("The first Set is:", set1)
+	fmt.Println("The first set is:", set1)
 	var set2 = Set.FromString(`[
     "beta"
     "gamma"
     "delta"
-](Set)
-`)
-	fmt.Println("The second Set is:", set2)
+](Set)`)
+	fmt.Println("The second set is:", set2)
 
-	// Find the logical union of the two Sets.
-	fmt.Println("The union of the two Sets is:", Set.Or(set1, set2))
+	// Find the logical union of the two sets.
+	fmt.Println("The union of the two sets is:", Set.Or(set1, set2))
 
-	// Find the logical difference between the two Sets.
-	fmt.Println("The first Set minus the second Set is:", Set.Sans(set1, set2))
+	// Find the logical difference between the two sets.
+	fmt.Println("The first set minus the second set is:", Set.Sans(set1, set2))
 
-	// Find the logical intersection of the two Sets.
-	fmt.Println("The intersection of the two Sets is:", Set.And(set1, set2))
+	// Find the logical intersection of the two sets.
+	fmt.Println("The intersection of the two sets is:", Set.And(set1, set2))
 
-	// Find the logical exclusion of the two Sets.
-	fmt.Println("The exclusion of the two Sets is:", Set.Xor(set1, set2))
+	// Find the logical exclusion of the two sets.
+	fmt.Println("The exclusion of the two sets is:", Set.Xor(set1, set2))
 
-	// Add an existing value to the first Set.
+	// Add an existing value to the first set.
 	set1.AddValue("beta")
-	fmt.Println("Adding an existing value to a Set does not change it:", set1)
+	fmt.Println("Adding an existing value to a set does not change it:", set1)
 }
 ```
 The resulting output is:
 ```
-The first Set is: [
+The first set is: [
     "alpha"
     "beta"
     "gamma"
 ](Set)
-
-The second Set is: [
+The second set is: [
     "beta"
     "delta"
     "gamma"
 ](Set)
-
-The union of the two Sets is: [
+The union of the two sets is: [
     "alpha"
     "beta"
     "delta"
     "gamma"
 ](Set)
-
-The first Set minus the second Set is: ["alpha"](Set)
-
-The intersection of the two Sets is: [
+The first set minus the second set is: ["alpha"](Set)
+The intersection of the two sets is: [
     "beta"
     "gamma"
 ](Set)
-
-The exclusion of the two Sets is: [
+The exclusion of the two sets is: [
     "alpha"
     "delta"
 ](Set)
-
-Adding an existing value to a Set does not change it: [
+Adding an existing value to a set does not change it: [
     "alpha"
     "beta"
     "gamma"
 ](Set)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/XPsFO9RGmJS)
+[Try it out in the Go Playground...](https://go.dev/play/p/nJTCkeoMAUZ)

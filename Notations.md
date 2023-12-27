@@ -42,15 +42,15 @@ var v8 []string
 var v9 map[string]int
 
 func main() {
-	// Retrieve the namespace for the List class.
-	var List = col.List[any]()
+	// Retrieve the namespace for the list class.
+	var List = col.ListClass[any]()
 
-	// Create an List of the "zero" values.
+	// Create a list of the "zero" values.
 	var collection = List.FromArray([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
 
-	// Print the List using the canonical CDCN format.
-	var agent = col.CDCN().WithDefaultDepth()
-	var source = agent.FormatCollection(collection)
+	// Print the list using the canonical CDCN format.
+	var cdcn = col.CDCNClass().Default()
+	var source = cdcn.FormatCollection(collection)
 	fmt.Println(source)
 }
 ```
@@ -68,7 +68,7 @@ The resulting output in Crater Dog Collection Notation™ (CDCN) is:
     [:](map)
 ](List)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/mNy_WOuOOy6)
+[Try it out in the Go Playground...](https://go.dev/play/p/kpLV2QwnDD_4)
 
 Here is another short example that demonstrates importing the state of a
 collection using a `CDCN` agent.
@@ -82,7 +82,7 @@ import (
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
-// Define the source string for a Catalog collection containing all the Go primitive types.
+// Define the source string for a catalog collection containing all the Go primitive types.
 var source = `[
     "boolean": true
     "unsigned": 0xa
@@ -101,15 +101,14 @@ var source = `[
         "beta": 2
         "gamma": 3
     ](map)
-](Catalog)
-`
+](Catalog)`
 
 func main() {
-	// Parse the source string containing the CDCN for the Catalog.
-	var agent = col.CDCN().WithDefaultDepth()
+	// Parse the source string containing the CDCN for the catalog.
+	var agent = col.CDCNClass().Default()
 	var collection = agent.ParseCollection(source)
 
-	// Print back out the formatted CDCN string for the Catalog and see if they match.
+	// Print back out the formatted CDCN string for the catalog and see if they match.
 	fmt.Println(collection)
 }
 ```
@@ -129,9 +128,9 @@ The resulting output is:
         3
     ](array)
     "map": [
+        "beta": 2
         "gamma": 3
         "alpha": 1
-        "beta": 2
     ](map)
 ](Catalog)
 ```
@@ -142,4 +141,4 @@ collection framework `Catalog[Key, Value]` class does not have this problem.
 Its Associations are maintained in the order that they were added to the
 `Catalog[Key, Value]` and can be sorted using any sorting function as well.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/gy63gWo-iVj)
+[Try it out in the Go Playground...](https://go.dev/play/p/OxxDrKIUijv)

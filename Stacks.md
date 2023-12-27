@@ -21,63 +21,57 @@ import (
 )
 
 func main() {
-	// Retrieve the namespace for the Stack class.
-	var Stack = col.Stack[string]()
+	// Retrieve the namespace for the stack class.
+	var Stack = col.StackClass[string]()
 
-	// Create a new empty Stack.
+	// Create a new empty stack.
 	var stack = Stack.Empty()
-	fmt.Println("The empty Stack:", stack)
+	fmt.Println("The empty stack:", stack)
 
 	// Add some values to it.
 	stack.AddValue("foo")
-	fmt.Println("The Stack with one value on it:", stack)
+	fmt.Println("The stack with one value on it:", stack)
 	stack.AddValue("bar")
-	fmt.Println("The Stack with two values on it:", stack)
+	fmt.Println("The stack with two values on it:", stack)
 	stack.AddValue("baz")
-	fmt.Println("The Stack with three values on it:", stack)
+	fmt.Println("The stack with three values on it:", stack)
 
-	// Remove the top value from the Stack.
+	// Remove the top value from the stack.
 	var top = stack.RemoveTop()
 	fmt.Println("The top value was:", top)
-	fmt.Println("The Stack with only two values on it:", stack)
+	fmt.Println("The stack with only two values on it:", stack)
 
-	// Peek at the top value on the Stack.
+	// Peek at the top value on the stack.
 	top = stack.GetTop()
 	fmt.Println("The current top value is:", top)
 
-	// Remove all values from the Stack.
+	// Remove all values from the stack.
 	stack.RemoveAll()
-	fmt.Println("The Stack with no more values on it:", stack)
+	fmt.Println("The stack with no more values on it:", stack)
 	var isEmpty = stack.IsEmpty()
-	fmt.Println("The Stack is now empty?", isEmpty)
+	fmt.Println("The stack is now empty?", isEmpty)
 }
 ```
 The resulting output is:
 ```
-The empty Stack: [ ](Stack)
-
-The Stack with one value on it: ["foo"](Stack)
-
-The Stack with two values on it: [
+The empty stack: [ ](Stack)
+The stack with one value on it: ["foo"](Stack)
+The stack with two values on it: [
     "bar"
     "foo"
 ](Stack)
-
-The Stack with three values on it: [
+The stack with three values on it: [
     "baz"
     "bar"
     "foo"
 ](Stack)
-
 The top value was: baz
-The Stack with only two values on it: [
+The stack with only two values on it: [
     "bar"
     "foo"
 ](Stack)
-
 The current top value is: bar
-The Stack with no more values on it: [ ](Stack)
-
-The Stack is now empty? true
+The stack with no more values on it: [ ](Stack)
+The stack is now empty? true
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/PJTzlvckQV6)
+[Try it out in the Go Playground...](https://go.dev/play/p/4rKI0oD2uim)

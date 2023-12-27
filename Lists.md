@@ -22,68 +22,65 @@ import (
 )
 
 func main() {
-	// Retrieve the namespace for the List class.
-	var List = col.List[string]()
+	// Retrieve the namespace for the list class.
+	var List = col.ListClass[string]()
 
-	// Create a new List using an array to initialize it.
+	// Create a new list using an array to initialize it.
 	var list = List.FromArray([]string{"bar", "foo", "bax"})
-	fmt.Println("The initialized List:", list)
+	fmt.Println("The initialized list:", list)
 
-	// Add some more values to the List.
+	// Add some more values to the list.
 	list.AppendValue("fuz")
 	list.AppendValue("box")
-	fmt.Println("The augmented List:", list)
+	fmt.Println("The augmented list:", list)
 
-	// Change a value in the List.
+	// Change a value in the list.
 	list.SetValue(2, "foz")
-	fmt.Println("The updated List:", list)
+	fmt.Println("The updated list:", list)
 
-	// Insert a new value at the beginning of the List (slot 0).
+	// Insert a new value at the beginning of the list (slot 0).
 	list.InsertValue(0, "bax")
-	fmt.Println("The updated List:", list)
+	fmt.Println("The updated list:", list)
 
-	// Sort the values in the List.
+	// Sort the values in the list.
 	list.SortValues()
-	fmt.Println("The sorted List:", list)
+	fmt.Println("The sorted list:", list)
 
-	// Randomly shuffle the values in the List.
+	// Randomly shuffle the values in the list.
 	list.ShuffleValues()
-	fmt.Println("The shuffled List:", list)
+	fmt.Println("The shuffled list:", list)
 
-	// Remove a value from the List.
+	// Remove a value from the list.
 	list.RemoveValue(4)
-	fmt.Println("The shortened List:", list)
+	fmt.Println("The shortened list:", list)
 
-	// Remove all values from the List.
+	// Remove all values from the list.
 	list.RemoveAll()
-	fmt.Println("The empty List:", list)
+	fmt.Println("The empty list:", list)
 }
 ```
 The resulting output is:
 ```
-The initialized List: [
+The initialized list: [
     "bar"
     "foo"
     "bax"
 ](List)
-
-The augmented List: [
+The augmented list: [
     "bar"
     "foo"
     "bax"
     "fuz"
     "box"
 ](List)
-
-The updated List: [
+The updated list: [
     "bar"
     "foz"
     "bax"
     "fuz"
     "box"
 ](List)
-
-The updated List: [
+The updated list: [
     "bax"
     "bar"
     "foz"
@@ -91,8 +88,7 @@ The updated List: [
     "fuz"
     "box"
 ](List)
-
-The sorted List: [
+The sorted list: [
     "bar"
     "bax"
     "bax"
@@ -100,24 +96,21 @@ The sorted List: [
     "foz"
     "fuz"
 ](List)
-
-The shuffled List: [
-    "fuz"
+The shuffled list: [
     "bax"
-    "foz"
+    "fuz"
     "bar"
-    "bax"
     "box"
-](List)
-
-The shortened List: [
-    "fuz"
-    "bax"
     "foz"
     "bax"
-    "box"
 ](List)
-
-The empty List: [ ](List)
+The shortened list: [
+    "bax"
+    "fuz"
+    "bar"
+    "foz"
+    "bax"
+](List)
+The empty list: [ ](List)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/Si8-M5hKjEY)
+[Try it out in the Go Playground...](https://go.dev/play/p/wepAO-uOQ-X)

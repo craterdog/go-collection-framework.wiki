@@ -22,93 +22,86 @@ import (
 )
 
 func main() {
-	// Retrieve the namespace for the Catalog class.
-	var Catalog = col.Catalog[string, int64]()
+	// Retrieve the namespace for the catalog class.
+	var Catalog = col.CatalogClass[string, int64]()
 
-	// Create a new Catalog using a CDCN formatted string to initialize it.
+	// Create a new catalog using a CDCN formatted string to initialize it.
 	var catalog = Catalog.FromString(`[
     "foo": 1
     "bar": 2
     "baz": 3
-](Catalog)
-`)
-	fmt.Println("The initialized Catalog:", catalog)
+](Catalog)`)
+	fmt.Println("The initialized catalog:", catalog)
 
-	// Add a new Association to the Catalog.
+	// Add a new association to the catalog.
 	catalog.SetValue("fuz", 4)
-	fmt.Println("The updated Catalog:", catalog)
+	fmt.Println("The updated catalog:", catalog)
 
-	// Sort the Associations in the Catalog by key.
+	// Sort the associations in the catalog by key.
 	catalog.SortValues()
-	fmt.Println("The sorted Catalog:", catalog)
+	fmt.Println("The sorted catalog:", catalog)
 
-	// List the keys for the Catalog.
+	// List the keys for the catalog.
 	var keys = catalog.GetKeys()
-	fmt.Println("The keys for the Catalog:", keys)
+	fmt.Println("The keys for the catalog:", keys)
 
 	catalog.ReverseValues()
-	fmt.Println("The reveresed Catalog:", catalog)
+	fmt.Println("The reversed catalog:", catalog)
 
-	// Retrieve a value from the Catalog.
+	// Retrieve a value from the catalog.
 	var value = catalog.GetValue("bar")
 	fmt.Println("The value for the \"bar\" key is", value)
 
-	// Remove a value from the Catalog.
+	// Remove a value from the catalog.
 	value = catalog.RemoveValue("foo")
-	fmt.Println("The smaller Catalog:", catalog)
+	fmt.Println("The smaller catalog:", catalog)
 
-	// Change an existing value in the Catalog.
+	// Change an existing value in the catalog.
 	catalog.SetValue("baz", 5)
-	fmt.Println("The updated Catalog:", catalog)
+	fmt.Println("The updated catalog:", catalog)
 }
 ```
 The resulting output is:
 ```
-The initialized Catalog: [
+The initialized catalog: [
     "foo": 1
     "bar": 2
     "baz": 3
 ](Catalog)
-
-The updated Catalog: [
+The updated catalog: [
     "foo": 1
     "bar": 2
     "baz": 3
     "fuz": 4
 ](Catalog)
-
-The sorted Catalog: [
+The sorted catalog: [
     "bar": 2
     "baz": 3
     "foo": 1
     "fuz": 4
 ](Catalog)
-
-The keys for the Catalog: [
+The keys for the catalog: [
     "bar"
     "baz"
     "foo"
     "fuz"
 ](List)
-
-The reveresed Catalog: [
+The reversed catalog: [
     "fuz": 4
     "foo": 1
     "baz": 3
     "bar": 2
 ](Catalog)
-
 The value for the "bar" key is 2
-The smaller Catalog: [
+The smaller catalog: [
     "fuz": 4
     "baz": 3
     "bar": 2
 ](Catalog)
-
-The updated Catalog: [
+The updated catalog: [
     "fuz": 4
     "baz": 5
     "bar": 2
 ](Catalog)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/Ohjsv2ELnsV)
+[Try it out in the Go Playground...](https://go.dev/play/p/26bMKzNAF56)

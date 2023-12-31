@@ -41,10 +41,6 @@ func main() {
 	fmt.Println("The top value was:", top)
 	fmt.Println("The stack with only two values on it:", stack)
 
-	// Peek at the top value on the stack.
-	top = stack.GetTop()
-	fmt.Println("The current top value is:", top)
-
 	// Remove all values from the stack.
 	stack.RemoveAll()
 	fmt.Println("The stack with no more values on it:", stack)
@@ -70,8 +66,7 @@ The stack with only two values on it: [
     "bar"
     "foo"
 ](Stack)
-The current top value is: bar
 The stack with no more values on it: [ ](Stack)
 The stack is now empty? true
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/4rKI0oD2uim)
+[Try it out in the Go Playground...](https://go.dev/play/p/NpfrdHBUPuD)

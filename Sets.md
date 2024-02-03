@@ -17,22 +17,24 @@ package main
 
 import (
 	fmt "fmt"
-
 	col "github.com/craterdog/go-collection-framework/v3"
+	not "github.com/craterdog/go-collection-framework/v3/cdcn"
 )
 
 func main() {
-	// Retrieve the namespace for the set class.
-	var Set = col.SetClass[string]()
+	// Retrieve references to the classes.
+	var Set = col.Set[string]()
+	var Notation = not.Notation()
 
 	// Create two sets with overlapping values.
-	var set1 = Set.FromArray([]string{"alpha", "beta", "gamma"})
+	var notation = Notation.Make()
+	var set1 = Set.MakeFromArray([]string{"alpha", "beta", "gamma"})
 	fmt.Println("The first set is:", set1)
-	var set2 = Set.FromString(`[
+	var set2 = Set.MakeFromSource(`[
     "beta"
     "gamma"
     "delta"
-](Set)`)
+](Set)`, notation)
 	fmt.Println("The second set is:", set2)
 
 	// Find the logical union of the two sets.
@@ -85,4 +87,4 @@ Adding an existing value to a set does not change it: [
     "gamma"
 ](Set)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/nJTCkeoMAUZ)
+[Try it out in the Go Playground...](https://go.dev/play/p/ESq6m1u-gB5)

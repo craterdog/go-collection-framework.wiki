@@ -15,16 +15,15 @@ package main
 
 import (
 	fmt "fmt"
-
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
-	// Retrieve the namespace for the array class.
-	var Array = col.ArrayClass[string]()
+	// Retrieve a reference to the array class.
+	var Array = col.Array[string]()
 
 	// Create a new wrapped array.
-	var array = Array.FromArray([]string{"foo", "bar", "baz"})
+	var array = Array.MakeFromArray([]string{"foo", "bar", "baz"})
 	fmt.Println("The array is:", array)
 
 	// Retrieve the first value in the array.
@@ -67,4 +66,4 @@ The sorted array is: [
     "fuz"
 ](Array)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/B8O5WdIu9JW)
+[Try it out in the Go Playground...](https://go.dev/play/p/G6k4hfxPyBr)

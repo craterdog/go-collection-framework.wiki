@@ -17,20 +17,22 @@ package main
 
 import (
 	fmt "fmt"
-
 	col "github.com/craterdog/go-collection-framework/v3"
+	not "github.com/craterdog/go-collection-framework/v3/cdcn"
 )
 
 func main() {
-	// Retrieve the namespace for the catalog class.
-	var Catalog = col.CatalogClass[string, int64]()
+	// Retrieve references to the classes.
+	var Catalog = col.Catalog[string, int64]()
+	var Notation = not.Notation()
 
 	// Create a new catalog using a CDCN formatted string to initialize it.
-	var catalog = Catalog.FromString(`[
+	var notation = Notation.Make()
+	var catalog = Catalog.MakeFromSource(`[
     "foo": 1
     "bar": 2
     "baz": 3
-](Catalog)`)
+](Catalog)`, notation)
 	fmt.Println("The initialized catalog:", catalog)
 
 	// Add a new association to the catalog.
@@ -104,4 +106,4 @@ The updated catalog: [
     "bar": 2
 ](Catalog)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/26bMKzNAF56)
+[Try it out in the Go Playground...](https://go.dev/play/p/rHHS89GOaN1)

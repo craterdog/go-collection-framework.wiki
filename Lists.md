@@ -17,16 +17,15 @@ package main
 
 import (
 	fmt "fmt"
-
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
-	// Retrieve the namespace for the list class.
-	var List = col.ListClass[string]()
+	// Retrieve a reference to the list class.
+	var List = col.List[string]()
 
 	// Create a new list using an array to initialize it.
-	var list = List.FromArray([]string{"bar", "foo", "bax"})
+	var list = List.MakeFromArray([]string{"bar", "foo", "bax"})
 	fmt.Println("The initialized list:", list)
 
 	// Add some more values to the list.
@@ -113,4 +112,4 @@ The shortened list: [
 ](List)
 The empty list: [ ](List)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/wepAO-uOQ-X)
+[Try it out in the Go Playground...](https://go.dev/play/p/wfkW7f76AGT)

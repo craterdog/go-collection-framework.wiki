@@ -17,20 +17,19 @@ package main
 import (
 	fmt "fmt"
 	syn "sync"
-
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
-	// Retrieve the namespace for the queue class.
-	var Queue = col.QueueClass[int]()
+	// Retrieve a reference to the queue class.
+	var Queue = col.Queue[int]()
 
 	// Create a wait group for synchronization.
 	var wg = new(syn.WaitGroup)
 	defer wg.Wait()
 
 	// Create a new queue with a specific capacity.
-	var queue = Queue.WithCapacity(12)
+	var queue = Queue.MakeWithCapacity(12)
 	fmt.Println("The empty queue:", queue)
 
 	// Add some values to the queue.
@@ -139,4 +138,4 @@ Removed value: 29
 Removed value: 30
 The closed queue: [ ](Queue)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/3H-tkH97HWL)
+[Try it out in the Go Playground...](https://go.dev/play/p/uZL-gh86GYF)

@@ -15,16 +15,15 @@ package main
 
 import (
 	fmt "fmt"
-
 	col "github.com/craterdog/go-collection-framework/v3"
 )
 
 func main() {
-	// Retrieve the namespace for the map class.
-	var Map = col.MapClass[string, int]()
+	// Retrieve a reference to the map class.
+	var Map = col.Map[string, int]()
 
 	// Create a new wrapped map.
-	var map_ = Map.FromMap(map[string]int{
+	var map_ = Map.MakeFromMap(map[string]int{
 		"foo": 1,
 		"bar": 2,
 	})
@@ -80,4 +79,4 @@ The smaller map is: [
 ](Map)
 The empty map is: [:](Map)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/ptUIDEuU9i9)
+[Try it out in the Go Playground...](https://go.dev/play/p/N2lVYzRPx89)

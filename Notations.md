@@ -19,15 +19,15 @@ default maximum depth is 8 levels.
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
-use of a `CDCN` agent to export the state of a collection.
+use of a `CDCN` notation agent to export the state of a collection.
 
 ```go
 package main
 
 import (
 	fmt "fmt"
-
 	col "github.com/craterdog/go-collection-framework/v3"
+	not "github.com/craterdog/go-collection-framework/v3/cdcn"
 )
 
 // Define "zero" values for each primitive Go type.
@@ -42,15 +42,16 @@ var v8 []string
 var v9 map[string]int
 
 func main() {
-	// Retrieve the namespace for the list class.
-	var List = col.ListClass[any]()
+	// Retrieve the class references.
+	var List = col.List[any]()
+	var Notation = not.Notation()
 
 	// Create a list of the "zero" values.
-	var collection = List.FromArray([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
+	var collection = List.MakeFromArray([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
 
 	// Print the list using the canonical CDCN format.
-	var cdcn = col.CDCNClass().Default()
-	var source = cdcn.FormatCollection(collection)
+	var notation = Notation.Make()
+	var source = notation.FormatCollection(collection)
 	fmt.Println(source)
 }
 ```
@@ -68,7 +69,7 @@ The resulting output in Crater Dog Collection Notation™ (CDCN) is:
     [:](map)
 ](List)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/kpLV2QwnDD_4)
+[Try it out in the Go Playground...](https://go.dev/play/p/aZMXs7cbfNi)
 
 Here is another short example that demonstrates importing the state of a
 collection using a `CDCN` agent.
@@ -78,8 +79,8 @@ package main
 
 import (
 	fmt "fmt"
-
 	col "github.com/craterdog/go-collection-framework/v3"
+	not "github.com/craterdog/go-collection-framework/v3/cdcn"
 )
 
 // Define the source string for a catalog collection containing all the Go primitive types.
@@ -104,9 +105,12 @@ var source = `[
 ](Catalog)`
 
 func main() {
+	// Retrieve a reference to the notation class.
+	var Notation = not.Notation()
+
 	// Parse the source string containing the CDCN for the catalog.
-	var agent = col.CDCNClass().Default()
-	var collection = agent.ParseCollection(source)
+	var notation = Notation.Make()
+	var collection = notation.ParseSource(source)
 
 	// Print back out the formatted CDCN string for the catalog and see if they match.
 	fmt.Println(collection)
@@ -141,4 +145,4 @@ collection framework `Catalog[Key, Value]` class does not have this problem.
 Its Associations are maintained in the order that they were added to the
 `Catalog[Key, Value]` and can be sorted using any sorting function as well.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/OxxDrKIUijv)
+[Try it out in the Go Playground...](https://go.dev/play/p/RF10QiJlte1)

@@ -1915,7 +1915,7 @@
 											"font": "Arial;13;0",
 											"left": 429,
 											"top": 55,
-											"width": 294.7802734375,
+											"width": 310.6748046875,
 											"height": 13,
 											"text": "«interface»"
 										},
@@ -1929,7 +1929,7 @@
 											"font": "Arial;13;1",
 											"left": 429,
 											"top": 70,
-											"width": 294.7802734375,
+											"width": 310.6748046875,
 											"height": 13,
 											"text": "Sortable"
 										},
@@ -1967,7 +1967,7 @@
 									"font": "Arial;13;0",
 									"left": 424,
 									"top": 50,
-									"width": 304.7802734375,
+									"width": 320.6748046875,
 									"height": 38,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGMeNDfFC7gvh0="
@@ -2022,7 +2022,7 @@
 											"font": "Arial;13;2",
 											"left": 429,
 											"top": 93,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
 											"text": "+ReverseValues()",
 											"horizontalAlignment": 0
@@ -2040,7 +2040,7 @@
 											"font": "Arial;13;2",
 											"left": 429,
 											"top": 108,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
 											"text": "+ShuffleValues()",
 											"horizontalAlignment": 0
@@ -2058,7 +2058,7 @@
 											"font": "Arial;13;2",
 											"left": 429,
 											"top": 123,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
 											"text": "+SortValues()",
 											"horizontalAlignment": 0
@@ -2076,9 +2076,9 @@
 											"font": "Arial;13;2",
 											"left": 429,
 											"top": 138,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
-											"text": "+SortValuesWithRanker(ranker: RankingFunction)",
+											"text": "+SortValuesWithRanker(ranker: RankingFunction[V])",
 											"horizontalAlignment": 0
 										}
 									],
@@ -2086,7 +2086,7 @@
 									"font": "Arial;13;0",
 									"left": 424,
 									"top": 88,
-									"width": 318.7802734375,
+									"width": 334.6748046875,
 									"height": 68
 								},
 								{
@@ -2127,7 +2127,7 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 699.083984375,
+											"left": 714.978515625,
 											"top": 37,
 											"width": 47.6962890625,
 											"height": 13,
@@ -2137,7 +2137,7 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 694.083984375,
+									"left": 709.978515625,
 									"top": 32,
 									"width": 57.6962890625,
 									"height": 23
@@ -2148,7 +2148,7 @@
 							"containerChangeable": true,
 							"left": 424,
 							"top": 32,
-							"width": 328.7802734375,
+							"width": 344.6748046875,
 							"height": 124,
 							"stereotypeDisplay": "decoration-label",
 							"nameCompartment": {
@@ -3088,7 +3088,7 @@
 										"$ref": "AAAAAAGMeM57GC62Jws="
 									},
 									"name": "ranker",
-									"type": "RankingFunction"
+									"type": "RankingFunction[V]"
 								}
 							],
 							"isAbstract": true
@@ -4618,7 +4618,7 @@
 											"font": "Arial;13;0",
 											"left": 109,
 											"top": 495,
-											"width": 294.7802734375,
+											"width": 310.6748046875,
 											"height": 13,
 											"text": "«interface»"
 										},
@@ -4632,7 +4632,7 @@
 											"font": "Arial;13;1",
 											"left": 109,
 											"top": 510,
-											"width": 294.7802734375,
+											"width": 310.6748046875,
 											"height": 13,
 											"text": "Sortable"
 										},
@@ -4670,7 +4670,7 @@
 									"font": "Arial;13;0",
 									"left": 104,
 									"top": 490,
-									"width": 304.7802734375,
+									"width": 320.6748046875,
 									"height": 38,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGMeP4YGTOQtH8="
@@ -4725,7 +4725,7 @@
 											"font": "Arial;13;2",
 											"left": 109,
 											"top": 533,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
 											"text": "+ReverseValues()",
 											"horizontalAlignment": 0
@@ -4743,7 +4743,7 @@
 											"font": "Arial;13;2",
 											"left": 109,
 											"top": 548,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
 											"text": "+ShuffleValues()",
 											"horizontalAlignment": 0
@@ -4761,7 +4761,7 @@
 											"font": "Arial;13;2",
 											"left": 109,
 											"top": 563,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
 											"text": "+SortValues()",
 											"horizontalAlignment": 0
@@ -4779,9 +4779,9 @@
 											"font": "Arial;13;2",
 											"left": 109,
 											"top": 578,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
-											"text": "+SortValuesWithRanker(ranker: RankingFunction)",
+											"text": "+SortValuesWithRanker(ranker: RankingFunction[V])",
 											"horizontalAlignment": 0
 										}
 									],
@@ -4789,7 +4789,7 @@
 									"font": "Arial;13;0",
 									"left": 104,
 									"top": 528,
-									"width": 318.7802734375,
+									"width": 334.6748046875,
 									"height": 68
 								},
 								{
@@ -4830,7 +4830,7 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 379.083984375,
+											"left": 394.978515625,
 											"top": 477,
 											"width": 47.6962890625,
 											"height": 13,
@@ -4840,7 +4840,7 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 374.083984375,
+									"left": 389.978515625,
 									"top": 472,
 									"width": 57.6962890625,
 									"height": 23
@@ -4851,7 +4851,7 @@
 							"containerChangeable": true,
 							"left": 104,
 							"top": 472,
-							"width": 328.7802734375,
+							"width": 344.6748046875,
 							"height": 124,
 							"stereotypeDisplay": "decoration-label",
 							"nameCompartment": {
@@ -6812,7 +6812,7 @@
 											"font": "Arial;13;0",
 											"left": 293,
 											"top": 55,
-											"width": 294.7802734375,
+											"width": 310.6748046875,
 											"height": 13,
 											"text": "«interface»"
 										},
@@ -6826,7 +6826,7 @@
 											"font": "Arial;13;1",
 											"left": 293,
 											"top": 70,
-											"width": 294.7802734375,
+											"width": 310.6748046875,
 											"height": 13,
 											"text": "Sortable"
 										},
@@ -6864,7 +6864,7 @@
 									"font": "Arial;13;0",
 									"left": 288,
 									"top": 50,
-									"width": 304.7802734375,
+									"width": 320.6748046875,
 									"height": 38,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGMeS/y5jmJRPA="
@@ -6919,7 +6919,7 @@
 											"font": "Arial;13;2",
 											"left": 293,
 											"top": 93,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
 											"text": "+ReverseValues()",
 											"horizontalAlignment": 0
@@ -6937,7 +6937,7 @@
 											"font": "Arial;13;2",
 											"left": 293,
 											"top": 108,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
 											"text": "+ShuffleValues()",
 											"horizontalAlignment": 0
@@ -6955,7 +6955,7 @@
 											"font": "Arial;13;2",
 											"left": 293,
 											"top": 123,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
 											"text": "+SortValues()",
 											"horizontalAlignment": 0
@@ -6973,9 +6973,9 @@
 											"font": "Arial;13;2",
 											"left": 293,
 											"top": 138,
-											"width": 308.7802734375,
+											"width": 324.6748046875,
 											"height": 13,
-											"text": "+SortValuesWithRanker(ranker: RankingFunction)",
+											"text": "+SortValuesWithRanker(ranker: RankingFunction[V])",
 											"horizontalAlignment": 0
 										}
 									],
@@ -6983,7 +6983,7 @@
 									"font": "Arial;13;0",
 									"left": 288,
 									"top": 88,
-									"width": 318.7802734375,
+									"width": 334.6748046875,
 									"height": 68
 								},
 								{
@@ -7024,7 +7024,7 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 563.083984375,
+											"left": 578.978515625,
 											"top": 37,
 											"width": 47.6962890625,
 											"height": 13,
@@ -7034,7 +7034,7 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 558.083984375,
+									"left": 573.978515625,
 									"top": 32,
 									"width": 57.6962890625,
 									"height": 23
@@ -7045,7 +7045,7 @@
 							"containerChangeable": true,
 							"left": 288,
 							"top": 32,
-							"width": 328.7802734375,
+							"width": 344.6748046875,
 							"height": 124,
 							"stereotypeDisplay": "decoration-label",
 							"nameCompartment": {
@@ -10213,7 +10213,7 @@
 											"width": 417.0458984375,
 											"height": 13,
 											"underline": true,
-											"text": "+MakeWithCollator(collator: CollatorLike): SetLike[V]",
+											"text": "+MakeWithCollator(collator: CollatorLike[V]): SetLike[V]",
 											"horizontalAlignment": 0
 										},
 										{
@@ -10307,7 +10307,7 @@
 											"top": 383,
 											"width": 417.0458984375,
 											"height": 13,
-											"text": "+GetCollator(): CollatorLike",
+											"text": "+GetCollator(): CollatorLike[V]",
 											"horizontalAlignment": 0
 										}
 									],
@@ -11513,7 +11513,7 @@
 										"$ref": "AAAAAAGMejBUFHgzUSE="
 									},
 									"name": "collator",
-									"type": "CollatorLike"
+									"type": "CollatorLike[V]"
 								}
 							]
 						},
@@ -11683,7 +11683,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGMvU7UYa0LbAE="
 									},
-									"type": "CollatorLike",
+									"type": "CollatorLike[V]",
 									"direction": "return"
 								}
 							]

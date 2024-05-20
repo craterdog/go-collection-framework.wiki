@@ -3,7 +3,7 @@
 ### Overview
 The Go Collections can be imported and exported using Crater Dog Collection
 Notation™ (CDCN) which is documented in a language grammar file located
-[here](https://github.com/craterdog/go-collection-framework/blob/main/v3/cdcn.cdsn).
+[here](https://github.com/craterdog/go-collection-framework/blob/main/v4/cdcn/Syntax.cdsn).
 This allows the state of any collection to be saved in a file or database.
 
 ![Notations](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Notations.jpg)
@@ -26,8 +26,7 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v3"
-	not "github.com/craterdog/go-collection-framework/v3/cdcn"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 // Define "zero" values for each primitive Go type.
@@ -42,16 +41,17 @@ var v8 []string
 var v9 map[string]int
 
 func main() {
-	// Retrieve the class references.
-	var List = col.List[any]()
-	var Notation = not.Notation()
-
 	// Create a list of the "zero" values.
-	var collection = List.MakeFromArray([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
+	var collection = col.List[any]([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
 
 	// Print the list using the canonical CDCN format.
-	var notation = Notation.Make()
-	var source = notation.FormatCollection(collection)
+	var cdcn = col.CDCN()
+	var source = cdcn.FormatCollection(collection)
+	fmt.Println(source)
+
+	// Attempt to print the list using the canonical JSON format.
+	var json = col.JSON()
+	source = json.FormatCollection(collection)
 	fmt.Println(source)
 }
 ```
@@ -68,8 +68,16 @@ The resulting output in Crater Dog Collection Notation™ (CDCN) is:
     [ ](array)
     [:](map)
 ](List)
+
+panic: The JSON notation is not yet supported.
+
+goroutine 1 [running]:
+github.com/craterdog/go-collection-framework/v4.JSON(...)
+	/tmp/gopath3349150096/pkg/mod/github.com/craterdog/go-collection-framework/v4@v4.1.0/Module.go:84
+main.main()
+	/tmp/sandbox2342172648/prog.go:30 +0x359
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/aZMXs7cbfNi)
+[Try it out in the Go Playground...](https://go.dev/play/p/yaPI-g3zb0q)
 
 Here is another short example that demonstrates importing the state of a
 collection using a `CDCN` agent.
@@ -79,8 +87,7 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v3"
-	not "github.com/craterdog/go-collection-framework/v3/cdcn"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 // Define the source string for a catalog collection containing all the Go primitive types.
@@ -105,12 +112,9 @@ var source = `[
 ](Catalog)`
 
 func main() {
-	// Retrieve a reference to the notation class.
-	var Notation = not.Notation()
-
 	// Parse the source string containing the CDCN for the catalog.
-	var notation = Notation.Make()
-	var collection = notation.ParseSource(source)
+	var cdcn = col.CDCN()
+	var collection = cdcn.ParseSource(source)
 
 	// Print back out the formatted CDCN string for the catalog and see if they match.
 	fmt.Println(collection)
@@ -145,4 +149,4 @@ collection framework `Catalog[Key, Value]` class does not have this problem.
 Its Associations are maintained in the order that they were added to the
 `Catalog[Key, Value]` and can be sorted using any sorting function as well.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/RF10QiJlte1)
+[Try it out in the Go Playground...](https://go.dev/play/p/eIoo9BvuZZz)

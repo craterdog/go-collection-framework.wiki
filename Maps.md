@@ -15,15 +15,12 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v3"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 func main() {
-	// Retrieve a reference to the map class.
-	var Map = col.Map[string, int]()
-
 	// Create a new wrapped map.
-	var map_ = Map.MakeFromMap(map[string]int{
+	var map_ = col.Map[string, int](map[string]int{
 		"foo": 1,
 		"bar": 2,
 	})
@@ -56,27 +53,17 @@ func main() {
 ```
 The resulting output is:
 ```
-The initial map is: [
-    "foo": 1
-    "bar": 2
-](Map)
-The augmented map is now: [
-    "foo": 1
-    "bar": 2
-    "baz": 3
-](Map)
+The initial map is: ["foo": 1, "bar": 2](Map)
+
+The augmented map is now: ["foo": 1, "bar": 2, "baz": 3](Map)
+
 The "foo" value is: 1
 The "baz" value is: 3
 The "bar" value is now: 42
-The updated map is: [
-    "foo": 1
-    "bar": 42
-    "baz": 3
-](Map)
-The smaller map is: [
-    "foo": 1
-    "bar": 42
-](Map)
+The updated map is: ["foo": 1, "bar": 42, "baz": 3](Map)
+
+The smaller map is: ["foo": 1, "bar": 42](Map)
+
 The empty map is: [:](Map)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/N2lVYzRPx89)
+[Try it out in the Go Playground...](https://go.dev/play/p/qxf97BvD9uJ)

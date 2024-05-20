@@ -31,15 +31,12 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v3"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 func main() {
-	// Retrieve a reference to the list class.
-	var List = col.List[string]()
-
 	// Create a list and an iterator for it.
-	var list = List.MakeFromArray([]string{"foo", "bar", "baz"})
+	var list = col.List[string]([]string{"foo", "bar", "baz"})
 	var iterator = list.GetIterator()
 
 	// Iterate over the values in order.
@@ -77,4 +74,4 @@ The list values in reverse order:
 	value: bar
 	value: foo
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/j32UbJP9Zcw)
+[Try it out in the Go Playground...](https://go.dev/play/p/Ij6bBF4Ea1M)

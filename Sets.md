@@ -17,27 +17,22 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v3"
-	not "github.com/craterdog/go-collection-framework/v3/cdcn"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 func main() {
-	// Retrieve references to the classes.
-	var Set = col.Set[string]()
-	var Notation = not.Notation()
-
 	// Create two sets with overlapping values.
-	var notation = Notation.Make()
-	var set1 = Set.MakeFromArray([]string{"alpha", "beta", "gamma"})
+	var set1 = col.Set[string]([]string{"alpha", "beta", "gamma"})
 	fmt.Println("The first set is:", set1)
-	var set2 = Set.MakeFromSource(`[
+	var set2 = col.Set[string](`[
     "beta"
     "gamma"
     "delta"
-](Set)`, notation)
+](Set)`)
 	fmt.Println("The second set is:", set2)
 
 	// Find the logical union of the two sets.
+	var Set = set1.GetClass()
 	fmt.Println("The union of the two sets is:", Set.Or(set1, set2))
 
 	// Find the logical difference between the two sets.
@@ -61,30 +56,36 @@ The first set is: [
     "beta"
     "gamma"
 ](Set)
+
 The second set is: [
     "beta"
     "delta"
     "gamma"
 ](Set)
+
 The union of the two sets is: [
     "alpha"
     "beta"
     "delta"
     "gamma"
 ](Set)
+
 The first set minus the second set is: ["alpha"](Set)
+
 The intersection of the two sets is: [
     "beta"
     "gamma"
 ](Set)
+
 The exclusion of the two sets is: [
     "alpha"
     "delta"
 ](Set)
+
 Adding an existing value to a set does not change it: [
     "alpha"
     "beta"
     "gamma"
 ](Set)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/ESq6m1u-gB5)
+[Try it out in the Go Playground...](https://go.dev/play/p/9YtmiP03cnd)

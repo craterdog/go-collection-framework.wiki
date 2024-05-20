@@ -17,19 +17,16 @@ package main
 import (
 	fmt "fmt"
 	syn "sync"
-	col "github.com/craterdog/go-collection-framework/v3"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 func main() {
-	// Retrieve a reference to the queue class.
-	var Queue = col.Queue[int]()
-
 	// Create a wait group for synchronization.
 	var wg = new(syn.WaitGroup)
 	defer wg.Wait()
 
 	// Create a new queue with a specific capacity.
-	var queue = Queue.MakeWithCapacity(12)
+	var queue = col.Queue[int](12)
 	fmt.Println("The empty queue:", queue)
 
 	// Add some values to the queue.
@@ -65,6 +62,7 @@ func main() {
 The resulting output is:
 ```
 The empty queue: [ ](Queue)
+
 Added value: 1
 Added value: 2
 Added value: 3
@@ -85,6 +83,7 @@ The partially filled queue: [
     8
     9
 ](Queue)
+
 Added value: 10
 Added value: 11
 Added value: 12
@@ -95,8 +94,13 @@ Removed value: 4
 Removed value: 5
 Removed value: 6
 Removed value: 7
-Added value: 13
 Removed value: 8
+Removed value: 9
+Removed value: 10
+Removed value: 11
+Removed value: 12
+Removed value: 13
+Added value: 13
 Added value: 14
 Added value: 15
 Added value: 16
@@ -105,11 +109,11 @@ Added value: 18
 Added value: 19
 Added value: 20
 Added value: 21
-Removed value: 9
-Removed value: 10
-Removed value: 11
-Removed value: 12
-Removed value: 13
+Added value: 22
+Added value: 23
+Added value: 24
+Added value: 25
+Added value: 26
 Removed value: 14
 Removed value: 15
 Removed value: 16
@@ -119,23 +123,18 @@ Removed value: 19
 Removed value: 20
 Removed value: 21
 Removed value: 22
-Added value: 22
-Added value: 23
-Added value: 24
-Added value: 25
-Added value: 26
-Added value: 27
-Added value: 28
-Added value: 29
-Added value: 30
 Removed value: 23
 Removed value: 24
 Removed value: 25
 Removed value: 26
 Removed value: 27
+Added value: 27
+Added value: 28
+Added value: 29
+Added value: 30
 Removed value: 28
 Removed value: 29
 Removed value: 30
 The closed queue: [ ](Queue)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/uZL-gh86GYF)
+[Try it out in the Go Playground...](https://go.dev/play/p/TQ6b8t-cyAj)

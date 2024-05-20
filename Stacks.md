@@ -16,15 +16,12 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v3"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 func main() {
-	// Retrieve a reference to the stack class.
-	var Stack = col.Stack[string]()
-
 	// Create a new empty stack.
-	var stack = Stack.Make()
+	var stack = col.Stack[string]()
 	fmt.Println("The empty stack:", stack)
 
 	// Add some values to it.
@@ -50,22 +47,28 @@ func main() {
 The resulting output is:
 ```
 The empty stack: [ ](Stack)
+
 The stack with one value on it: ["foo"](Stack)
+
 The stack with two values on it: [
     "bar"
     "foo"
 ](Stack)
+
 The stack with three values on it: [
     "baz"
     "bar"
     "foo"
 ](Stack)
+
 The top value was: baz
 The stack with only two values on it: [
     "bar"
     "foo"
 ](Stack)
+
 The stack with no more values on it: [ ](Stack)
+
 The stack is now empty? true
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/n5HG13RN4nj)
+[Try it out in the Go Playground...](https://go.dev/play/p/7GZN97hCqwd)

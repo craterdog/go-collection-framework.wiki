@@ -15,15 +15,12 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v3"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 func main() {
-	// Retrieve a reference to the array class.
-	var Array = col.Array[string]()
-
 	// Create a new wrapped array.
-	var array = Array.MakeFromArray([]string{"foo", "bar", "baz"})
+	var array = col.Array[string]([]string{"foo", "bar", "baz"})
 	fmt.Println("The array is:", array)
 
 	// Retrieve the first value in the array.
@@ -47,23 +44,13 @@ func main() {
 ```
 The resulting output is:
 ```
-The array is: [
-    "foo"
-    "bar"
-    "baz"
-](Array)
+The array is: ["foo", "bar", "baz"](Array)
+
 The first value is: foo
 The last value is: baz
 The second value is now: fuz
-The updated array is: [
-    "foo"
-    "fuz"
-    "baz"
-](Array)
-The sorted array is: [
-    "baz"
-    "foo"
-    "fuz"
-](Array)
+The updated array is: ["foo", "fuz", "baz"](Array)
+
+The sorted array is: ["baz", "foo", "fuz"](Array)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/G6k4hfxPyBr)
+[Try it out in the Go Playground...](https://go.dev/play/p/Ew9Y4Md0zAh)

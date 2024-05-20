@@ -17,15 +17,12 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v3"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 func main() {
-	// Retrieve a reference to the list class.
-	var List = col.List[string]()
-
 	// Create a new list using an array to initialize it.
-	var list = List.MakeFromArray([]string{"bar", "foo", "bax"})
+	var list = col.List[string]([]string{"bar", "foo", "bax"})
 	fmt.Println("The initialized list:", list)
 
 	// Add some more values to the list.
@@ -65,6 +62,7 @@ The initialized list: [
     "foo"
     "bax"
 ](List)
+
 The augmented list: [
     "bar"
     "foo"
@@ -72,6 +70,7 @@ The augmented list: [
     "fuz"
     "box"
 ](List)
+
 The updated list: [
     "bar"
     "foz"
@@ -79,6 +78,7 @@ The updated list: [
     "fuz"
     "box"
 ](List)
+
 The updated list: [
     "bax"
     "bar"
@@ -87,6 +87,7 @@ The updated list: [
     "fuz"
     "box"
 ](List)
+
 The sorted list: [
     "bar"
     "bax"
@@ -95,21 +96,24 @@ The sorted list: [
     "foz"
     "fuz"
 ](List)
+
 The shuffled list: [
+    "foz"
+    "bar"
+    "bax"
     "bax"
     "fuz"
-    "bar"
     "box"
-    "foz"
-    "bax"
 ](List)
+
 The shortened list: [
+    "foz"
+    "bar"
     "bax"
     "fuz"
-    "bar"
-    "foz"
-    "bax"
+    "box"
 ](List)
+
 The empty list: [ ](List)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/wfkW7f76AGT)
+[Try it out in the Go Playground...](https://go.dev/play/p/VuhQwjVeiHe)

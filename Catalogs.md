@@ -17,22 +17,16 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v3"
-	not "github.com/craterdog/go-collection-framework/v3/cdcn"
+	col "github.com/craterdog/go-collection-framework/v4"
 )
 
 func main() {
-	// Retrieve references to the classes.
-	var Catalog = col.Catalog[string, int64]()
-	var Notation = not.Notation()
-
 	// Create a new catalog using a CDCN formatted string to initialize it.
-	var notation = Notation.Make()
-	var catalog = Catalog.MakeFromSource(`[
+	var catalog = col.Catalog[string, int64](`[
     "foo": 1
     "bar": 2
     "baz": 3
-](Catalog)`, notation)
+](Catalog)`)
 	fmt.Println("The initialized catalog:", catalog)
 
 	// Add a new association to the catalog.
@@ -70,40 +64,46 @@ The initialized catalog: [
     "bar": 2
     "baz": 3
 ](Catalog)
+
 The updated catalog: [
     "foo": 1
     "bar": 2
     "baz": 3
     "fuz": 4
 ](Catalog)
+
 The sorted catalog: [
     "bar": 2
     "baz": 3
     "foo": 1
     "fuz": 4
 ](Catalog)
+
 The keys for the catalog: [
     "bar"
     "baz"
     "foo"
     "fuz"
 ](List)
+
 The reversed catalog: [
     "fuz": 4
     "foo": 1
     "baz": 3
     "bar": 2
 ](Catalog)
+
 The value for the "bar" key is 2
 The smaller catalog: [
     "fuz": 4
     "baz": 3
     "bar": 2
 ](Catalog)
+
 The updated catalog: [
     "fuz": 4
     "baz": 5
     "bar": 2
 ](Catalog)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/rHHS89GOaN1)
+[Try it out in the Go Playground...](https://go.dev/play/p/8GK0jyqqzDJ)

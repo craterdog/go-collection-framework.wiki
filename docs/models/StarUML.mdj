@@ -261,9 +261,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 763.646484375,
+											"left": 760.8408203125,
 											"top": 77,
-											"width": 44.890625,
+											"width": 47.6962890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -271,9 +271,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 758.646484375,
+									"left": 755.8408203125,
 									"top": 72,
-									"width": 54.890625,
+									"width": 57.6962890625,
 									"height": 23
 								}
 							],
@@ -442,7 +442,7 @@
 											"width": 386.005859375,
 											"height": 13,
 											"underline": true,
-											"text": "+MakeFromSequence(values: Sequential[V]): IteratorLike[V]",
+											"text": "+MakeFromArray(values: [ ]V): IteratorLike[V]",
 											"horizontalAlignment": 0
 										},
 										{
@@ -635,9 +635,9 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
-											"left": 451.115234375,
+											"left": 448.3095703125,
 											"top": 37,
-											"width": 44.890625,
+											"width": 47.6962890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -645,9 +645,9 @@
 									],
 									"fillColor": "#e2e2e2",
 									"font": "Arial;13;0",
-									"left": 446.115234375,
+									"left": 443.3095703125,
 									"top": 32,
-									"width": 54.890625,
+									"width": 57.6962890625,
 									"height": 23
 								}
 							],
@@ -941,7 +941,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGMeKzpHwVJHyQ="
 							},
-							"name": "MakeFromSequence",
+							"name": "MakeFromArray",
 							"isStatic": true,
 							"parameters": [
 								{
@@ -951,7 +951,7 @@
 										"$ref": "AAAAAAGMeK8IugV8P30="
 									},
 									"name": "values",
-									"type": "Sequential[V]"
+									"type": "[ ]V"
 								},
 								{
 									"_type": "UMLParameter",
@@ -3345,9 +3345,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 774.0576171875,
+											"left": 776.86328125,
 											"top": 477,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "K: Key",
 											"horizontalAlignment": 0
@@ -3363,9 +3363,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 774.0576171875,
+											"left": 776.86328125,
 											"top": 492,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -3373,9 +3373,9 @@
 									],
 									"fillColor": "#ffeaad",
 									"font": "Arial;13;0",
-									"left": 769.0576171875,
+									"left": 771.86328125,
 									"top": 472,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 38
 								}
 							],
@@ -3645,9 +3645,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 312.8408203125,
+											"left": 315.646484375,
 											"top": 37,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -3655,9 +3655,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 307.8408203125,
+									"left": 310.646484375,
 									"top": 32,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -3988,9 +3988,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 700.43212890625,
+											"left": 703.23779296875,
 											"top": 261,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "K: Key",
 											"horizontalAlignment": 0
@@ -4006,9 +4006,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 700.43212890625,
+											"left": 703.23779296875,
 											"top": 276,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -4016,9 +4016,9 @@
 									],
 									"fillColor": "#ffeaad",
 									"font": "Arial;13;0",
-									"left": 695.43212890625,
+									"left": 698.23779296875,
 									"top": 256,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 38
 								}
 							],
@@ -4436,9 +4436,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 710.07177734375,
+											"left": 712.87744140625,
 											"top": 37,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "K: Key",
 											"horizontalAlignment": 0
@@ -4454,9 +4454,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 710.07177734375,
+											"left": 712.87744140625,
 											"top": 52,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -4464,9 +4464,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 705.07177734375,
+									"left": 707.87744140625,
 									"top": 32,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 38
 								}
 							],
@@ -4830,9 +4830,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 370.978515625,
+											"left": 373.7841796875,
 											"top": 477,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -4840,9 +4840,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 365.978515625,
+									"left": 368.7841796875,
 									"top": 472,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -6247,9 +6247,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 208.8408203125,
+											"left": 211.646484375,
 											"top": 37,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -6257,9 +6257,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 203.8408203125,
+									"left": 206.646484375,
 									"top": 32,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -6494,9 +6494,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 285.6328125,
+											"left": 288.4384765625,
 											"top": 389,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -6504,9 +6504,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 280.6328125,
+									"left": 283.4384765625,
 									"top": 384,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -6741,9 +6741,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 685.525390625,
+											"left": 688.3310546875,
 											"top": 389,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -6751,9 +6751,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 680.525390625,
+									"left": 683.3310546875,
 									"top": 384,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -7024,9 +7024,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 578.978515625,
+											"left": 581.7841796875,
 											"top": 37,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -7034,9 +7034,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 573.978515625,
+									"left": 576.7841796875,
 									"top": 32,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -7361,9 +7361,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 809.08642578125,
+											"left": 811.89208984375,
 											"top": 165,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -7371,9 +7371,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 804.08642578125,
+									"left": 806.89208984375,
 									"top": 160,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -7644,9 +7644,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 478.19970703125,
+											"left": 481.00537109375,
 											"top": 501,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -7654,9 +7654,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 473.19970703125,
+									"left": 476.00537109375,
 									"top": 496,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -7949,9 +7949,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 443.63232421875,
+											"left": 446.43798828125,
 											"top": 205,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -7959,9 +7959,9 @@
 									],
 									"fillColor": "#ffeaad",
 									"font": "Arial;13;0",
-									"left": 438.63232421875,
+									"left": 441.43798828125,
 									"top": 200,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -12055,9 +12055,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 590.0576171875,
+											"left": 592.86328125,
 											"top": 453,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "K: Key",
 											"horizontalAlignment": 0
@@ -12073,9 +12073,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 590.0576171875,
+											"left": 592.86328125,
 											"top": 468,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -12083,9 +12083,9 @@
 									],
 									"fillColor": "#ffeaad",
 									"font": "Arial;13;0",
-									"left": 585.0576171875,
+									"left": 587.86328125,
 									"top": 448,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 38
 								}
 							],
@@ -12355,9 +12355,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 312.8408203125,
+											"left": 315.646484375,
 											"top": 37,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -12365,9 +12365,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 307.8408203125,
+									"left": 310.646484375,
 									"top": 32,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 23
 								}
 							],
@@ -12692,9 +12692,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 710.07177734375,
+											"left": 712.87744140625,
 											"top": 37,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "K: Key",
 											"horizontalAlignment": 0
@@ -12710,9 +12710,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 710.07177734375,
+											"left": 712.87744140625,
 											"top": 52,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -12720,9 +12720,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 705.07177734375,
+									"left": 707.87744140625,
 									"top": 32,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 38
 								}
 							],
@@ -13015,9 +13015,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 688.9130859375,
+											"left": 691.71875,
 											"top": 261,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "K: Key",
 											"horizontalAlignment": 0
@@ -13033,9 +13033,9 @@
 											},
 											"fillColor": "#ffeaad",
 											"font": "Arial;13;0",
-											"left": 688.9130859375,
+											"left": 691.71875,
 											"top": 276,
-											"width": 47.6962890625,
+											"width": 44.890625,
 											"height": 13,
 											"text": "V: Value",
 											"horizontalAlignment": 0
@@ -13043,9 +13043,9 @@
 									],
 									"fillColor": "#ffeaad",
 									"font": "Arial;13;0",
-									"left": 683.9130859375,
+									"left": 686.71875,
 									"top": 256,
-									"width": 57.6962890625,
+									"width": 54.890625,
 									"height": 38
 								}
 							],

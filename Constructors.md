@@ -35,7 +35,17 @@ func main() {
 
 	// Create a new catalog collection from a map collection.
 	var catalog = col.Catalog[string, int64](map_)
+	catalog.SetValue("delta", 4)
+	catalog.SortValues()
 	fmt.Println(catalog)
+
+	// Iterate through the catalog associations.
+	var iterator = catalog.GetIterator()
+	for iterator.HasNext() {
+		var association = iterator.GetNext()
+		fmt.Println(association.GetKey(), association.GetValue())
+	}
+	fmt.Println()
 
 	// Create a new set collection from the keys in a catalog collection.
 	var set = col.Set[string](catalog.GetKeys())
@@ -54,7 +64,7 @@ The resulting output is:
 ```
 [1, 2, 3](Array)
 
-["alpha": 1, "beta": 2, "gamma": 3](Map)
+["gamma": 3, "alpha": 1, "beta": 2](Map)
 
 [
     1
@@ -65,12 +75,19 @@ The resulting output is:
 [
     "alpha": 1
     "beta": 2
+    "delta": 4
     "gamma": 3
 ](Catalog)
+
+alpha 1
+beta 2
+delta 4
+gamma 3
 
 [
     "alpha"
     "beta"
+    "delta"
     "gamma"
 ](Set)
 
@@ -83,7 +100,8 @@ The resulting output is:
 [
     "alpha"
     "beta"
+    "delta"
     "gamma"
 ](Queue)
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/gTx2GEjMuHG)
+[Try it out in the Go Playground...](https://go.dev/play/p/oP2hTRloPUi)

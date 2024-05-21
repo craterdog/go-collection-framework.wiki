@@ -21,7 +21,7 @@ import (
 )
 
 func main() {
-	// Create a new list using an array to initialize it.
+	// Create a new list using the universal constructor.
 	var list = col.List[string]([]string{"bar", "foo", "bax"})
 	fmt.Println("The initialized list:", list)
 

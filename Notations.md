@@ -41,7 +41,7 @@ var v8 []string
 var v9 map[string]int
 
 func main() {
-	// Create a list of the "zero" values.
+	// Create a list of the "zero" values using the universal constructor.
 	var collection = col.List[any]([]any{v1, v2, v3, v4, v5, v6, v7, v8, v9})
 
 	// Print the list using the canonical CDCN format.

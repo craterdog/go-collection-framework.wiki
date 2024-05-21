@@ -1,4 +1,6 @@
-* [Overview](Home)
+* Module
+   * [Overview](Home)
+   * [Constructors](Constructors)
 * Primitive Collections
    * [Arrays](Arrays)
    * [Maps](Maps)

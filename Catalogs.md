@@ -21,7 +21,7 @@ import (
 )
 
 func main() {
-	// Create a new catalog using a CDCN formatted string to initialize it.
+	// Create a new catalog using the universal constructor.
 	var catalog = col.Catalog[string, int64](`[
     "foo": 1
     "bar": 2

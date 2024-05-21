@@ -21,7 +21,7 @@ import (
 )
 
 func main() {
-	// Create two sets with overlapping values.
+	// Create two sets with overlapping values using the universal constructor.
 	var set1 = col.Set[string]([]string{"alpha", "beta", "gamma"})
 	fmt.Println("The first set is:", set1)
 	var set2 = col.Set[string](`[

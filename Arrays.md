@@ -19,7 +19,7 @@ import (
 )
 
 func main() {
-	// Create a new wrapped array.
+	// Create a new wrapped array using the universal constructor.
 	var array = col.Array[string]([]string{"foo", "bar", "baz"})
 	fmt.Println("The array is:", array)
 

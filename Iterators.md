@@ -35,7 +35,7 @@ import (
 )
 
 func main() {
-	// Create a list and an iterator for it.
+	// Create a list using the universal constructor and an iterator for it.
 	var list = col.List[string]([]string{"foo", "bar", "baz"})
 	var iterator = list.GetIterator()
 

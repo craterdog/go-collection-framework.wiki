@@ -20,7 +20,7 @@ import (
 )
 
 func main() {
-	// Create a new empty stack.
+	// Create a new empty stack using the universal constructor.
 	var stack = col.Stack[string]()
 	fmt.Println("The empty stack:", stack)
 

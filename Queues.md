@@ -25,7 +25,7 @@ func main() {
 	var wg = new(syn.WaitGroup)
 	defer wg.Wait()
 
-	// Create a new queue with a specific capacity.
+	// Create a new queue with a specific capacity using the universal constructor.
 	var queue = col.Queue[int](12)
 	fmt.Println("The empty queue:", queue)
 

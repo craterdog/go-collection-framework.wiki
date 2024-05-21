@@ -19,7 +19,7 @@ import (
 )
 
 func main() {
-	// Create a new wrapped map.
+	// Create a new wrapped map using the universal constructor.
 	var map_ = col.Map[string, int](map[string]int{
 		"foo": 1,
 		"bar": 2,

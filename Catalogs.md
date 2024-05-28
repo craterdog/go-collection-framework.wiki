@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
+<img src="https://craterdog.com/images/CraterDog.png" width="50%">
 
 ### Overview
 A catalog is a collection of key-value pairs called _associations_ that

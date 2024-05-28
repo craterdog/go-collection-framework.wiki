@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
+<img src="https://craterdog.com/images/CraterDog.png" width="50%">
 
 ### Overview
 A queue is a collection that provides _first-in-first-out_ (FIFO) semantics.

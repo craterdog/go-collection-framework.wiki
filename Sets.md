@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
+<img src="https://craterdog.com/images/CraterDog.png" width="50%">
 
 ### Overview
 A set is a collection that automatically orders its values using the native

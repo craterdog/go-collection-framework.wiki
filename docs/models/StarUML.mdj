@@ -261,9 +261,9 @@
 											},
 											"fillColor": "#a3e0ff",
 											"font": "Arial;13;0",
-											"left": 748.1650390625,
+											"left": 750.4755859375,
 											"top": 77,
-											"width": 36.3720703125,
+											"width": 34.0615234375,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -271,9 +271,9 @@
 									],
 									"fillColor": "#a3e0ff",
 									"font": "Arial;13;0",
-									"left": 743.1650390625,
+									"left": 745.4755859375,
 									"top": 72,
-									"width": 46.3720703125,
+									"width": 44.0615234375,
 									"height": 23
 								}
 							],
@@ -635,9 +635,9 @@
 											},
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
-											"left": 390.6279296875,
+											"left": 392.9384765625,
 											"top": 37,
-											"width": 36.3720703125,
+											"width": 34.0615234375,
 											"height": 13,
 											"text": "V: any",
 											"horizontalAlignment": 0
@@ -645,9 +645,9 @@
 									],
 									"fillColor": "#e2e2e2",
 									"font": "Arial;13;0",
-									"left": 385.6279296875,
+									"left": 387.9384765625,
 									"top": 32,
-									"width": 46.3720703125,
+									"width": 44.0615234375,
 									"height": 23
 								}
 							],
@@ -2307,7 +2307,7 @@
 											"width": 429,
 											"height": 13,
 											"underline": true,
-											"text": "+MakeWithSize(size: uint): ArrayLike[V]",
+											"text": "+Make(size: uint): ArrayLike[V]",
 											"horizontalAlignment": 0
 										},
 										{
@@ -11025,7 +11025,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGMeVWPCELZJIo="
 							},
-							"name": "MakeWithSize",
+							"name": "Make",
 							"isStatic": true,
 							"parameters": [
 								{

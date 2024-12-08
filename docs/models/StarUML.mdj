@@ -1,13 +1,13 @@
 {
 	"_type": "Project",
-	"_id": "AAAAAAFF+h6SjaM2Hec=",
+	"_id": "AAAAAAFF+456jaM2Hec=",
 	"name": "Collections",
 	"ownedElements": [
 		{
 			"_type": "UMLModel",
 			"_id": "AAAAAAFF+qBWK6M3Z8Y=",
 			"_parent": {
-				"$ref": "AAAAAAFF+h6SjaM2Hec="
+				"$ref": "AAAAAAFF+456jaM2Hec="
 			},
 			"name": "Model",
 			"ownedElements": [

@@ -12,4 +12,3 @@
    * [Catalogs](Catalogs)
 * Collection Agents
    * [Iterators](Iterators)
-   * [Notations](Notations)

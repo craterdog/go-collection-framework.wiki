@@ -17,7 +17,7 @@ package main
 import (
 	fmt "fmt"
 	syn "sync"
-	col "github.com/craterdog/go-collection-framework/v4"
+	col "github.com/craterdog/go-collection-framework/v5"
 )
 
 func main() {

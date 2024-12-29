@@ -20,7 +20,7 @@ value in the sequence is assigned the number of values in the sequence.
 For an empty sequence, both the starting and ending slots are assigned a label
 of 0 since _neither_ slot has any values appearing before it in the sequence.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Iterator%20Class%20Model.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Agent%20Class%20Model.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

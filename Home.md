@@ -4,11 +4,11 @@
 Higher level programming tasks often involve _sequences_ of values. This
 framework provides a simple set of Go based collection types that can be used to
 address these needs:
- * `Catalog[K, V]` (a _deterministic_ sortable map of key-value associations)
  * `List[V]` (a sortable list of values)
  * `Set[V]` (an ordered set of unique values)
  * `Stack[V]` (a LIFO)
  * `Queue[V]` (a blocking FIFO)
+ * `Catalog[K, V]` (a _deterministic_ sortable map of key-value associations)
 
 The collection types are more intuitive and easier to use than the low level
 intrinsic Go `array`, `slice` and `map` types.  Each collection type supports

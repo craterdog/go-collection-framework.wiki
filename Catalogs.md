@@ -6,7 +6,7 @@ preserves the order of the associations as they are added and manipulated.
 Catalogs can be sorted by key using either the default (natural) ranking
 function or a custom ranking function that is passed into the sort request.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Catalogs.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Catalog%20Class%20Model.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

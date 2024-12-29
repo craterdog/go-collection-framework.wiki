@@ -6,7 +6,7 @@ and manipulated. Lists can be sorted by value using either the default (natural)
 ranking function or a custom ranking function that is passed into the sort
 request.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Lists.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/List%20Class%20Model.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

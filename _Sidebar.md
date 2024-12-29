@@ -1,14 +1,13 @@
 * Module
    * [Overview](Home)
-   * [Constructors](Constructors)
-* Primitive Collections
-   * [Arrays](Arrays)
-   * [Maps](Maps)
-* Standard Collections
+   * [Functions](Functions)
+* Collections
    * [Lists](Lists)
    * [Sets](Sets)
    * [Stacks](Stacks)
    * [Queues](Queues)
    * [Catalogs](Catalogs)
-* Collection Agents
+* Agents
    * [Iterators](Iterators)
+   * [Collators](Collators)
+   * [Sorters](Sorters)

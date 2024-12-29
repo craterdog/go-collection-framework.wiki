@@ -5,7 +5,7 @@ This module provides a universal constructor for each agent and collection type.
 Each constructor takes a variable number of arguments that are used to determine
 which actual constructor should be called.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Constructors.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Package%20Model.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

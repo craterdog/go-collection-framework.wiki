@@ -1,107 +1,191 @@
 <img src="https://craterdog.com/images/CraterDog.png" width="50%">
 
 ### Overview
-This module provides a universal constructor for each agent and collection type.
-Each constructor takes a variable number of arguments that are used to determine
-which actual constructor should be called.
+The top-level `module` package promotes the abstract types, class constructors,
+and class functions from the `collection` and `agent` sub-packages.  Each
+top-level function is provided as a convenience and simply delegates to its
+corresponding function defined within the one of the sub-packages.
 
 ![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Package%20Model.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the
-use of the universal constructors.
+use of the class constructors and a few of the instance methods.
 
 ```go
 package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v5"
+	fra "github.com/craterdog/go-collection-framework/v5"
 )
 
 func main() {
-	// Create a new array collection of size 3 from a primitive array.
-	var array = col.Array[int64](3, []int64{1, 2, 3})
-	fmt.Println(array)
-
-	// Create a new map collection from a CDCN source string.
-	var notation = col.CDCN()
-	var map_ = col.Map[string, int64](notation, `["alpha": 1, "beta": 2, "gamma": 3](Map)`)
-	fmt.Println(map_)
-
-	// Create a new list collection using an array collection.
-	var list = col.List[int64](array)
+	// Create a new empty list collection.
+	var list = fra.List[string]()
 	fmt.Println(list)
+	fmt.Println()
+
+	// Create a new list collection using an intrinsic Go array of values.
+	list = fra.ListFromArray[string](
+		[]string{"Hello", "World"},
+	)
+	fmt.Println(list)
+	fmt.Println()
+
+	// Create a new empty catalog collection.
+	var catalog = fra.Catalog[string, int64]()
+	fmt.Println(catalog)
+	fmt.Println()
 
 	// Create a new catalog collection from a map collection.
-	var catalog = col.Catalog[string, int64](map_)
+	catalog = fra.CatalogFromMap[string, int64](
+		map[string]int64{
+			"alpha": 1,
+			"beta":  2,
+			"gamma": 3,
+		},
+	)
+	fmt.Println(catalog)
+	fmt.Println()
+
+	// Create a list of associations from the catalog.
+	var associations = fra.ListFromArray(catalog.AsArray())
+	fmt.Println(associations)
+	fmt.Println()
+
+	// Create a catalog from a sequence of associations.
+	catalog = fra.CatalogFromSequence[string, int64](associations)
 	catalog.SetValue("delta", 4)
 	catalog.SortValues()
 	fmt.Println(catalog)
+	fmt.Println()
 
 	// Iterate through the catalog associations.
 	var iterator = catalog.GetIterator()
 	for iterator.HasNext() {
 		var association = iterator.GetNext()
-		fmt.Println(association.GetKey(), association.GetValue())
+		fmt.Println(association)
 	}
 	fmt.Println()
 
-	// Create a new set collection from the keys in a catalog collection.
-	var set = col.Set[string](catalog.GetKeys())
+	// Create a new list collection using a sequence of catalog keys.
+	list = fra.ListFromSequence[string](catalog.GetKeys())
+	fmt.Println(list)
+	fmt.Println()
+
+	// Create a new empty set collection.
+	var set = fra.Set[string]()
 	fmt.Println(set)
+	fmt.Println()
 
-	// Create a new stack collection with a capacity of 4 from a list collection.
-	var stack = col.Stack[int64](4, list)
+	// Create a new set collection from an intrinsic Go array of values.
+	set = fra.SetFromArray[string](
+		[]string{"c", "a", "b"},
+	)
+	fmt.Println(set)
+	fmt.Println()
+
+	// Create a new set collection from the keys in a catalog collection.
+	set = fra.SetFromSequence[string](catalog.GetKeys())
+	fmt.Println(set)
+	fmt.Println()
+
+	// Create a new empty stack collection with a capacity of 4.
+	var stack = fra.StackWithCapacity[string](4)
 	fmt.Println(stack)
+	fmt.Println()
 
-	// Create a new queue collection with a capacity of 5 from a set collection.
-	var queue = col.Queue[string](notation, 5, set)
+	// Create a new stack collection from a list collection.
+	stack = fra.StackFromSequence[string](list)
+	fmt.Println(stack)
+	fmt.Println()
+
+	// Create a new empty queue collection with a capacity of 5.
+	var queue = fra.QueueWithCapacity[string](5)
 	fmt.Println(queue)
+	fmt.Println()
+
+	// Create a new queue collection from a set collection.
+	queue = fra.QueueFromSequence[string](set)
+	fmt.Println(queue)
+	fmt.Println()
 }
 ```
 The resulting output is:
 ```
-[1, 2, 3](Array)
-
-["gamma": 3, "alpha": 1, "beta": 2](Map)
+[ ](*collection.list_[string])
 
 [
-    1
-    2
-    3
-](List)
+    "Hello"
+    "World"
+](*collection.list_[string])
+
+[:]
+
+[
+    "alpha": 1
+    "beta": 2
+    "gamma": 3
+]
+
+[
+    *collection.association_[string,int64]
+    *collection.association_[string,int64]
+    *collection.association_[string,int64]
+](*collection.list_[github.com/craterdog/go-collection-framework/v5/collection.AssociationLike[string,int64]])
 
 [
     "alpha": 1
     "beta": 2
     "delta": 4
     "gamma": 3
-](Catalog)
+]
 
-alpha 1
-beta 2
-delta 4
-gamma 3
-
-[
-    "alpha"
-    "beta"
-    "delta"
-    "gamma"
-](Set)
-
-[
-    1
-    2
-    3
-](Stack)
+"alpha": 1
+"beta": 2
+"delta": 4
+"gamma": 3
 
 [
     "alpha"
     "beta"
     "delta"
     "gamma"
-](Queue)
+](*collection.list_[string])
+
+[ ](*collection.set_[string])
+
+[
+    "a"
+    "b"
+    "c"
+](*collection.set_[string])
+
+[
+    "alpha"
+    "beta"
+    "delta"
+    "gamma"
+](*collection.set_[string])
+
+[ ](*collection.stack_[string])
+
+[
+    "alpha"
+    "beta"
+    "delta"
+    "gamma"
+](*collection.stack_[string])
+
+[ ](*collection.queue_[string])
+
+[
+    "alpha"
+    "beta"
+    "delta"
+    "gamma"
+](*collection.queue_[string])
+
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/oP2hTRloPUi)
+[Try it out in the Go Playground...](https://go.dev/play/p/n5d_5D22lmT)

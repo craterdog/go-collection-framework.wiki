@@ -87,4 +87,4 @@ The values in custom order: [gamma delta beta alpha]
 ```
 NOTE: the order of the shuffled array may not match the example output.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/HNkOar8w9BC)
+[Try it out in the Go Playground...](https://go.dev/play/p/NlXinnQyFTY)

@@ -53,6 +53,23 @@ func main() {
 	sorter.ShuffleValues(array)
 	fmt.Println("The values in random order:", array)
 	fmt.Println()
+
+	// Sort the values with a custom ranking function.
+	sorter = fra.SorterWithRanker[string](
+		func(first, second string) fra.Rank {
+			switch {
+			case first < second:
+				return fra.GreaterRank
+			case first > second:
+				return fra.LesserRank
+			default:
+				return fra.EqualRank
+			}
+		},
+	)
+	sorter.SortValues(array)
+	fmt.Println("The values in custom order:", array)
+	fmt.Println()
 }
 ```
 The resulting output is:
@@ -64,6 +81,8 @@ The values in alphabetical order: [alpha beta delta gamma]
 The values in reverse order: [gamma delta beta alpha]
 
 The values in random order: [delta beta gamma alpha]
+
+The values in custom order: [gamma delta beta alpha]
 
 ```
 NOTE: the order of the shuffled array may not match the example output.

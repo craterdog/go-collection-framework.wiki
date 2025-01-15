@@ -31,19 +31,21 @@ package main
 
 import (
 	fmt "fmt"
-	col "github.com/craterdog/go-collection-framework/v5"
+	fra "github.com/craterdog/go-collection-framework/v5"
 )
 
 func main() {
-	// Create a list using the universal constructor and an iterator for it.
-	var list = col.List[string]([]string{"foo", "bar", "baz"})
+	// Create a list from an array.
+	var list = fra.ListFromArray[string](
+		[]string{"foo", "bar", "baz"},
+	)
 	var iterator = list.GetIterator()
 
 	// Iterate over the values in order.
 	fmt.Println("The list values in order:")
 	for iterator.HasNext() {
 		var value = iterator.GetNext()
-		fmt.Println("\tvalue:", value)
+		fmt.Println("    value:", value)
 	}
 	fmt.Println()
 
@@ -51,27 +53,31 @@ func main() {
 	iterator.SetSlot(2)
 	var value = iterator.GetPrevious()
 	fmt.Println("The second value in the list is:", value)
+	fmt.Println()
 
 	// Iterate over the values in reverse order.
 	fmt.Println("The list values in reverse order:")
 	iterator.ToEnd()
 	for iterator.HasPrevious() {
 		var value = iterator.GetPrevious()
-		fmt.Println("\tvalue:", value)
+		fmt.Println("    value:", value)
 	}
+	fmt.Println()
 }
 ```
 The resulting output is:
 ```
 The list values in order:
-	value: foo
-	value: bar
-	value: baz
+    value: foo
+    value: bar
+    value: baz
 
 The second value in the list is: bar
+
 The list values in reverse order:
-	value: baz
-	value: bar
-	value: foo
+    value: baz
+    value: bar
+    value: foo
+
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/Ij6bBF4Ea1M)
+[Try it out in the Go Playground...](https://go.dev/play/p/nD1OdnOp9yH)

@@ -1,6 +1,6 @@
 * Module
-   * [Overview](Home)
-   * [Functions](Functions)
+   * [Collection Package](Collections)
+   * [Agent Package](Agents)
 * Collections
    * [Lists](Lists)
    * [Sets](Sets)

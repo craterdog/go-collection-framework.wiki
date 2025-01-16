@@ -17677,9 +17677,9 @@
 											"font": "Arial;13;1",
 											"left": 205,
 											"top": 23,
-											"width": 551,
+											"width": 519,
 											"height": 13,
-											"text": "Module Package"
+											"text": "Module Constructors"
 										},
 										{
 											"_type": "LabelView",
@@ -17715,7 +17715,7 @@
 									"font": "Arial;13;0",
 									"left": 200,
 									"top": 16,
-									"width": 561,
+									"width": 529,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGPnGvIFoDMiJk="
@@ -17770,7 +17770,7 @@
 											"font": "Arial;13;0",
 											"left": 205,
 											"top": 46,
-											"width": 551,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+Association(key: K, value: V): AssociationLike[K, V]",
@@ -17789,7 +17789,7 @@
 											"font": "Arial;13;0",
 											"left": 205,
 											"top": 61,
-											"width": 551,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+Catalog(): CatalogLike[K, V]",
@@ -17808,7 +17808,7 @@
 											"font": "Arial;13;0",
 											"left": 205,
 											"top": 76,
-											"width": 551,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+CatalogFromArray(array: []AssociationLike[K, V]): CatalogLike[K, V]",
@@ -17827,7 +17827,7 @@
 											"font": "Arial;13;0",
 											"left": 205,
 											"top": 91,
-											"width": 551,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+CatalogFromMap(map: map[K]V): CatalogLike[K, V]",
@@ -17846,46 +17846,10 @@
 											"font": "Arial;13;0",
 											"left": 205,
 											"top": 106,
-											"width": 551,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+CatalogFromSequence(sequence: Sequential[AssociationLike[K, V]]): CatalogLike[K, V]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFhHJPz0N+8=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFhHGvzrlzI="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 121,
-											"width": 551,
-											"height": 13,
-											"text": "+CatalogExtract(catalog: CatalogLike[K, V], keys: Sequential[K]): CatalogLike[K, V]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFiZFf0FDXg=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFiZCvz8Rco="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 136,
-											"width": 551,
-											"height": 13,
-											"text": "+CatalogMerge(first: CatalogLike[K, V], second: CatalogLike[K, V]): CatalogLike[K, V]",
 											"horizontalAlignment": 0
 										},
 										{
@@ -17900,8 +17864,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 151,
-											"width": 551,
+											"top": 121,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+List(): ListLike[V]",
@@ -17919,8 +17883,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 166,
-											"width": 551,
+											"top": 136,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+ListFromArray(array: []V): ListLike[V]",
@@ -17938,29 +17902,11 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 181,
-											"width": 551,
+											"top": 151,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+ListFromSequence(sequence: Sequential[V]): ListLike[V]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFmAEf06GfA=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFmABv0xgIE="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 196,
-											"width": 551,
-											"height": 13,
-											"text": "+ListConcatenate(first: ListLike[K, V], second: ListLike[K, V]): ListLike[K, V]",
 											"horizontalAlignment": 0
 										},
 										{
@@ -17975,8 +17921,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 211,
-											"width": 551,
+											"top": 166,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+Set(): SetLike[V]",
@@ -17994,8 +17940,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 226,
-											"width": 551,
+											"top": 181,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+SetFromArray(array: []V): SetLike[V]",
@@ -18013,8 +17959,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 241,
-											"width": 551,
+											"top": 196,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+SetFromSequence(sequence: Sequential[V]): SetLike[V]",
@@ -18032,83 +17978,11 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 256,
-											"width": 551,
+											"top": 211,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+SetWithCollator(collator: CollatorLike[V]): SetLike[V]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFwhH/3lYMg=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFwhFP3c35k="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 271,
-											"width": 551,
-											"height": 13,
-											"text": "+SetAnd(first: SetLike[K, V], second: SetLike[K, V]): SetLike[K, V]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFxYVf32K4g=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFxYSv3tJ/Y="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 286,
-											"width": 551,
-											"height": 13,
-											"text": "+SetOr(first: SetLike[K, V], second: SetLike[K, V]): SetLike[K, V]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFyWk/4HuCA=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFyWif3+T2w="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 301,
-											"width": 551,
-											"height": 13,
-											"text": "+SetSans(first: SetLike[K, V], second: SetLike[K, V]): SetLike[K, V]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFzQyP4YSoI=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFzQu/4P+mQ="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 316,
-											"width": 551,
-											"height": 13,
-											"text": "+SetXor(first: SetLike[K, V], second: SetLike[K, V]): SetLike[K, V]",
 											"horizontalAlignment": 0
 										},
 										{
@@ -18123,8 +17997,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 331,
-											"width": 551,
+											"top": 226,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+Stack(): StackLike[V]",
@@ -18142,8 +18016,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 346,
-											"width": 551,
+											"top": 241,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+StackFromArray(array: []V): StackLike[V]",
@@ -18161,8 +18035,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 361,
-											"width": 551,
+											"top": 256,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+StackFromSequence(sequence: Sequential[V]): StackLike[V]",
@@ -18180,8 +18054,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 376,
-											"width": 551,
+											"top": 271,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+StackWithCapacity(capacity: Size): StackLike[V]",
@@ -18199,8 +18073,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 391,
-											"width": 551,
+											"top": 286,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+Queue(): QueueLike[V]",
@@ -18218,8 +18092,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 406,
-											"width": 551,
+											"top": 301,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+QueueFromArray(array: []V): QueueLike[V]",
@@ -18237,8 +18111,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 421,
-											"width": 551,
+											"top": 316,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+QueueFromSequence(sequence: Sequential[V]): QueueLike[V]",
@@ -18256,65 +18130,11 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 436,
-											"width": 551,
+											"top": 331,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+QueueWithCapacity(capacity: Size): QueueLike[V]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFo+0P1+CcM=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFo+xf1z7VA="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 451,
-											"width": 551,
-											"height": 13,
-											"text": "+QueueFork(group: Synchronized, input: QueueLike[V], size: Size): Sequential[QueueLike[V]]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFrik/2jlLQ=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFrihf2YPpI="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 466,
-											"width": 551,
-											"height": 13,
-											"text": "+QueueSplit(group: Synchronized, input: QueueLike[V], size: Size): Sequential[QueueLike[V]]",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGUFFqKCf2PfrM=",
-											"_parent": {
-												"$ref": "AAAAAAGPnGvIFoDRgjM="
-											},
-											"model": {
-												"$ref": "AAAAAAGUFFqJ/v2Gq1w="
-											},
-											"fillColor": "#e2e2e2",
-											"font": "Arial;13;0",
-											"left": 205,
-											"top": 481,
-											"width": 551,
-											"height": 13,
-											"text": "+QueueJoin(group: Synchronized, inputs: Sequential[QueueLike[V]]): QueueLike[V]",
 											"horizontalAlignment": 0
 										},
 										{
@@ -18329,8 +18149,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 496,
-											"width": 551,
+											"top": 346,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+Iterator(array: []V): IteratorLike[V]",
@@ -18348,8 +18168,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 511,
-											"width": 551,
+											"top": 361,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+Collator(): CollatorLike[V]",
@@ -18367,8 +18187,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 526,
-											"width": 551,
+											"top": 376,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+CollatorWithMaximumDepth(maximumDepth: Size): CollatorLike[V]",
@@ -18386,8 +18206,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 541,
-											"width": 551,
+											"top": 391,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+Sorter(): SorterLike[V]",
@@ -18405,8 +18225,8 @@
 											"fillColor": "#e2e2e2",
 											"font": "Arial;13;0",
 											"left": 205,
-											"top": 556,
-											"width": 551,
+											"top": 406,
+											"width": 519,
 											"height": 13,
 											"underline": true,
 											"text": "+SorterWithRanker(ranker: RankingFunction[V]): SorterLike[V]",
@@ -18417,8 +18237,8 @@
 									"font": "Arial;13;0",
 									"left": 200,
 									"top": 41,
-									"width": 561,
-									"height": 533
+									"width": 529,
+									"height": 383
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -18460,8 +18280,8 @@
 							"containerChangeable": true,
 							"left": 200,
 							"top": 16,
-							"width": 561,
-							"height": 558,
+							"width": 529,
+							"height": 417,
 							"nameCompartment": {
 								"$ref": "AAAAAAGPnGvIFYDLvsY="
 							},
@@ -18508,6 +18328,381 @@
 							"width": 81,
 							"height": 33,
 							"text": "Filler"
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAAGUa93h06gLemE=",
+							"_parent": {
+								"$ref": "AAAAAAGPmOtK0oC+7fc="
+							},
+							"model": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "AAAAAAGUa93h06gMY44=",
+									"_parent": {
+										"$ref": "AAAAAAGUa93h06gLemE="
+									},
+									"model": {
+										"$ref": "AAAAAAGUa9o56KZtoK4="
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGUa93h06gNEOs=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h06gMY44="
+											},
+											"visible": false,
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"top": -152,
+											"height": 13
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGUa93h1KgOc9E=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h06gMY44="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;1",
+											"left": 191,
+											"top": 471,
+											"width": 549,
+											"height": 13,
+											"text": "Module Functions"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGUa93h1KgP4NM=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h06gMY44="
+											},
+											"visible": false,
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"top": -152,
+											"width": 156.04443359375,
+											"height": 13,
+											"text": "(from Module Class Model)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGUa93h1KgQf1w=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h06gMY44="
+											},
+											"visible": false,
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"top": -152,
+											"height": 13,
+											"horizontalAlignment": 1
+										}
+									],
+									"fillColor": "#e2e2e2",
+									"font": "Arial;13;0",
+									"left": 186,
+									"top": 464,
+									"width": 559,
+									"height": 25,
+									"stereotypeLabel": {
+										"$ref": "AAAAAAGUa93h06gNEOs="
+									},
+									"nameLabel": {
+										"$ref": "AAAAAAGUa93h1KgOc9E="
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGUa93h1KgP4NM="
+									},
+									"propertyLabel": {
+										"$ref": "AAAAAAGUa93h1KgQf1w="
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "AAAAAAGUa93h1KgRv+Q=",
+									"_parent": {
+										"$ref": "AAAAAAGUa93h06gLemE="
+									},
+									"model": {
+										"$ref": "AAAAAAGUa9o56KZtoK4="
+									},
+									"visible": false,
+									"fillColor": "#e2e2e2",
+									"font": "Arial;13;0",
+									"left": 186,
+									"top": 489,
+									"width": 549.44921875,
+									"height": 10
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "AAAAAAGUa93h1KgSFJE=",
+									"_parent": {
+										"$ref": "AAAAAAGUa93h06gLemE="
+									},
+									"model": {
+										"$ref": "AAAAAAGUa9o56KZtoK4="
+									},
+									"subViews": [
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3KgxkZk=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56aZ90to="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 494,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+CatalogExtract(catalog: CatalogLike[K, V], keys: Sequential[K]): CatalogLike[K, V]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3ag0k9w=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56aaBpyE="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 509,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+CatalogMerge(first: CatalogLike[K, V], second: CatalogLike[K, V]): CatalogLike[K, V]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3ag3AuE=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56aaNh0s="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 524,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+ListConcatenate(first: ListLike[K, V], second: ListLike[K, V]): ListLike[K, V]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3ag6VuE=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56aacNGg="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 539,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+SetAnd(first: SetLike[K, V], second: SetLike[K, V]): SetLike[K, V]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3ag9saI=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56aag+zI="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 554,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+SetOr(first: SetLike[K, V], second: SetLike[K, V]): SetLike[K, V]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3ahAsCQ=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56aakKK0="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 569,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+SetSans(first: SetLike[K, V], second: SetLike[K, V]): SetLike[K, V]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3ahDAxY=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56aao0J0="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 584,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+SetXor(first: SetLike[K, V], second: SetLike[K, V]): SetLike[K, V]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3ahGuOw=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56qbCyt0="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 599,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+QueueFork(group: Synchronized, input: QueueLike[V], size: Size): Sequential[QueueLike[V]]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3ahJ++M=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56qbHRug="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 614,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+QueueSplit(group: Synchronized, input: QueueLike[V], size: Size): Sequential[QueueLike[V]]",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGUa93h3qhMUew=",
+											"_parent": {
+												"$ref": "AAAAAAGUa93h1KgSFJE="
+											},
+											"model": {
+												"$ref": "AAAAAAGUa9o56qbMZuI="
+											},
+											"fillColor": "#e2e2e2",
+											"font": "Arial;13;0",
+											"left": 191,
+											"top": 629,
+											"width": 549,
+											"height": 13,
+											"underline": true,
+											"text": "+QueueJoin(group: Synchronized, inputs: Sequential[QueueLike[V]]): QueueLike[V]",
+											"horizontalAlignment": 0
+										}
+									],
+									"fillColor": "#e2e2e2",
+									"font": "Arial;13;0",
+									"left": 186,
+									"top": 489,
+									"width": 559,
+									"height": 158
+								},
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "AAAAAAGUa93h1KgTWco=",
+									"_parent": {
+										"$ref": "AAAAAAGUa93h06gLemE="
+									},
+									"model": {
+										"$ref": "AAAAAAGUa9o56KZtoK4="
+									},
+									"visible": false,
+									"fillColor": "#e2e2e2",
+									"font": "Arial;13;0",
+									"top": -76,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "AAAAAAGUa93h1KgUz3w=",
+									"_parent": {
+										"$ref": "AAAAAAGUa93h06gLemE="
+									},
+									"model": {
+										"$ref": "AAAAAAGUa9o56KZtoK4="
+									},
+									"visible": false,
+									"fillColor": "#e2e2e2",
+									"font": "Arial;13;0",
+									"top": -76,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"fillColor": "#e2e2e2",
+							"font": "Arial;13;0",
+							"containerChangeable": true,
+							"left": 186,
+							"top": 464,
+							"width": 559,
+							"height": 189,
+							"nameCompartment": {
+								"$ref": "AAAAAAGUa93h06gMY44="
+							},
+							"suppressAttributes": true,
+							"attributeCompartment": {
+								"$ref": "AAAAAAGUa93h1KgRv+Q="
+							},
+							"operationCompartment": {
+								"$ref": "AAAAAAGUa93h1KgSFJE="
+							},
+							"receptionCompartment": {
+								"$ref": "AAAAAAGUa93h1KgTWco="
+							},
+							"templateParameterCompartment": {
+								"$ref": "AAAAAAGUa93h1KgUz3w="
+							}
 						}
 					]
 				},
@@ -18517,7 +18712,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGUDe7xpiZAuD8="
 					},
-					"name": "Module Package",
+					"name": "Module Constructors",
 					"operations": [
 						{
 							"_type": "UMLOperation",
@@ -18680,80 +18875,6 @@
 						},
 						{
 							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFhHGvzrlzI=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "CatalogExtract",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFhHGvzs+3I=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFhHGvzrlzI="
-									},
-									"type": "CatalogLike[K, V]",
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFhHGvztjgk=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFhHGvzrlzI="
-									},
-									"name": "catalog",
-									"type": "CatalogLike[K, V]"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFhHGvzuxW8=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFhHGvzrlzI="
-									},
-									"name": "keys",
-									"type": "Sequential[K]"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFiZCvz8Rco=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "CatalogMerge",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFiZCvz9KR8=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFiZCvz8Rco="
-									},
-									"type": "CatalogLike[K, V]",
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFiZCvz+Kgs=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFiZCvz8Rco="
-									},
-									"name": "first",
-									"type": "CatalogLike[K, V]"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFiZCvz/Qdo=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFiZCvz8Rco="
-									},
-									"name": "second",
-									"type": "CatalogLike[K, V]"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
 							"_id": "AAAAAAGUFFkCFP0L5I4=",
 							"_parent": {
 								"$ref": "AAAAAAGPnGvIFIDIsYM="
@@ -18835,43 +18956,6 @@
 										"$ref": "AAAAAAGUDwSMkLblMBU="
 									},
 									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFmABv0xgIE=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "ListConcatenate",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFmABv0yY4Y=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFmABv0xgIE="
-									},
-									"type": "ListLike[K, V]",
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFmABv0zby4=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFmABv0xgIE="
-									},
-									"name": "first",
-									"type": "ListLike[K, V]"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFmABv00iAc=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFmABv0xgIE="
-									},
-									"name": "second",
-									"type": "ListLike[K, V]"
 								}
 							]
 						},
@@ -18991,154 +19075,6 @@
 										"$ref": "AAAAAAGUE9xn7Fae2xs="
 									},
 									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFwhFP3c35k=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "SetAnd",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFwhFP3dBnE=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFwhFP3c35k="
-									},
-									"type": "SetLike[K, V]",
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFwhFP3eOyw=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFwhFP3c35k="
-									},
-									"name": "first",
-									"type": "SetLike[K, V]"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFwhFP3fJ7U=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFwhFP3c35k="
-									},
-									"name": "second",
-									"type": "SetLike[K, V]"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFxYSv3tJ/Y=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "SetOr",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFxYSv3uu0o=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFxYSv3tJ/Y="
-									},
-									"type": "SetLike[K, V]",
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFxYSv3vzXY=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFxYSv3tJ/Y="
-									},
-									"name": "first",
-									"type": "SetLike[K, V]"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFxYSv3wVSU=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFxYSv3tJ/Y="
-									},
-									"name": "second",
-									"type": "SetLike[K, V]"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFyWif3+T2w=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "SetSans",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFyWif3/NNU=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFyWif3+T2w="
-									},
-									"type": "SetLike[K, V]",
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFyWif4ANpY=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFyWif3+T2w="
-									},
-									"name": "first",
-									"type": "SetLike[K, V]"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFyWif4Br2Y=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFyWif3+T2w="
-									},
-									"name": "second",
-									"type": "SetLike[K, V]"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFzQu/4P+mQ=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "SetXor",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFzQu/4Qu7s=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFzQu/4P+mQ="
-									},
-									"type": "SetLike[K, V]",
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFzQu/4Ri8E=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFzQu/4P+mQ="
-									},
-									"name": "first",
-									"type": "SetLike[K, V]"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFzQu/4SZZg=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFzQu/4P+mQ="
-									},
-									"name": "second",
-									"type": "SetLike[K, V]"
 								}
 							]
 						},
@@ -19382,151 +19318,6 @@
 						},
 						{
 							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFo+xf1z7VA=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "QueueFork",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFo+xf10muQ=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFo+xf1z7VA="
-									},
-									"type": "Sequential[QueueLike[V]]",
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFo+xf11p+I=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFo+xf1z7VA="
-									},
-									"name": "group",
-									"type": {
-										"$ref": "AAAAAAGUFAN5InxsqKs="
-									}
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFo+xf12gyE=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFo+xf1z7VA="
-									},
-									"name": "input",
-									"type": {
-										"$ref": "AAAAAAGUE+aRql5G7qY="
-									}
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFo+xf13SYQ=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFo+xf1z7VA="
-									},
-									"name": "size",
-									"type": {
-										"$ref": "AAAAAAGUDuE3LklUeGA="
-									}
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFrihf2YPpI=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "QueueSplit",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFrihf2Zf/c=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFrihf2YPpI="
-									},
-									"type": "Sequential[QueueLike[V]]",
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFrihf2atG4=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFrihf2YPpI="
-									},
-									"name": "group",
-									"type": {
-										"$ref": "AAAAAAGUFAN5InxsqKs="
-									}
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFrihf2bJIw=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFrihf2YPpI="
-									},
-									"name": "input",
-									"type": {
-										"$ref": "AAAAAAGUE+aRql5G7qY="
-									}
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFrihf2c9hc=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFrihf2YPpI="
-									},
-									"name": "size",
-									"type": {
-										"$ref": "AAAAAAGUDuE3LklUeGA="
-									}
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGUFFqJ/v2Gq1w=",
-							"_parent": {
-								"$ref": "AAAAAAGPnGvIFIDIsYM="
-							},
-							"name": "QueueJoin",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFqJ/v2HNCw=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFqJ/v2Gq1w="
-									},
-									"type": {
-										"$ref": "AAAAAAGUE+aRql5G7qY="
-									},
-									"direction": "return"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFqJ/v2I6xw=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFqJ/v2Gq1w="
-									},
-									"name": "group",
-									"type": {
-										"$ref": "AAAAAAGUFAN5InxsqKs="
-									}
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGUFFqJ/v2JCo4=",
-									"_parent": {
-										"$ref": "AAAAAAGUFFqJ/v2Gq1w="
-									},
-									"name": "inputs",
-									"type": "Sequential[QueueLike[V]]"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
 							"_id": "AAAAAAGUFFTokfx46Oc=",
 							"_parent": {
 								"$ref": "AAAAAAGPnGvIFIDIsYM="
@@ -19659,6 +19450,430 @@
 										"$ref": "AAAAAAGUDmfOOTzB4yA="
 									},
 									"direction": "return"
+								}
+							]
+						}
+					]
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGUa9o56KZtoK4=",
+					"_parent": {
+						"$ref": "AAAAAAGUDe7xpiZAuD8="
+					},
+					"name": "Module Functions",
+					"operations": [
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56aZ90to=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "CatalogExtract",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aZ+hMc=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aZ90to="
+									},
+									"type": "CatalogLike[K, V]",
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aZ/0+A=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aZ90to="
+									},
+									"name": "catalog",
+									"type": "CatalogLike[K, V]"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaATl0=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aZ90to="
+									},
+									"name": "keys",
+									"type": "Sequential[K]"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56aaBpyE=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "CatalogMerge",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaCtKU=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aaBpyE="
+									},
+									"type": "CatalogLike[K, V]",
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaDZpw=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aaBpyE="
+									},
+									"name": "first",
+									"type": "CatalogLike[K, V]"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaE8hc=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aaBpyE="
+									},
+									"name": "second",
+									"type": "CatalogLike[K, V]"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56aaNh0s=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "ListConcatenate",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaOgus=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aaNh0s="
+									},
+									"type": "ListLike[K, V]",
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaPMWA=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aaNh0s="
+									},
+									"name": "first",
+									"type": "ListLike[K, V]"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaQUMA=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aaNh0s="
+									},
+									"name": "second",
+									"type": "ListLike[K, V]"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56aacNGg=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "SetAnd",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aad+2k=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aacNGg="
+									},
+									"type": "SetLike[K, V]",
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aae430=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aacNGg="
+									},
+									"name": "first",
+									"type": "SetLike[K, V]"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aafTAM=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aacNGg="
+									},
+									"name": "second",
+									"type": "SetLike[K, V]"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56aag+zI=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "SetOr",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aahcyE=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aag+zI="
+									},
+									"type": "SetLike[K, V]",
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaitW8=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aag+zI="
+									},
+									"name": "first",
+									"type": "SetLike[K, V]"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaj9Qc=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aag+zI="
+									},
+									"name": "second",
+									"type": "SetLike[K, V]"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56aakKK0=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "SetSans",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aalzUA=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aakKK0="
+									},
+									"type": "SetLike[K, V]",
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aamBWk=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aakKK0="
+									},
+									"name": "first",
+									"type": "SetLike[K, V]"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aantwk=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aakKK0="
+									},
+									"name": "second",
+									"type": "SetLike[K, V]"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56aao0J0=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "SetXor",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aapFI0=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aao0J0="
+									},
+									"type": "SetLike[K, V]",
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aaqyjE=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aao0J0="
+									},
+									"name": "first",
+									"type": "SetLike[K, V]"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56aariWk=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56aao0J0="
+									},
+									"name": "second",
+									"type": "SetLike[K, V]"
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56qbCyt0=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "QueueFork",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbDPjU=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbCyt0="
+									},
+									"type": "Sequential[QueueLike[V]]",
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbE5ec=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbCyt0="
+									},
+									"name": "group",
+									"type": {
+										"$ref": "AAAAAAGUFAN5InxsqKs="
+									}
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbFooA=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbCyt0="
+									},
+									"name": "input",
+									"type": {
+										"$ref": "AAAAAAGUE+aRql5G7qY="
+									}
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbGU70=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbCyt0="
+									},
+									"name": "size",
+									"type": {
+										"$ref": "AAAAAAGUDuE3LklUeGA="
+									}
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56qbHRug=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "QueueSplit",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbI/vo=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbHRug="
+									},
+									"type": "Sequential[QueueLike[V]]",
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbJYN8=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbHRug="
+									},
+									"name": "group",
+									"type": {
+										"$ref": "AAAAAAGUFAN5InxsqKs="
+									}
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbKkig=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbHRug="
+									},
+									"name": "input",
+									"type": {
+										"$ref": "AAAAAAGUE+aRql5G7qY="
+									}
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbL8h8=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbHRug="
+									},
+									"name": "size",
+									"type": {
+										"$ref": "AAAAAAGUDuE3LklUeGA="
+									}
+								}
+							]
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGUa9o56qbMZuI=",
+							"_parent": {
+								"$ref": "AAAAAAGUa9o56KZtoK4="
+							},
+							"name": "QueueJoin",
+							"isStatic": true,
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbNZbk=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbMZuI="
+									},
+									"type": {
+										"$ref": "AAAAAAGUE+aRql5G7qY="
+									},
+									"direction": "return"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbO8ek=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbMZuI="
+									},
+									"name": "group",
+									"type": {
+										"$ref": "AAAAAAGUFAN5InxsqKs="
+									}
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGUa9o56qbPjAE=",
+									"_parent": {
+										"$ref": "AAAAAAGUa9o56qbMZuI="
+									},
+									"name": "inputs",
+									"type": "Sequential[QueueLike[V]]"
 								}
 							]
 						}

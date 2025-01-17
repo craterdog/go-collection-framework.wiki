@@ -21,99 +21,128 @@ import (
 )
 
 func main() {
-	// Create a new list using the universal constructor.
-	var list = col.List[string]([]string{"bar", "foo", "bax"})
+	// Create a new list from an array.
+	var list = fra.ListFromArray[string](
+		[]string{"bar", "foo", "bax"},
+	)
 	fmt.Println("The initialized list:", list)
+	fmt.Println()
 
 	// Add some more values to the list.
 	list.AppendValue("fuz")
 	list.AppendValue("box")
 	fmt.Println("The augmented list:", list)
+	fmt.Println()
 
 	// Change a value in the list.
 	list.SetValue(2, "foz")
 	fmt.Println("The updated list:", list)
+	fmt.Println()
 
 	// Insert a new value at the beginning of the list (slot 0).
 	list.InsertValue(0, "bax")
 	fmt.Println("The updated list:", list)
+	fmt.Println()
+
+	// Insert a new value at the end of the list (slot N).
+	list.InsertValue(6, "bux")
+	fmt.Println("The updated list:", list)
+	fmt.Println()
 
 	// Sort the values in the list.
 	list.SortValues()
 	fmt.Println("The sorted list:", list)
+	fmt.Println()
 
 	// Randomly shuffle the values in the list.
 	list.ShuffleValues()
 	fmt.Println("The shuffled list:", list)
+	fmt.Println()
 
 	// Remove a value from the list.
 	list.RemoveValue(4)
 	fmt.Println("The shortened list:", list)
+	fmt.Println()
 
 	// Remove all values from the list.
 	list.RemoveAll()
 	fmt.Println("The empty list:", list)
+	fmt.Println()
 }
 ```
 The resulting output is:
 ```
-The initialized list: [
+The initialized list: &[
     "bar"
     "foo"
     "bax"
-](List)
+](*list_[string])
 
-The augmented list: [
+The augmented list: &[
     "bar"
     "foo"
     "bax"
     "fuz"
     "box"
-](List)
+](*list_[string])
 
-The updated list: [
+The updated list: &[
     "bar"
     "foz"
     "bax"
     "fuz"
     "box"
-](List)
+](*list_[string])
 
-The updated list: [
+The updated list: &[
     "bax"
     "bar"
     "foz"
     "bax"
     "fuz"
     "box"
-](List)
+](*list_[string])
 
-The sorted list: [
+The updated list: &[
+    "bax"
+    "bar"
+    "foz"
+    "bax"
+    "fuz"
+    "box"
+    "bux"
+](*list_[string])
+
+The sorted list: &[
     "bar"
     "bax"
     "bax"
     "box"
+    "bux"
     "foz"
     "fuz"
-](List)
+](*list_[string])
 
-The shuffled list: [
-    "foz"
-    "bar"
+The shuffled list: &[
     "bax"
-    "bax"
-    "fuz"
+    "bux"
     "box"
-](List)
-
-The shortened list: [
-    "foz"
-    "bar"
-    "bax"
     "fuz"
-    "box"
-](List)
+    "bar"
+    "foz"
+    "bax"
+](*list_[string])
 
-The empty list: [ ](List)
+The shortened list: &[
+    "bax"
+    "bux"
+    "box"
+    "bar"
+    "foz"
+    "bax"
+](*list_[string])
+
+The empty list: &[ ](*list_[string])
+
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/VuhQwjVeiHe)
+[Try it out in the Go Playground...](https://go.dev/play/p/YY1-muZmgO9)

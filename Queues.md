@@ -143,4 +143,7 @@ Removed value: 30
 The closed queue: &[ ](*queue_[int])
 
 ```
+NOTE: Due to the multiple go routines running in the example, the output will
+differ each time the example is run.
+
 [Try it out in the Go Playground...](https://go.dev/play/p/eyaUlv1D9pS)

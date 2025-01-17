@@ -21,89 +21,104 @@ import (
 )
 
 func main() {
-	// Create a new catalog using the universal constructor.
-	var catalog = col.Catalog[string, int64](`[
-    "foo": 1
-    "bar": 2
-    "baz": 3
-](Catalog)`)
+	// Create a new catalog from a map.
+	var catalog = fra.CatalogFromMap[string, int64](
+		map[string]int64{
+			"foo": 1,
+			"bar": 2,
+			"baz": 3,
+		},
+	)
 	fmt.Println("The initialized catalog:", catalog)
+	fmt.Println()
 
 	// Add a new association to the catalog.
 	catalog.SetValue("fuz", 4)
 	fmt.Println("The updated catalog:", catalog)
+	fmt.Println()
 
 	// Sort the associations in the catalog by key.
 	catalog.SortValues()
 	fmt.Println("The sorted catalog:", catalog)
+	fmt.Println()
 
 	// List the keys for the catalog.
 	var keys = catalog.GetKeys()
 	fmt.Println("The keys for the catalog:", keys)
+	fmt.Println()
 
 	catalog.ReverseValues()
 	fmt.Println("The reversed catalog:", catalog)
+	fmt.Println()
 
 	// Retrieve a value from the catalog.
 	var value = catalog.GetValue("bar")
 	fmt.Println("The value for the \"bar\" key is", value)
+	fmt.Println()
 
 	// Remove a value from the catalog.
-	value = catalog.RemoveValue("foo")
+	catalog.RemoveValue("foo")
 	fmt.Println("The smaller catalog:", catalog)
+	fmt.Println()
 
 	// Change an existing value in the catalog.
 	catalog.SetValue("baz", 5)
 	fmt.Println("The updated catalog:", catalog)
+	fmt.Println()
 }
 ```
 The resulting output is:
 ```
-The initialized catalog: [
-    "foo": 1
+The initialized catalog: &[
     "bar": 2
     "baz": 3
-](Catalog)
-
-The updated catalog: [
     "foo": 1
-    "bar": 2
-    "baz": 3
-    "fuz": 4
-](Catalog)
+](*catalog_[string,int64])
 
-The sorted catalog: [
+The updated catalog: &[
     "bar": 2
     "baz": 3
     "foo": 1
     "fuz": 4
-](Catalog)
+](*catalog_[string,int64])
 
-The keys for the catalog: [
+The sorted catalog: &[
+    "bar": 2
+    "baz": 3
+    "foo": 1
+    "fuz": 4
+](*catalog_[string,int64])
+
+The keys for the catalog: &[
     "bar"
     "baz"
     "foo"
     "fuz"
-](List)
+](*list_[string])
 
-The reversed catalog: [
+The reversed catalog: &[
     "fuz": 4
     "foo": 1
     "baz": 3
     "bar": 2
-](Catalog)
+](*catalog_[string,int64])
 
 The value for the "bar" key is 2
-The smaller catalog: [
+
+The smaller catalog: &[
     "fuz": 4
     "baz": 3
     "bar": 2
-](Catalog)
+](*catalog_[string,int64])
 
-The updated catalog: [
+The updated catalog: &[
     "fuz": 4
     "baz": 5
     "bar": 2
-](Catalog)
+](*catalog_[string,int64])
+
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/8GK0jyqqzDJ)
+NOTE: Because the intrinsic Go `map` data type is nondeterministic the key-value
+pairs in a map were sorted before being added to the initial catalog.
+
+[Try it out in the Go Playground...](https://go.dev/play/p/Piv3WdXj0Ot)

@@ -17,7 +17,7 @@ package main
 import (
 	fmt "fmt"
 	syn "sync"
-	col "github.com/craterdog/go-collection-framework/v5"
+	fra "github.com/craterdog/go-collection-framework/v5"
 )
 
 func main() {
@@ -25,16 +25,19 @@ func main() {
 	var wg = new(syn.WaitGroup)
 	defer wg.Wait()
 
-	// Create a new queue with a specific capacity using the universal constructor.
-	var queue = col.Queue[int](12)
+	// Create a new queue with a specific capacity.
+	var queue = fra.QueueWithCapacity[int](12)
 	fmt.Println("The empty queue:", queue)
+	fmt.Println()
 
 	// Add some values to the queue.
 	for i := 1; i < 10; i++ {
 		queue.AddValue(i)
 		fmt.Println("Added value:", i)
 	}
+	fmt.Println()
 	fmt.Println("The partially filled queue:", queue)
+	fmt.Println()
 
 	// Remove values from the queue in the background.
 	wg.Add(1)
@@ -43,12 +46,13 @@ func main() {
 		var value int
 		var ok = true
 		for i := 1; ok; i++ {
-			value, ok = queue.RemoveHead()
+			value, ok = queue.RemoveFirst()
 			if ok {
 				fmt.Println("Removed value:", value)
 			}
 		}
 		fmt.Println("The closed queue:", queue)
+		fmt.Println()
 	}()
 
 	// Add some more values to the queue.
@@ -56,12 +60,12 @@ func main() {
 		queue.AddValue(i)
 		fmt.Println("Added value:", i)
 	}
-	queue.CloseQueue()
+	queue.CloseChannel()
 }
 ```
 The resulting output is:
 ```
-The empty queue: [ ](Queue)
+The empty queue: &[ ](*queue_[int])
 
 Added value: 1
 Added value: 2
@@ -72,7 +76,8 @@ Added value: 6
 Added value: 7
 Added value: 8
 Added value: 9
-The partially filled queue: [
+
+The partially filled queue: &[
     1
     2
     3
@@ -82,15 +87,20 @@ The partially filled queue: [
     7
     8
     9
-](Queue)
+](*queue_[int])
 
 Added value: 10
 Added value: 11
 Added value: 12
+Added value: 13
 Removed value: 1
 Removed value: 2
 Removed value: 3
+Added value: 14
 Removed value: 4
+Added value: 15
+Added value: 16
+Added value: 17
 Removed value: 5
 Removed value: 6
 Removed value: 7
@@ -100,11 +110,11 @@ Removed value: 10
 Removed value: 11
 Removed value: 12
 Removed value: 13
-Added value: 13
-Added value: 14
-Added value: 15
-Added value: 16
-Added value: 17
+Removed value: 14
+Removed value: 15
+Removed value: 16
+Removed value: 17
+Removed value: 18
 Added value: 18
 Added value: 19
 Added value: 20
@@ -114,11 +124,6 @@ Added value: 23
 Added value: 24
 Added value: 25
 Added value: 26
-Removed value: 14
-Removed value: 15
-Removed value: 16
-Removed value: 17
-Removed value: 18
 Removed value: 19
 Removed value: 20
 Removed value: 21
@@ -135,6 +140,7 @@ Added value: 30
 Removed value: 28
 Removed value: 29
 Removed value: 30
-The closed queue: [ ](Queue)
+The closed queue: &[ ](*queue_[int])
+
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/TQ6b8t-cyAj)
+[Try it out in the Go Playground...](https://go.dev/play/p/eyaUlv1D9pS)

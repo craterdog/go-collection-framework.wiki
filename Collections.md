@@ -11,8 +11,11 @@ be used to address these needs:
  * `Catalog[K, V]` (a _deterministic_ sortable map of key-value associations)
 
 The collection types are more intuitive and easier to use than the low level
-intrinsic Go `array`, `slice` and `map` types.  Each collection type supports
-the Go `Stringer` interface making logging and debugging easier.
+intrinsic Go `array`, `slice` and `map` types.  Each collection type implements
+the Go `Stringer` interface making logging and debugging easier.  They do this
+using the formatting functions defined in the
+[go-missing-utilities](https://github.com/craterdog/go-missing-utilities/wiki)
+module.
 
 Each collection type also allows the [traversal](Iterators) of its values.
 

@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDog.png" width="50%">
+<img src="https://craterdog.com/images/CraterDog.png" width="30%">
 
 ### Overview
 An `Iterator[Value]` is an agent that operates on a sequence of values. It has a

@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDog.png" width="50%">
+<img src="https://craterdog.com/images/CraterDog.png" width="30%">
 
 ### Overview
 The top-level `module` package promotes the abstract types, class constructors,

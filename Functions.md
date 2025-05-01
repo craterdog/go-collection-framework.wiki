@@ -17,7 +17,7 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/craterdog/go-collection-framework/v5"
+	fra "github.com/craterdog/go-collection-framework/v7"
 )
 
 func main() {
@@ -133,7 +133,7 @@ The resulting output is:
     *collection.association_[string,int64]
     *collection.association_[string,int64]
     *collection.association_[string,int64]
-](*collection.list_[github.com/craterdog/go-collection-framework/v5/collection.AssociationLike[string,int64]])
+](*collection.list_[github.com/craterdog/go-collection-framework/v7/collection.AssociationLike[string,int64]])
 
 [
     "alpha": 1

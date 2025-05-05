@@ -114,78 +114,89 @@ func main() {
 ```
 The resulting output is:
 ```
-[ ](*collection.list_[string])
+&[ ](*list_[string])
 
-[
+&[
     "Hello"
     "World"
-](*collection.list_[string])
+](*list_[string])
 
-[:]
+&[:](*catalog_[string,int64])
 
-[
+&[
     "alpha": 1
     "beta": 2
     "gamma": 3
-]
+](*catalog_[string,int64])
 
-[
-    *collection.association_[string,int64]
-    *collection.association_[string,int64]
-    *collection.association_[string,int64]
-](*collection.list_[github.com/craterdog/go-collection-framework/v7/collection.AssociationLike[string,int64]])
+&[
+    &[
+        Class: AssociationClassLike[string,int64]
+        Key: "alpha"
+        Value: 1
+    ](*association_[string,int64])
+    &[
+        Class: AssociationClassLike[string,int64]
+        Key: "beta"
+        Value: 2
+    ](*association_[string,int64])
+    &[
+        Class: AssociationClassLike[string,int64]
+        Key: "gamma"
+        Value: 3
+    ](*association_[string,int64])
+](*list_[github.com/craterdog/go-collection-framework/v7/collection.AssociationLike[string,int64]])
 
-[
+&[
     "alpha": 1
     "beta": 2
     "delta": 4
     "gamma": 3
-]
+](*catalog_[string,int64])
 
 "alpha": 1
 "beta": 2
 "delta": 4
 "gamma": 3
 
-[
+&[
     "alpha"
     "beta"
     "delta"
     "gamma"
-](*collection.list_[string])
+](*list_[string])
 
-[ ](*collection.set_[string])
+&[ ](*set_[string])
 
-[
+&[
     "a"
     "b"
     "c"
-](*collection.set_[string])
+](*set_[string])
 
-[
+&[
     "alpha"
     "beta"
     "delta"
     "gamma"
-](*collection.set_[string])
+](*set_[string])
 
-[ ](*collection.stack_[string])
+&[ ](*stack_[string])
 
-[
+&[
     "alpha"
     "beta"
     "delta"
     "gamma"
-](*collection.stack_[string])
+](*stack_[string])
 
-[ ](*collection.queue_[string])
+&[ ](*queue_[string])
 
-[
+&[
     "alpha"
     "beta"
     "delta"
     "gamma"
-](*collection.queue_[string])
-
+](*queue_[string])
 ```
 [Try it out in the Go Playground...](https://go.dev/play/p/n5d_5D22lmT)

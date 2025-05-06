@@ -14,8 +14,8 @@ by the collections, click on links listed in the side bar in the upper right
 corner [↗️](Home) of this page.
 
 ### UML Module Interface
-The following UML diagram shows the constructors and class functions defined for
-the collection classes and agents that make up this module.
+The following UML diagram shows the constructors defined for the collection
+classes and agents that make up this module.
 
 ![UML Module Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Module%20Class%20Model.jpg)
 

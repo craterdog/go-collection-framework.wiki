@@ -16,7 +16,7 @@ package main
 
 import (
 	fmt "fmt"
-	fra "github.com/craterdog/go-collection-framework/v7"
+	fra "github.com/craterdog/go-collection-framework/v8"
 )
 
 func main() {

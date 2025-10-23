@@ -5,7 +5,7 @@ A queue is a collection that provides _first-in-first-out_ (FIFO) semantics.
 Queues are often used for communication between different processes and
 therefore enforce synchronized access.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Queue%20Class%20Model.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/QueueClassModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

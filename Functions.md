@@ -6,7 +6,7 @@ and class functions from the `collection` and `agent` sub-packages.  Each
 top-level function is provided as a convenience and simply delegates to its
 corresponding function defined within the one of the sub-packages.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Package%20Model.jpg)
+![UML Diagram](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/PackageModel.jpg)
 
 ### A Quick Example
 To whet your appetite, here is some short example code that demonstrates the

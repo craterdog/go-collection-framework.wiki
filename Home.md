@@ -2,12 +2,12 @@
 
 ### Overview
 The Go language and its native libraries do not provide any high-level data
-structures—only the low-level intrinsic `array`, `slice` and `map` structures.
+structures—only the low-level `array`, `slice` and `map` intrinsic types.
 
 This module provides a generics-based collection framework with additional
 agent support for common operations required by collections.
 
-![UML Package Model](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Package%20Model.jpg)
+![UML Package Model](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/PackageModel.jpg)
 
 To view the details of a particular collection type, or any of the agents used
 by the collections, click on links listed in the side bar in the upper right
@@ -17,5 +17,5 @@ corner [↗️](Home) of this page.
 The following UML diagram shows the constructors defined for the collection
 classes and agents that make up this module.
 
-![UML Module Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Module%20Class%20Model.jpg)
+![UML Module Class Model](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/ModuleClassModel.jpg)
 

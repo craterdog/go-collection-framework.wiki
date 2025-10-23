@@ -80,11 +80,11 @@ The values in alphabetical order: [alpha beta delta gamma]
 
 The values in reverse order: [gamma delta beta alpha]
 
-The values in random order: [delta beta gamma alpha]
+The values in random order: [beta alpha delta gamma]
 
 The values in custom order: [gamma delta beta alpha]
 
 ```
-NOTE: the order of the shuffled array may not match the example output.
+⚠️  Note that the order of the shuffled array may not match the example output.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/NlXinnQyFTY)
+[Try it out in the Go Playground...](https://go.dev/play/p/Ey2k3ESAhL7)

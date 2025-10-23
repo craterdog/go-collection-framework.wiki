@@ -83,4 +83,4 @@ The stack with no more values on it: &[ ](*stack_[string])
 The stack is now empty? true
 
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/JDKTpD7yN0u)
+[Try it out in the Go Playground...](https://go.dev/play/p/_wTGtyj_Mbm)

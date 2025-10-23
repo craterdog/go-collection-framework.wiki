@@ -54,14 +54,14 @@ func main() {
 	fmt.Println("The sorted list:", list)
 	fmt.Println()
 
-	// Randomly shuffle the values in the list.
-	list.ShuffleValues()
-	fmt.Println("The shuffled list:", list)
-	fmt.Println()
-
 	// Remove a value from the list.
 	list.RemoveValue(4)
 	fmt.Println("The shortened list:", list)
+	fmt.Println()
+
+	// Randomly shuffle the values in the list.
+	list.ShuffleValues()
+	fmt.Println("The shuffled list:", list)
 	fmt.Println()
 
 	// Remove all values from the list.
@@ -123,26 +123,28 @@ The sorted list: &[
     "fuz"
 ](*list_[string])
 
-The shuffled list: &[
+The shortened list: &[
+    "bar"
+    "bax"
     "bax"
     "bux"
-    "box"
-    "fuz"
-    "bar"
     "foz"
-    "bax"
+    "fuz"
 ](*list_[string])
 
-The shortened list: &[
-    "bax"
+The shuffled list: &[
     "bux"
-    "box"
+    "bax"
     "bar"
     "foz"
     "bax"
+    "fuz"
 ](*list_[string])
 
 The empty list: &[ ](*list_[string])
-
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/YY1-muZmgO9)
+
+⚠️  Note that the resulting shuffled list will likely be different since the
+shuffling algorithm is random.
+
+[Try it out in the Go Playground...](https://go.dev/play/p/advG0--t-GG)

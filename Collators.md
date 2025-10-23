@@ -60,4 +60,4 @@ The first array is ranked before the second array: true
 
 ```
 
-[Try it out in the Go Playground...](https://go.dev/play/p/Cllp76Dxtif)
+[Try it out in the Go Playground...](https://go.dev/play/p/1Qs5pYYWwaq)

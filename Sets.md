@@ -35,11 +35,11 @@ func main() {
 
 	// Find the logical union of the two sets.
 	var Set = set1.GetClass()
-	fmt.Println("The union of the two sets is:", Set.Or(set1, set2))
+	fmt.Println("The union of the two sets is:", Set.Ior(set1, set2))
 	fmt.Println()
 
 	// Find the logical difference between the two sets.
-	fmt.Println("The first set minus the second set is:", Set.Sans(set1, set2))
+	fmt.Println("The first set minus the second set is:", Set.San(set1, set2))
 	fmt.Println()
 
 	// Find the logical intersection of the two sets.
@@ -98,4 +98,4 @@ Adding an existing value to a set does not change it: &[
 ](*set_[string])
 
 ```
-[Try it out in the Go Playground...](https://go.dev/play/p/lS3GfjqEUpI)
+[Try it out in the Go Playground...](https://go.dev/play/p/QKe7T_YZHUL)

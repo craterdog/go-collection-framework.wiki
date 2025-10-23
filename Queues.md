@@ -92,15 +92,10 @@ The partially filled queue: &[
 Added value: 10
 Added value: 11
 Added value: 12
-Added value: 13
 Removed value: 1
 Removed value: 2
 Removed value: 3
-Added value: 14
 Removed value: 4
-Added value: 15
-Added value: 16
-Added value: 17
 Removed value: 5
 Removed value: 6
 Removed value: 7
@@ -110,11 +105,11 @@ Removed value: 10
 Removed value: 11
 Removed value: 12
 Removed value: 13
-Removed value: 14
-Removed value: 15
-Removed value: 16
-Removed value: 17
-Removed value: 18
+Added value: 13
+Added value: 14
+Added value: 15
+Added value: 16
+Added value: 17
 Added value: 18
 Added value: 19
 Added value: 20
@@ -124,6 +119,11 @@ Added value: 23
 Added value: 24
 Added value: 25
 Added value: 26
+Removed value: 14
+Removed value: 15
+Removed value: 16
+Removed value: 17
+Removed value: 18
 Removed value: 19
 Removed value: 20
 Removed value: 21
@@ -143,7 +143,8 @@ Removed value: 30
 The closed queue: &[ ](*queue_[int])
 
 ```
-NOTE: Due to the multiple go routines running in the example, the output will
-differ each time the example is run.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/eyaUlv1D9pS)
+⚠️  Note that due to the multiple go routines running in the example, the output
+will differ each time the example is run.
+
+[Try it out in the Go Playground...](https://go.dev/play/p/3HQ4P-Y8t66)

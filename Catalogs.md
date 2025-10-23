@@ -121,4 +121,4 @@ The updated catalog: &[
 NOTE: Because the intrinsic Go `map` data type is nondeterministic the key-value
 pairs in a map were sorted before being added to the initial catalog.
 
-[Try it out in the Go Playground...](https://go.dev/play/p/Piv3WdXj0Ot)
+[Try it out in the Go Playground...](https://go.dev/play/p/ZUmiAyIgFyb)

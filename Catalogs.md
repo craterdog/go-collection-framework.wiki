@@ -118,7 +118,7 @@ The updated catalog: &[
 ](*catalog_[string,int64])
 
 ```
-NOTE: Because the intrinsic Go `map` data type is nondeterministic the key-value
-pairs in a map were sorted before being added to the initial catalog.
+⚠️  Note that because the intrinsic Go `map` data type is nondeterministic the
+key-value pairs in a map were sorted before being added to the initial catalog.
 
 [Try it out in the Go Playground...](https://go.dev/play/p/ZUmiAyIgFyb)

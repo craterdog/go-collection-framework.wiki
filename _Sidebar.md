@@ -1,6 +1,6 @@
-* Module
-   * [Collection Package](Collections)
-   * [Agent Package](Agents)
+* Packages
+   * [Collections](Collections)
+   * [Agents](Agents)
 * Collections
    * [Catalogs](Catalogs)
    * [Lists](Lists)

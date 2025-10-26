@@ -17,7 +17,9 @@ using the formatting functions defined in the
 [go-missing-utilities](https://github.com/craterdog/go-missing-utilities/wiki)
 module.
 
-Each collection type also allows the [traversal](Iterators) of its values.
+Each collection type also allows the
+[traversal](https://github.com/craterdog/go-missing-utilities/wiki/Iterators)
+of its values.
 
 ![Sequence](https://raw.githubusercontent.com/wiki/craterdog/go-collection-framework/docs/images/Sequence.jpg)
 
@@ -39,7 +41,7 @@ The various interfaces for the collection types provided by this framework
 support both _positive_ and _negative_ indices. And since they are ordinal
 based, the positive and negative indices are symmetrical. You can use an index
 of 1 to access the _first_ value in a sequence and -1 to access the _last_
-value.  The values can also be accessed sequentially using an `Iterator[V]`.
+value.
 
 ### Choosing a Collection Type
 The following flowchart helps you determine which type of collection will best

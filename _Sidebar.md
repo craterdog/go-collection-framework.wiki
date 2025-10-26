@@ -8,6 +8,5 @@
    * [Stacks](Stacks)
    * [Queues](Queues)
 * Agents
-   * [Iterators](Iterators)
    * [Collators](Collators)
    * [Sorters](Sorters)
